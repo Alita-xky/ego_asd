@@ -1,0 +1,4 @@
+percep/seed_chain.sh:6:R=/home/ma-user/modelarts/user-job-dir/ego_asd; . $R/zhao_env.sh >/dev/null 2>&1; cd $R/code; export AVSL_LAGS=66
+percep/seed_chain.sh:26:export AVSL_CACHE=$R/ec/avsl_cache EGO_ROOT=$R/ec/root EGO_META=$R/ec/meta9
+percep/seed_chain.sh:34:unset AVSL_CACHE EGO_ROOT EGO_META
+ident/v1206/run.sh:4:export AVSL_CACHE=$R/ec/avsl_cache EGO_ROOT=$R/ec/root EGO_META=$R/ec/meta9 EGO_OUT=$R/labels_out

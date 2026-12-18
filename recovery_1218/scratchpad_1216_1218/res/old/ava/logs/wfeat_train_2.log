@@ -1,0 +1,36 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+train shard 2 view 1/27 samples 2431 audio 910s 25s
+train shard 2 view 2/27 samples 2237 audio 910s 38s
+train shard 2 view 3/27 samples 1429 audio 910s 49s
+train shard 2 view 4/27 samples 2997 audio 910s 63s
+train shard 2 view 5/27 samples 3264 audio 910s 77s
+train shard 2 view 6/27 samples 3585 audio 910s 92s
+train shard 2 view 7/27 samples 3559 audio 910s 106s
+train shard 2 view 8/27 samples 3731 audio 910s 121s
+train shard 2 view 9/27 samples 3574 audio 910s 138s
+train shard 2 view 10/27 samples 3555 audio 910s 154s
+train shard 2 view 11/27 samples 4158 audio 910s 169s
+train shard 2 view 12/27 samples 2657 audio 910s 182s
+train shard 2 view 13/27 samples 2467 audio 910s 196s
+train shard 2 view 14/27 samples 2244 audio 910s 210s
+train shard 2 view 15/27 samples 3990 audio 910s 225s
+train shard 2 view 16/27 samples 2244 audio 910s 237s
+train shard 2 view 17/27 samples 1854 audio 910s 249s
+train shard 2 view 18/27 samples 3156 audio 910s 262s
+train shard 2 view 19/27 samples 1867 audio 910s 275s
+train shard 2 view 20/27 samples 3868 audio 910s 289s
+train shard 2 view 21/27 samples 3610 audio 910s 303s
+train shard 2 view 22/27 samples 3707 audio 910s 317s
+train shard 2 view 23/27 samples 3024 audio 910s 331s
+train shard 2 view 24/27 samples 3502 audio 910s 344s
+train shard 2 view 25/27 samples 2684 audio 910s 356s
+train shard 2 view 26/27 samples 3562 audio 910s 367s
+train shard 2 view 27/27 samples 2204 audio 910s 377s
+SHARD_DONE train 2 27 377

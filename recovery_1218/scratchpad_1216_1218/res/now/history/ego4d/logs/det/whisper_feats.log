@@ -1,0 +1,68 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+test 74650
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+test shard 0 view 1/50 samples 1493 audio 300s 14s
+test shard 0 view 2/50 samples 1493 audio 300s 18s
+test shard 0 view 3/50 samples 1493 audio 300s 22s
+test shard 0 view 4/50 samples 1493 audio 300s 25s
+test shard 0 view 5/50 samples 1493 audio 300s 29s
+test shard 0 view 6/50 samples 1493 audio 300s 33s
+test shard 0 view 7/50 samples 1493 audio 300s 37s
+test shard 0 view 8/50 samples 1493 audio 300s 41s
+test shard 0 view 9/50 samples 1493 audio 300s 44s
+test shard 0 view 10/50 samples 1493 audio 300s 48s
+test shard 0 view 11/50 samples 1493 audio 300s 52s
+test shard 0 view 12/50 samples 1493 audio 300s 56s
+test shard 0 view 13/50 samples 1493 audio 300s 59s
+test shard 0 view 14/50 samples 1493 audio 300s 63s
+test shard 0 view 15/50 samples 1493 audio 300s 67s
+test shard 0 view 16/50 samples 1493 audio 300s 71s
+test shard 0 view 17/50 samples 1493 audio 300s 74s
+test shard 0 view 18/50 samples 1493 audio 300s 78s
+test shard 0 view 19/50 samples 1493 audio 300s 82s
+test shard 0 view 20/50 samples 1493 audio 300s 86s
+test shard 0 view 21/50 samples 1493 audio 300s 89s
+test shard 0 view 22/50 samples 1493 audio 300s 93s
+test shard 0 view 23/50 samples 1493 audio 300s 97s
+test shard 0 view 24/50 samples 1493 audio 300s 101s
+test shard 0 view 25/50 samples 1493 audio 300s 104s
+test shard 0 view 26/50 samples 1493 audio 300s 108s
+test shard 0 view 27/50 samples 1493 audio 300s 112s
+test shard 0 view 28/50 samples 1493 audio 300s 115s
+test shard 0 view 29/50 samples 1493 audio 300s 119s
+test shard 0 view 30/50 samples 1493 audio 300s 123s
+test shard 0 view 31/50 samples 1493 audio 300s 127s
+test shard 0 view 32/50 samples 1493 audio 300s 130s
+test shard 0 view 33/50 samples 1493 audio 300s 134s
+test shard 0 view 34/50 samples 1493 audio 300s 138s
+test shard 0 view 35/50 samples 1493 audio 300s 142s
+test shard 0 view 36/50 samples 1493 audio 300s 145s
+test shard 0 view 37/50 samples 1493 audio 300s 149s
+test shard 0 view 38/50 samples 1493 audio 300s 153s
+test shard 0 view 39/50 samples 1493 audio 300s 157s
+test shard 0 view 40/50 samples 1493 audio 300s 160s
+test shard 0 view 41/50 samples 1493 audio 300s 164s
+test shard 0 view 42/50 samples 1493 audio 300s 168s
+test shard 0 view 43/50 samples 1493 audio 300s 171s
+test shard 0 view 44/50 samples 1493 audio 300s 175s
+test shard 0 view 45/50 samples 1493 audio 300s 179s
+test shard 0 view 46/50 samples 1493 audio 300s 183s
+test shard 0 view 47/50 samples 1493 audio 300s 186s
+test shard 0 view 48/50 samples 1493 audio 300s 190s
+test shard 0 view 49/50 samples 1493 audio 300s 194s
+test shard 0 view 50/50 samples 1493 audio 300s 198s
+SHARD_DONE test 0 50 198

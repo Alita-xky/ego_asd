@@ -1,0 +1,33 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+..test shard 3 16/74032 faces 32 33s
+test shard 3 3216/74032 faces 4357 105s
+test shard 3 6416/74032 faces 10325 196s
+test shard 3 9616/74032 faces 14741 265s
+test shard 3 12816/74032 faces 20277 349s
+test shard 3 16016/74032 faces 24507 419s
+test shard 3 19216/74032 faces 28790 489s
+test shard 3 22416/74032 faces 32904 555s
+test shard 3 25616/74032 faces 37671 631s
+test shard 3 28816/74032 faces 41881 700s
+test shard 3 32016/74032 faces 45922 767s
+test shard 3 35216/74032 faces 51112 847s
+test shard 3 38416/74032 faces 54327 903s
+test shard 3 41616/74032 faces 57666 960s
+test shard 3 44816/74032 faces 60926 1018s
+test shard 3 48016/74032 faces 65628 1092s
+test shard 3 51216/74032 faces 70965 1174s
+test shard 3 54416/74032 faces 76534 1251s
+test shard 3 57616/74032 faces 81461 1322s
+test shard 3 60816/74032 faces 85198 1378s
+test shard 3 64016/74032 faces 89088 1436s
+test shard 3 67216/74032 faces 92304 1490s
+test shard 3 70416/74032 faces 95559 1544s
+test shard 3 73616/74032 faces 98779 1596s
+SHARD_DONE test 3 222093 296125 99195 1603

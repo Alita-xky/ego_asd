@@ -1,0 +1,1 @@
+{"conv": "C25wkwAMB-w", "split": "test", "duration": 910.0, "W": 1920, "H": 1080, "rows": 21139, "rows_outside": 0, "tracks": 246, "track_rows": 21146, "samples": 16546, "faces_at_samples": 21139, "max_faces": 4, "over_k8": 0, "labelled_pos": 6839, "labelled_neg": 14300, "det_frames": 8279, "kps_matched": 10469, "kps_fallback_tracks": 2, "seconds": 612}

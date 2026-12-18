@@ -1,0 +1,388 @@
+{
+ "src": "ego4d",
+ "args": {
+  "srcs": "egocom,easycom9,ego4d",
+  "s1": "/home/ma-user/modelarts/user-job-dir/ego_asd/s1x/P1_s1",
+  "s2": "/home/ma-user/modelarts/user-job-dir/ego_asd/temporal/P1_ctx",
+  "win": "/home/ma-user/modelarts/user-job-dir/ego_asd/temporal/P1_ctx",
+  "proj": "",
+  "t": 0.5,
+  "thr": 0.14,
+  "device": "npu:0",
+  "out": "/home/ma-user/modelarts/user-job-dir/ego_asd/ident/runs_P1",
+  "limit": 0
+ },
+ "counts": {
+  "gt": 168651,
+  "miss": 57041,
+  "fa": 17878,
+  "conf": 27428,
+  "off_gt": 20961,
+  "off_hit": 5642,
+  "off_known": 19446,
+  "off_known_hit": 5348,
+  "off_named": 70821,
+  "off_named_ok": 2170,
+  "windows": 296125
+ },
+ "views": {
+  "0": {
+   "chunks": 304,
+   "faces": 81,
+   "clusters": 21,
+   "crops_missing": 0,
+   "sec": 39
+  },
+  "1": {
+   "chunks": 87,
+   "faces": 15,
+   "clusters": 12,
+   "crops_missing": 0,
+   "sec": 21
+  },
+  "2": {
+   "chunks": 316,
+   "faces": 185,
+   "clusters": 25,
+   "crops_missing": 0,
+   "sec": 41
+  },
+  "3": {
+   "chunks": 160,
+   "faces": 56,
+   "clusters": 21,
+   "crops_missing": 0,
+   "sec": 29
+  },
+  "4": {
+   "chunks": 160,
+   "faces": 74,
+   "clusters": 11,
+   "crops_missing": 0,
+   "sec": 23
+  },
+  "5": {
+   "chunks": 149,
+   "faces": 76,
+   "clusters": 5,
+   "crops_missing": 0,
+   "sec": 30
+  },
+  "6": {
+   "chunks": 345,
+   "faces": 220,
+   "clusters": 24,
+   "crops_missing": 0,
+   "sec": 45
+  },
+  "7": {
+   "chunks": 227,
+   "faces": 122,
+   "clusters": 16,
+   "crops_missing": 0,
+   "sec": 30
+  },
+  "8": {
+   "chunks": 204,
+   "faces": 42,
+   "clusters": 16,
+   "crops_missing": 0,
+   "sec": 25
+  },
+  "9": {
+   "chunks": 261,
+   "faces": 139,
+   "clusters": 17,
+   "crops_missing": 0,
+   "sec": 32
+  },
+  "10": {
+   "chunks": 255,
+   "faces": 197,
+   "clusters": 8,
+   "crops_missing": 0,
+   "sec": 38
+  },
+  "11": {
+   "chunks": 245,
+   "faces": 40,
+   "clusters": 14,
+   "crops_missing": 0,
+   "sec": 33
+  },
+  "12": {
+   "chunks": 120,
+   "faces": 65,
+   "clusters": 8,
+   "crops_missing": 0,
+   "sec": 20
+  },
+  "13": {
+   "chunks": 214,
+   "faces": 151,
+   "clusters": 12,
+   "crops_missing": 0,
+   "sec": 31
+  },
+  "14": {
+   "chunks": 278,
+   "faces": 168,
+   "clusters": 15,
+   "crops_missing": 0,
+   "sec": 35
+  },
+  "15": {
+   "chunks": 77,
+   "faces": 27,
+   "clusters": 16,
+   "crops_missing": 0,
+   "sec": 21
+  },
+  "16": {
+   "chunks": 190,
+   "faces": 42,
+   "clusters": 22,
+   "crops_missing": 0,
+   "sec": 24
+  },
+  "17": {
+   "chunks": 156,
+   "faces": 97,
+   "clusters": 8,
+   "crops_missing": 0,
+   "sec": 23
+  },
+  "18": {
+   "chunks": 75,
+   "faces": 13,
+   "clusters": 7,
+   "crops_missing": 0,
+   "sec": 15
+  },
+  "19": {
+   "chunks": 208,
+   "faces": 31,
+   "clusters": 27,
+   "crops_missing": 0,
+   "sec": 39
+  },
+  "20": {
+   "chunks": 250,
+   "faces": 93,
+   "clusters": 24,
+   "crops_missing": 0,
+   "sec": 38
+  },
+  "21": {
+   "chunks": 163,
+   "faces": 77,
+   "clusters": 8,
+   "crops_missing": 0,
+   "sec": 30
+  },
+  "22": {
+   "chunks": 115,
+   "faces": 67,
+   "clusters": 6,
+   "crops_missing": 0,
+   "sec": 19
+  },
+  "23": {
+   "chunks": 71,
+   "faces": 21,
+   "clusters": 7,
+   "crops_missing": 0,
+   "sec": 20
+  },
+  "24": {
+   "chunks": 223,
+   "faces": 44,
+   "clusters": 15,
+   "crops_missing": 0,
+   "sec": 29
+  },
+  "25": {
+   "chunks": 26,
+   "faces": 2,
+   "clusters": 3,
+   "crops_missing": 0,
+   "sec": 4
+  },
+  "26": {
+   "chunks": 146,
+   "faces": 19,
+   "clusters": 9,
+   "crops_missing": 0,
+   "sec": 18
+  },
+  "27": {
+   "chunks": 105,
+   "faces": 15,
+   "clusters": 10,
+   "crops_missing": 0,
+   "sec": 17
+  },
+  "28": {
+   "chunks": 279,
+   "faces": 185,
+   "clusters": 12,
+   "crops_missing": 0,
+   "sec": 37
+  },
+  "29": {
+   "chunks": 212,
+   "faces": 113,
+   "clusters": 15,
+   "crops_missing": 0,
+   "sec": 35
+  },
+  "30": {
+   "chunks": 235,
+   "faces": 75,
+   "clusters": 18,
+   "crops_missing": 0,
+   "sec": 37
+  },
+  "31": {
+   "chunks": 133,
+   "faces": 47,
+   "clusters": 10,
+   "crops_missing": 0,
+   "sec": 29
+  },
+  "32": {
+   "chunks": 278,
+   "faces": 107,
+   "clusters": 19,
+   "crops_missing": 0,
+   "sec": 42
+  },
+  "33": {
+   "chunks": 218,
+   "faces": 84,
+   "clusters": 18,
+   "crops_missing": 0,
+   "sec": 29
+  },
+  "34": {
+   "chunks": 208,
+   "faces": 10,
+   "clusters": 9,
+   "crops_missing": 0,
+   "sec": 30
+  },
+  "35": {
+   "chunks": 288,
+   "faces": 95,
+   "clusters": 20,
+   "crops_missing": 0,
+   "sec": 50
+  },
+  "36": {
+   "chunks": 304,
+   "faces": 166,
+   "clusters": 24,
+   "crops_missing": 0,
+   "sec": 44
+  },
+  "37": {
+   "chunks": 195,
+   "faces": 66,
+   "clusters": 16,
+   "crops_missing": 0,
+   "sec": 27
+  },
+  "38": {
+   "chunks": 190,
+   "faces": 93,
+   "clusters": 19,
+   "crops_missing": 0,
+   "sec": 25
+  },
+  "39": {
+   "chunks": 417,
+   "faces": 314,
+   "clusters": 11,
+   "crops_missing": 0,
+   "sec": 58
+  },
+  "40": {
+   "chunks": 210,
+   "faces": 91,
+   "clusters": 13,
+   "crops_missing": 0,
+   "sec": 27
+  },
+  "41": {
+   "chunks": 53,
+   "faces": 19,
+   "clusters": 7,
+   "crops_missing": 0,
+   "sec": 15
+  },
+  "42": {
+   "chunks": 293,
+   "faces": 70,
+   "clusters": 24,
+   "crops_missing": 0,
+   "sec": 35
+  },
+  "43": {
+   "chunks": 143,
+   "faces": 88,
+   "clusters": 9,
+   "crops_missing": 0,
+   "sec": 20
+  },
+  "44": {
+   "chunks": 48,
+   "faces": 25,
+   "clusters": 3,
+   "crops_missing": 0,
+   "sec": 16
+  },
+  "45": {
+   "chunks": 276,
+   "faces": 167,
+   "clusters": 11,
+   "crops_missing": 0,
+   "sec": 43
+  },
+  "46": {
+   "chunks": 246,
+   "faces": 71,
+   "clusters": 17,
+   "crops_missing": 0,
+   "sec": 29
+  },
+  "47": {
+   "chunks": 370,
+   "faces": 29,
+   "clusters": 12,
+   "crops_missing": 0,
+   "sec": 45
+  },
+  "48": {
+   "chunks": 399,
+   "faces": 317,
+   "clusters": 12,
+   "crops_missing": 0,
+   "sec": 51
+  },
+  "49": {
+   "chunks": 78,
+   "faces": 37,
+   "clusters": 6,
+   "crops_missing": 0,
+   "sec": 21
+  }
+ },
+ "DER": 0.6069,
+ "miss": 0.3382,
+ "fa": 0.106,
+ "conf": 0.1626,
+ "off_recall": 0.2692,
+ "off_recall_known": 0.275,
+ "off_prec": 0.0306,
+ "off_named": 70821
+}

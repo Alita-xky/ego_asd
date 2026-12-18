@@ -1,0 +1,69 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+{"model": "dolphin_sep", "params_M_total_trainable": [13.18, 8.3], "train_samples": 45663, "device": "npu:0"}
+./home/ma-user/modelarts/user-job-dir/ego_asd/third_party/dolphin/look2hear/models/dolphin.py:155: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  x_downup = torch.nn.functional.upsample(input=x_down, size=x.shape[1])
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/code/avsl/train.py", line 147, in <module>
+    main()
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/code/avsl/train.py", line 117, in main
+    L = losses(model(b), b); loss = sum(L.values()); opt.zero_grad(); loss.backward(); opt.step()
+               ^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/code/avsl/models.py", line 172, in forward
+    ft = self.face_tokens(b)
+         ^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/code/avsl/models.py", line 163, in face_tokens
+    x = self.sep(x)[0]
+        ^^^^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/third_party/dolphin/look2hear/models/dolphin.py", line 846, in forward
+    x, _ = self.dec_stages[idx](x, pos_k)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/third_party/dolphin/look2hear/models/dolphin.py", line 764, in forward
+    x = self.g_block_2(x, pos_k)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/third_party/dolphin/look2hear/models/dolphin.py", line 298, in forward
+    x = self.block['FFN'](x)
+        ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/third_party/dolphin/look2hear/models/dolphin.py", line 68, in forward
+    y = y.permute(0, 2, 1).contiguous()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: NPU out of memory. Tried to allocate 242.00 MiB (NPU 0; 60.96 GiB total capacity; 57.80 GiB already allocated; 57.80 GiB current active; 19.46 MiB free; 59.24 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.
+[ERROR] 2026-11-22-13:31:24 (PID:611395, Device:0, RankID:-1) ERR99999 UNKNOWN applicaiton exception

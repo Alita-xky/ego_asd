@@ -1,0 +1,23 @@
+day_2__con_1__part1 P1 {'frames': 217, 'audio_P1': 0.269, 'audio_P2': -0.053, 'audio_P3': -0.177}
+day_2__con_1__part1 P2 {'frames': 264, 'audio_P1': -0.222, 'audio_P2': 0.142, 'audio_P3': -0.036}
+day_2__con_1__part1 P3 {'frames': 264, 'audio_P1': 0.007, 'audio_P2': 0.203, 'audio_P3': 0.324}
+day_2__con_1__part2 P1 {'frames': 255, 'audio_P1': 0.503, 'audio_P2': -0.39, 'audio_P3': -0.379}
+day_2__con_1__part2 P2 {'frames': 432, 'audio_P1': 0.021, 'audio_P2': 0.502, 'audio_P3': 0.03}
+day_2__con_1__part2 P3 {'frames': 464, 'audio_P1': -0.209, 'audio_P2': -0.041, 'audio_P3': 0.378}
+day_2__con_1__part3 P1 {'frames': 421, 'audio_P1': 0.583, 'audio_P2': -0.361, 'audio_P3': -0.249}
+day_2__con_1__part3 P2 {'frames': 488, 'audio_P1': -0.18, 'audio_P2': 0.512, 'audio_P3': -0.266}
+day_2__con_1__part3 P3 {'frames': 297, 'audio_P1': -0.168, 'audio_P2': -0.337, 'audio_P3': 0.532}
+day_2__con_1__part4 P1 {'frames': 313, 'audio_P1': 0.574, 'audio_P2': -0.285, 'audio_P3': -0.327}
+day_2__con_1__part4 P2 {'frames': 275, 'audio_P1': -0.627, 'audio_P2': 0.566, 'audio_P3': -0.431}
+day_2__con_1__part4 P3 {'frames': 180, 'audio_P1': -0.252, 'audio_P2': -0.416, 'audio_P3': 0.653}
+day_2__con_1__part5 P1 {'frames': 202, 'audio_P1': 0.521, 'audio_P2': -0.414, 'audio_P3': -0.156}
+day_2__con_1__part5 P2 {'frames': 195, 'audio_P1': -0.184, 'audio_P2': 0.556, 'audio_P3': -0.137}
+day_2__con_1__part5 P3 {'frames': 220, 'audio_P1': -0.179, 'audio_P2': -0.055, 'audio_P3': 0.663}
+day_2__con_2__part1 P1 {'frames': 76, 'audio_P1': 0.345, 'audio_P2': -0.093}
+day_2__con_2__part1 P2 {'frames': 456, 'audio_P1': 0.47, 'audio_P2': 0.313}
+day_2__con_2__part2 P1 {'frames': 425, 'audio_P1': 0.414, 'audio_P2': 0.078}
+day_2__con_2__part2 P2 {'frames': 836, 'audio_P1': 0.088, 'audio_P2': 0.473}
+day_2__con_2__part3 P1 {'frames': 253, 'audio_P1': 0.049, 'audio_P2': 0.074}
+day_2__con_2__part3 P2 {'frames': 584, 'audio_P1': 0.123, 'audio_P2': 0.339}
+day_2__con_2__part4 P1 {'frames': 117, 'audio_P1': 0.148, 'audio_P2': -0.022}
+day_2__con_2__part4 P2 {'frames': 261, 'audio_P1': 0.029, 'audio_P2': 0.14}

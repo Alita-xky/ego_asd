@@ -1,0 +1,28 @@
+12-08_00:04 SEED3 start card 7
+12-08_00:04 SEED2 start card 7
+12-08_07:04 SEED2 trained /home/ma-user/modelarts/user-job-dir/ego_asd/percep/P7s2/ckpt/best_ep05.pt
+12-08_07:48 SEED3 trained /home/ma-user/modelarts/user-job-dir/ego_asd/percep/P7s3/ckpt/best_ep07.pt
+12-08_09:00 SEED2 s2 TEST egocom {"face_AP": 0.904, "wearer_AP": 0.913, "off_AP": 0.8647, "bce": 0.1663, "trained_on": true, "face_AP_stage1": 0.8989, "targets": 89648, "wearer_AP_s;TEST easycom9 {"face_AP": 0.9492, "wearer_AP": 0.9694, "off_AP": 0.7553, "bce": 0.1346, "trained_on": true, "face_AP_stage1": 0.9424, "targets": 47518, "wearer_;TEST ego4d {"face_AP": 0.6926, "wearer_AP": 0.9189, "off_AP": 0.2784, "bce": 0.26151, "trained_on": true, "face_AP_stage1": 0.6769, "targets": 394126, "wearer_A;
+SEED2 IDENT FULL easycom9 {"DER": 0.2331, "miss": 0.149, "fa": 0.0539, "conf": 0.0302, "off_recall": 0.5075, "off_recall_known": 0.5155, "off_prec": 0.618, "off_named": 1047}
+SEED2 TRACKEVAL /home/ma-user/modelarts/user-job-dir/ego_asd/ident/seeds_1208/P7s2/FULL_easycom9_tracks.json {"20": {"all": 73.71, "visible": 75.33, "offscreen": 45.0}}
+SEED2 IDENT FULL egocom {"DER": 0.3698, "miss": 0.1538, "fa": 0.1198, "conf": 0.0962, "off_recall": 0.6016, "off_recall_known": 0.616, "off_prec": 0.663, "off_named": 15323}
+SEED2 TRACKEVAL /home/ma-user/modelarts/user-job-dir/ego_asd/ident/seeds_1208/P7s2/FULL_egocom_tracks.json {"20": {"all": 64.74, "visible": 67.42, "offscreen": 0.0}}
+12-08_09:01 SEED2 EA s1 { "name": "EA_P7s2_s1", "run": "/home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/runs/EA_P7s2_s1", "rows": 472336, "positives": 100448, "unscored_rows": 0, "m
+12-08_09:02 SEED2 EA ctx { "name": "EA_P7s2_ctx", "run": "/home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/runs/EA_P7s2_ctx", "rows": 472336, "positives": 100448, "unscored_rows": 0, 
+SEED2 IDENT FULL ego4d {"DER": 0.5928, "miss": 0.3528, "fa": 0.0733, "conf": 0.1668, "off_recall": 0.2626, "off_recall_known": 0.2798, "off_prec": 0.2275, "off_named": 19796}
+12-08_09:04 SEED2 ego4d_ann EGO4D_DER {"clips": 50, "DER_mean": 0.6296, "DER_pooled": 0.6343, "miss": 0.5038, "fa": 0.0449, "conf": 0.0855}
+SEED2 det IDENT FULL ego4d_det {"DER": 0.5772, "miss": 0.334, "fa": 0.0713, "conf": 0.1719, "off_recall": 0.2982, "off_recall_known": 0.3321, "off_prec": 0.4534, "off_named": 6517}
+12-08_09:10 SEED2 ego4d_det EGO4D_DER {"clips": 50, "DER_mean": 0.5584, "DER_pooled": 0.5661, "miss": 0.4187, "fa": 0.0551, "conf": 0.0923}
+12-08_09:10 SEED2 DONE
+12-08_09:52 SEED3 s2 TEST egocom {"face_AP": 0.8992, "wearer_AP": 0.91, "off_AP": 0.8609, "bce": 0.17618, "trained_on": true, "face_AP_stage1": 0.8897, "targets": 89648, "wearer_AP_;TEST easycom9 {"face_AP": 0.949, "wearer_AP": 0.9702, "off_AP": 0.7434, "bce": 0.14075, "trained_on": true, "face_AP_stage1": 0.9418, "targets": 47518, "wearer_;TEST ego4d {"face_AP": 0.7058, "wearer_AP": 0.9185, "off_AP": 0.3407, "bce": 0.2493, "trained_on": true, "face_AP_stage1": 0.6946, "targets": 394126, "wearer_AP;
+SEED3 IDENT FULL easycom9 {"DER": 0.2286, "miss": 0.1395, "fa": 0.0589, "conf": 0.0302, "off_recall": 0.4431, "off_recall_known": 0.4502, "off_prec": 0.6718, "off_named": 841}
+SEED3 TRACKEVAL /home/ma-user/modelarts/user-job-dir/ego_asd/ident/seeds_1208/P7s3/FULL_easycom9_tracks.json {"20": {"all": 74.46, "visible": 76.0, "offscreen": 43.09}}
+SEED3 IDENT FULL egocom {"DER": 0.3781, "miss": 0.1506, "fa": 0.1269, "conf": 0.1006, "off_recall": 0.5896, "off_recall_known": 0.605, "off_prec": 0.6429, "off_named": 15493}
+SEED3 TRACKEVAL /home/ma-user/modelarts/user-job-dir/ego_asd/ident/seeds_1208/P7s3/FULL_egocom_tracks.json {"20": {"all": 64.77, "visible": 67.54, "offscreen": 0.0}}
+12-08_09:53 SEED3 EA s1 { "name": "EA_P7s3_s1", "run": "/home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/runs/EA_P7s3_s1", "rows": 472336, "positives": 100448, "unscored_rows": 0, "m
+12-08_09:54 SEED3 EA ctx { "name": "EA_P7s3_ctx", "run": "/home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/runs/EA_P7s3_ctx", "rows": 472336, "positives": 100448, "unscored_rows": 0, 
+SEED3 IDENT FULL ego4d {"DER": 0.5298, "miss": 0.3217, "fa": 0.0743, "conf": 0.1338, "off_recall": 0.2823, "off_recall_known": 0.2997, "off_prec": 0.2455, "off_named": 17258}
+12-08_09:56 SEED3 ego4d_ann EGO4D_DER {"clips": 50, "DER_mean": 0.5911, "DER_pooled": 0.5907, "miss": 0.4458, "fa": 0.057, "conf": 0.0878}
+SEED3 det IDENT FULL ego4d_det {"DER": 0.5446, "miss": 0.3378, "fa": 0.07, "conf": 0.1368, "off_recall": 0.2481, "off_recall_known": 0.2769, "off_prec": 0.5171, "off_named": 4732}
+12-08_10:03 SEED3 ego4d_det EGO4D_DER {"clips": 50, "DER_mean": 0.5386, "DER_pooled": 0.5421, "miss": 0.3923, "fa": 0.0624, "conf": 0.0874}
+12-08_10:03 SEED3 DONE

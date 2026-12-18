@@ -1,0 +1,172 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+\usepackage[fontset=macnew]{ctex}
+\usepackage{booktabs,graphicx,tikz,xcolor,array,amssymb}
+\usetikzlibrary{arrows.meta,positioning,fit}
+
+% ---------- 简洁样式 ----------
+\definecolor{ink}{HTML}{0B0B0B}\definecolor{ink2}{HTML}{52514E}\definecolor{acc}{HTML}{2A78D6}
+\definecolor{cA}{HTML}{2A78D6}\definecolor{cB}{HTML}{EB6834}\definecolor{cC}{HTML}{1BAF7A}\definecolor{cD}{HTML}{EDA100}
+\definecolor{soft}{HTML}{F3F2EF}
+\setbeamertemplate{navigation symbols}{}
+\setbeamercolor{normal text}{fg=ink}\setbeamercolor{structure}{fg=acc}
+\setbeamercolor{frametitle}{fg=ink}\setbeamerfont{frametitle}{size=\large,series=\bfseries}
+\setbeamertemplate{frametitle}{\vspace*{0.6em}\insertframetitle\par\vspace{-0.35em}{\color{acc}\rule{\linewidth}{0.6pt}}}
+\setbeamertemplate{footline}{\hfill{\color{ink2}\scriptsize\insertframenumber\,/\,\inserttotalframenumber}\hspace*{1.2em}\vspace*{0.7em}}
+\setbeamertemplate{itemize items}{\color{acc}\textbullet}
+\setbeamertemplate{itemize subitem}{\color{ink2}--}
+\setlength{\leftmargini}{1.1em}
+\newcommand{\muted}[1]{{\color{ink2}#1}}
+\makeatletter\newcommand{\tabinput}[1]{\@@input #1 }\makeatother
+\newcommand{\ok}{\leavevmode{\color{cC}$\checkmark$}}
+\tikzset{box/.style={draw=ink2!60,rounded corners=2pt,fill=soft,align=center,font=\scriptsize,inner sep=4pt,minimum height=2.2em},
+         hl/.style={box,draw=acc,fill=acc!8},arr/.style={-{Stealth[length=4pt]},ink2,line width=0.6pt}}
+\newcommand{\dg}{$^\circ$}
+\title{第一人称视角下：谁在说、在哪、是谁}
+\date{2026 年 12 月 1 日}
+
+\begin{document}
+
+\begin{frame}[plain]
+  \vspace{2.6em}
+  {\Large\bfseries 第一人称视角下：谁在说、在哪、是谁}\par\vspace{0.5em}
+  {\large 新方法汇报}\par
+  {\color{acc}\rule{0.55\linewidth}{0.6pt}}\par\vspace{1.2em}
+  {\small 2026 年 12 月 1 日}
+\end{frame}
+
+% ---------------------------------------------------------------
+\begin{frame}{问题：画面外的人也要知道谁在说、在哪、是谁}
+\vspace{1em}\centering\large\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+ & \textbf{画面里的人} & \textbf{画面外的人} & \textbf{戴眼镜的人} \\ \midrule
+\textbf{谁在说} & \ok & \ok & \ok \\
+\textbf{在哪} & 脸的位置 & 左右多少度 & -- \\
+\textbf{是谁} & 脸 + 声音 & 声音 & -- \\
+\bottomrule
+\end{tabular}\par\vspace{1.5em}
+\muted{三个第一人称数据集（EgoCom、EasyCom、Ego4D），一套模型}
+\end{frame}
+
+% ---------------------------------------------------------------
+\begin{frame}{方法：感知块判断谁在说，记忆块认出是谁}
+\centering\vspace{0.5em}
+\begin{tikzpicture}[x=1cm,y=1cm,scale=0.92,transform shape]
+\node[box,minimum width=2.6cm] (g) at (0,1.0) {左右耳的时间差};
+\node[box,minimum width=2.6cm] (w) at (0,0) {声音内容\\\muted{Whisper}};
+\node[box,minimum width=2.6cm] (f) at (0,-1.0) {每张脸的嘴\\\muted{DOLPHIN}};
+\node[hl,minimum width=2.1cm,minimum height=3.3cm] (p) at (3.55,0) {\textbf{感知块}\\[0.3em]每 0.2 秒};
+\node[box,minimum width=2.9cm,minimum height=1.6em] (o1) at (7.0,1.2) {每张脸在说吗};
+\node[box,minimum width=2.9cm,minimum height=1.6em] (o2) at (7.0,0.4) {戴眼镜的人在说吗};
+\node[box,minimum width=2.9cm,minimum height=1.6em] (o3) at (7.0,-0.4) {画面外有人在说吗};
+\node[box,minimum width=2.9cm,minimum height=1.6em] (o4) at (7.0,-1.2) {偏左右多少度};
+\node[box,minimum width=2.2cm,minimum height=3.3cm] (c) at (10.55,0) {前后 3 秒\\重新打分};
+\node[hl,minimum width=3.0cm,minimum height=2.6em,draw=cB,fill=cB!8] (m) at (10.55,-2.75) {\textbf{记忆块}\\每人一格：脸 + 声音};
+\node[box,minimum width=3.2cm,minimum height=2.6em] (r) at (6.2,-2.75) {谁在说、在哪、是谁};
+\foreach \s in {g,w,f} \draw[arr] (\s.east) -- (\s.east -| p.west);
+\foreach \s in {o1,o2,o3,o4} \draw[arr] (\s.west -| p.east) -- (\s.west);
+\foreach \s in {o1,o2,o3,o4} \draw[arr] (\s.east) -- (\s.east -| c.west);
+\draw[arr] (c) -- (m); \draw[arr] (m) -- (r);
+\end{tikzpicture}\par\vspace{1em}
+\muted{新在：画面外和戴眼镜的人，跟每张脸一起判}
+\end{frame}
+
+% ---------------------------------------------------------------
+\begin{frame}{记忆块：四条规则，不用训练}
+\vspace{1em}
+\large\begin{enumerate}\setlength{\itemsep}{0.9em}
+\item 新出现一张脸：像已有的某人，就归给他；不像就新开一格
+\item 某张脸在说：把这段声音记进他的格子
+\item 两格声音像、又从没同时出现：合成一个人
+\item 画面外有人说：在不在画面里的人中，找声音最像的
+\end{enumerate}\par\vspace{1.5em}
+\muted{结果：人走出画面后说话，也能叫出他是谁}
+\end{frame}
+
+% ---------------------------------------------------------------
+\begin{frame}{谁在说：EgoCom、EasyCom 最好，Ego4D 差 3.6}
+\centering\vspace{0.5em}\large\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+人脸 AP ↑ & EgoCom & EasyCom & Ego4D \\ \midrule
+TalkNet（直接用） & 33.9 & 60.7 & 41.2 \\
+LoCoNet（直接用） & 68.4 & 75.6 & 51.3 \\
+TalkNet（EgoCom 上微调） & 83.9 & 75.3 & -- \\
+GateFusion（EgoCom 上微调） & 86.3 & -- & -- \\
+\muted{已发表最好} & -- & \muted{89.9} & \muted{77.8} \\ \midrule
+\textbf{我们} & \textbf{90.7} & \textbf{94.6} & 74.2 \\
+\bottomrule
+\end{tabular}\par\vspace{1.2em}
+\muted{同一个模型还判：戴眼镜的人在说 91--97，画面外有人在说 35--87}
+\end{frame}
+
+% ---------------------------------------------------------------
+\begin{frame}{在哪：画面里几乎不偏，画面外能分左右}
+\centering\vspace{0.6em}
+\begin{minipage}[t]{0.48\linewidth}\centering
+{\small\textbf{画面里}（EgoCom）}\par\vspace{0.4em}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+ & Zhao 2023 & 我们 \\ \midrule
+位置误差 ↓ & 89 像素 & \textbf{4 像素} \\
+没人说却报了 ↓ & 50\% & \textbf{5\%} \\
+\bottomrule
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}\centering
+{\small\textbf{分左右}（EgoCom）}\par\vspace{0.4em}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+ & 画面里 & 画面外 \\ \midrule
+直接从声音算 & 71\% & 60\% \\
+我们 & \textbf{98\%} & \textbf{95\%} \\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\vspace{2em}
+\muted{EasyCom 有动作捕捉：画面里角度平均只差 6.5\dg}
+\end{frame}
+
+% ---------------------------------------------------------------
+\begin{frame}{是谁：脸 + 声音一起记最好，EasyCom 已到上限}
+\centering\vspace{0.5em}\large\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+认错率 DER ↓ & EgoCom & EasyCom & Ego4D \\ \midrule
+不记 & 52.6 & 27.3 & 57.8 \\
+只记声音（Ego4D 2022 的做法） & 38.9 & 30.6 & 54.1 \\
+\textbf{我们：脸 + 声音} & \textbf{37.2} & \textbf{24.6} & \textbf{53.7} \\ \midrule
+\muted{上限：同一个人的脸都已归好} & \muted{32.3} & \muted{24.5} & \muted{52.8} \\
+\bottomrule
+\end{tabular}\par\vspace{1.2em}
+\muted{画面外的人被叫对名字：61\% / 44\% / 31\%}
+\end{frame}
+
+% ---------------------------------------------------------------
+\begin{frame}{Ego4D 说话人分离：已经低于文献，但还不能直接比}
+\centering\vspace{0.5em}\large\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}llc@{}}
+\toprule
+同一批 50 段视频 & 人脸 & DER ↓ \\ \midrule
+Ego4D 官方基线 & 自己找 & 79.3 \\
+Intel 2022 & 自己找 & 66.6 \\
+我们 & 人工标的 & 60.0 \\
+我们 & 自己找 & \muted{今晚出} \\
+\bottomrule
+\end{tabular}\par\vspace{1.2em}
+\muted{Ego4D 上主要错在“没听出有人在说”，不是认错人}
+\end{frame}
+
+% ---------------------------------------------------------------
+\begin{frame}{接下来}
+\vspace{1em}\large\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}ll@{}}
+重训：直接报角度，拔掉耳麦也不掉 & \muted{今晚} \\
+Ego4D 自己找脸 & \muted{今晚} \\
+对照：学出来的记忆 AVR-Net & \muted{今天} \\
+对手用同样三个数据集重训 & \muted{明天} \\
+消融：去掉语音 / 时间差 / 脸 & \muted{本周} \\
+\end{tabular}\par\vspace{1.5em}
+\muted{目标：Interspeech 2027（2 月 9 日截稿）}
+\end{frame}
+
+\end{document}

@@ -1,0 +1,9 @@
+{
+ "name": "talknet_ava",
+ "subset": "large",
+ "rows": 157483,
+ "positives": 34186,
+ "chance": 21.7,
+ "tracks": 1067,
+ "mAP": 48.54
+}

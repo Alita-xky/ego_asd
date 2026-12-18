@@ -1,0 +1,10 @@
+{
+ "sec_per_step": 0.072,
+ "steps_per_epoch": 14460,
+ "est_min_per_epoch": 17.2,
+ "val_smoke": {
+  "egocom": 1.0371588349342347,
+  "easycom": 1.1765225410461424,
+  "ava": 0.944467282295227
+ }
+}

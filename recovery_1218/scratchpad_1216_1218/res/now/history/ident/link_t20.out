@@ -1,0 +1,3 @@
+IDENT M_voice_arc_t20 egocom {"DER": 0.3771, "miss": 0.1058, "fa": 0.161, "conf": 0.1103, "off_recall": 0.599, "off_recall_known": 0.6132, "off_prec": 0.6318, "off_named": 16066}
+IDENT M_voice_arc_t20 easycom9 {"DER": 0.2511, "miss": 0.1615, "fa": 0.0576, "conf": 0.032, "off_recall": 0.4031, "off_recall_known": 0.4088, "off_prec": 0.6385, "off_named": 805}
+IDENT M_voice_arc_t20 ego4d {"DER": 0.5339, "miss": 0.3114, "fa": 0.0924, "conf": 0.1301, "off_recall": 0.3136, "off_recall_known": 0.3346, "off_prec": 0.2412, "off_named": 18396}

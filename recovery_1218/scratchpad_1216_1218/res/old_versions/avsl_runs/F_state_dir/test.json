@@ -1,0 +1,71 @@
+{
+ "loss": 0.06807561146366252,
+ "samples": 104783,
+ "E1_mean": 12.479521487167204,
+ "E1_std": 14.225013401772534,
+ "E2_mean": 7.55570623554579,
+ "E2_std": 8.140467307356785,
+ "scored_samples": 26333,
+ "invalid": 514,
+ "true_speakers": 26918,
+ "samples_with_speaker": 26844,
+ "invalid_rate": 0.019095029348391412,
+ "false_alarm_rate": 0.2677350235440537,
+ "samples_without_speaker": 77939,
+ "face_AP": 0.7856130476677865,
+ "E1_px": 94.2897179030411,
+ "E2_px": 57.08755822412375,
+ "breakdown": {
+  "fa_faces": 0.4859,
+  "fa_nofaces": 0.0,
+  "fa_wearer": 0.2529,
+  "fa_outside": 0.4297,
+  "fa_nobody": 0.647
+ },
+ "breakdown_n": {
+  "fa_faces": 42946,
+  "fa_nofaces": 34993,
+  "fa_wearer": 15423,
+  "fa_outside": 3875,
+  "fa_nobody": 23648
+ },
+ "state_acc": 0.7067,
+ "gated": {
+  "fa_faces": 0.2074,
+  "fa_wearer": 0.0528,
+  "fa_outside": 0.1804,
+  "fa_nobody": 0.3128,
+  "miss": 0.1098,
+  "face_AP": 0.8288335501108617
+ },
+ "direction": {
+  "all": {
+   "n": 24183,
+   "bin_acc": 0.8371,
+   "bin_pm1": 0.9564,
+   "mae_ms": 0.0454,
+   "lr_acc": 0.9626,
+   "ref_gcc_mae_ms": 0.0576,
+   "ref_gcc_lr_acc": 0.6584
+  },
+  "outside": {
+   "n": 8251,
+   "bin_acc": 0.7535,
+   "bin_pm1": 0.9013,
+   "mae_ms": 0.0667,
+   "lr_acc": 0.9466,
+   "ref_gcc_mae_ms": 0.1056,
+   "ref_gcc_lr_acc": 0.5997
+  },
+  "visible": {
+   "n": 15932,
+   "bin_acc": 0.8804,
+   "bin_pm1": 0.9849,
+   "mae_ms": 0.0343,
+   "lr_acc": 0.9767,
+   "ref_gcc_mae_ms": 0.0328,
+   "ref_gcc_lr_acc": 0.7101
+  }
+ },
+ "ckpt": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_runs/F_state_dir/ckpt/best_ep28.pt"
+}

@@ -1,0 +1,9 @@
+{
+ "name": "EA_P5ctx",
+ "run": "/home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/runs/EA_P5ctx",
+ "rows": 472336,
+ "positives": 100448,
+ "unscored_rows": 0,
+ "mAP": 72.06,
+ "plain_AP": 72.06
+}

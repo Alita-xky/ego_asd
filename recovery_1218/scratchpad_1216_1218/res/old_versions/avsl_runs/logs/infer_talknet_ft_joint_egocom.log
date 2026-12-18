@@ -1,0 +1,35 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+day_1__con_4__part1 P1 rows 4822 31s
+day_1__con_4__part1 P2 rows 4940 13s
+day_1__con_4__part1 P3 rows 3700 11s
+day_1__con_4__part2 P1 rows 5761 18s
+day_1__con_4__part2 P2 rows 5510 15s
+day_1__con_4__part2 P3 rows 4349 13s
+day_1__con_4__part3 P1 rows 6945 20s
+day_1__con_4__part3 P2 rows 6868 19s
+day_1__con_4__part3 P3 rows 4962 15s
+day_1__con_4__part4 P1 rows 5646 16s
+day_1__con_4__part4 P2 rows 6419 16s
+day_1__con_4__part4 P3 rows 6040 17s
+day_4__con_5 P1 rows 8076 31s
+day_4__con_5 P2 rows 10295 35s
+day_4__con_5 P3 rows 6821 24s
+day_5__con_1 P1 rows 76622 182s
+day_5__con_1 P2 rows 48513 120s
+day_5__con_4 P1 rows 13959 43s
+day_5__con_4 P2 rows 17988 49s
+day_5__con_4 P3 rows 22425 69s
+day_5__con_7 P1 rows 37867 92s
+day_5__con_7 P2 rows 34858 95s
+day_5__con_7 P3 rows 24524 62s
+day_6__con_4 P1 rows 20784 52s
+day_6__con_4 P2 rows 21248 57s
+day_6__con_4 P3 rows 43738 98s
+INFER_DONE talknet_ft_joint 26

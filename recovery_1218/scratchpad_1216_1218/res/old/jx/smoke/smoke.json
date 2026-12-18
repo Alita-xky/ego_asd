@@ -1,0 +1,8 @@
+{
+ "sec_per_step": NaN,
+ "steps_per_epoch": 6046,
+ "est_min_per_epoch": NaN,
+ "val_smoke": {
+  "ego4d": 1.3459797382354737
+ }
+}

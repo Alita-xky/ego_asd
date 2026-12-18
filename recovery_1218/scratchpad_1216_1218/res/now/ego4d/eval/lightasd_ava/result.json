@@ -1,0 +1,9 @@
+{
+ "name": "lightasd_ava",
+ "run": "",
+ "rows": 472336,
+ "positives": 100448,
+ "unscored_rows": 0,
+ "mAP": 45.22,
+ "plain_AP": 45.21
+}

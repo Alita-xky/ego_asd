@@ -1,0 +1,32 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+LightASD_stored incomplete 0 47518
+subset sizes (faces, speaking): {'all': [47518, 14038], 'offscreen': [2217, 526], 'wearer': [12726, 2167], 'overlap': [6678, 4130], 'motion': [4668, 1400], 'multiface': [46782, 13896], 'small': [765, 64], 'side': [3074, 770], 'occluded': [1237, 304], 'faceover': [0, 0], 'truncated': [857, 281]}
+AP              all offscreen    wearer   overlap    motion multiface     small      side  occluded  faceover truncated
+EC_W3_s1                  0.908     0.679     0.756     0.882     0.835     0.909     0.699     0.803     0.689       nan     0.775
+EC_W3_s1_gated            0.906     0.689     0.758     0.876     0.831     0.907     0.687     0.797     0.656       nan     0.738
+EC_W3_s2                  0.890     0.630     0.736     0.864     0.805     0.891     0.700     0.732     0.643       nan     0.662
+EC_W3_s2_gated            0.885     0.656     0.732     0.859     0.797     0.886     0.659     0.715     0.612       nan     0.613
+EC_W3_s3                  0.894     0.635     0.744     0.870     0.812     0.896     0.665     0.757     0.703       nan     0.738
+EC_W3_s3_gated            0.893     0.648     0.752     0.866     0.810     0.894     0.641     0.751     0.683       nan     0.712
+EC_G3_s1                  0.869     0.622     0.616     0.883     0.777     0.871     0.634     0.727     0.667       nan     0.793
+EC_G3_s1_gated            0.864     0.631     0.613     0.871     0.773     0.866     0.593     0.714     0.640       nan     0.769
+EC_G3_s2                  0.852     0.631     0.576     0.864     0.743     0.854     0.497     0.662     0.639       nan     0.734
+EC_G3_s2_gated            0.851     0.632     0.578     0.854     0.739     0.853     0.473     0.664     0.622       nan     0.713
+fa@r90          all offscreen    wearer   overlap    motion multiface     small      side  occluded  faceover truncated
+EC_W3_s1                  0.156     0.423     0.159     0.436     0.231     0.156     0.101     0.178     0.221       nan     0.234
+EC_W3_s1_gated            0.160     0.415     0.156     0.486     0.247     0.161     0.111     0.188     0.230       nan     0.259
+EC_W3_s2                  0.177     0.450     0.150     0.462     0.273     0.177     0.116     0.231     0.251       nan     0.304
+EC_W3_s2_gated            0.185     0.426     0.145     0.505     0.289     0.186     0.146     0.244     0.267       nan     0.326
+EC_W3_s3                  0.177     0.396     0.170     0.449     0.265     0.177     0.093     0.217     0.209       nan     0.248
+EC_W3_s3_gated            0.171     0.373     0.163     0.499     0.261     0.172     0.114     0.212     0.211       nan     0.255
+EC_G3_s1                  0.246     0.348     0.233     0.325     0.377     0.244     0.227     0.340     0.407       nan     0.392
+EC_G3_s1_gated            0.257     0.339     0.197     0.356     0.390     0.258     0.244     0.386     0.429       nan     0.410
+EC_G3_s2                  0.279     0.386     0.262     0.370     0.427     0.277     0.220     0.347     0.409       nan     0.391
+EC_G3_s2_gated            0.282     0.351     0.235     0.418     0.438     0.283     0.254     0.375     0.409       nan     0.375

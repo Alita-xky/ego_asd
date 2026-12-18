@@ -1,0 +1,355 @@
+{
+ "egocom": {
+  "faces": 89648,
+  "speaking": 26918,
+  "overall": {
+   "ours": 0.9069,
+   "ours_s1": 0.8969,
+   "talknet_ft_talkset": 0.8388,
+   "lightasd_ft_talkset": 0.8296,
+   "gatefusion": 0.8633
+  },
+  "thr_at_fpr": {
+   "ours": 0.2580006122589111,
+   "ours_s1": 0.4236531972885132,
+   "talknet_ft_talkset": -0.19455369859933852,
+   "lightasd_ft_talkset": 0.10719349384307847,
+   "gatefusion": -0.8755328178405762
+  },
+  "by": {
+   "face_height": {
+    "h<8%": {
+     "n": 115,
+     "pos": 47,
+     "ours": 0.9557,
+     "ours_s1": 0.9351,
+     "talknet_ft_talkset": 0.88,
+     "lightasd_ft_talkset": 0.7958,
+     "gatefusion": 0.9169
+    },
+    "h8-16%": {
+     "n": 27158,
+     "pos": 8928,
+     "ours": 0.948,
+     "ours_s1": 0.9436,
+     "talknet_ft_talkset": 0.8943,
+     "lightasd_ft_talkset": 0.8947,
+     "gatefusion": 0.9052
+    },
+    "h>=16%": {
+     "n": 62375,
+     "pos": 17943,
+     "ours": 0.8798,
+     "ours_s1": 0.8703,
+     "talknet_ft_talkset": 0.8129,
+     "lightasd_ft_talkset": 0.8001,
+     "gatefusion": 0.8407
+    }
+   },
+   "faces_in_window": {
+    "1": {
+     "n": 48495,
+     "pos": 18457,
+     "ours": 0.9182,
+     "ours_s1": 0.9097,
+     "talknet_ft_talkset": 0.8548,
+     "lightasd_ft_talkset": 0.8508,
+     "gatefusion": 0.877
+    },
+    "2": {
+     "n": 40942,
+     "pos": 8430,
+     "ours": 0.8782,
+     "ours_s1": 0.8635,
+     "talknet_ft_talkset": 0.8012,
+     "lightasd_ft_talkset": 0.7722,
+     "gatefusion": 0.8296
+    },
+    "3+": {
+     "n": 211,
+     "pos": 31,
+     "ours": 0.7861,
+     "ours_s1": 0.7371,
+     "talknet_ft_talkset": 0.5957,
+     "lightasd_ft_talkset": 0.7506,
+     "gatefusion": 0.815
+    }
+   },
+   "speakers_at_once": {
+    "1": {
+     "n": 58996,
+     "pos": 26575,
+     "ours": 0.9671,
+     "ours_s1": 0.957,
+     "talknet_ft_talkset": 0.9436,
+     "lightasd_ft_talkset": 0.9286,
+     "gatefusion": 0.9558
+    },
+    "2+": {
+     "n": 446,
+     "pos": 343,
+     "ours": 0.9258,
+     "ours_s1": 0.9173,
+     "talknet_ft_talkset": 0.8691,
+     "lightasd_ft_talkset": 0.8922,
+     "gatefusion": 0.9372
+    }
+   },
+   "outside_voice": {
+    "no": {
+     "n": 86001,
+     "pos": 26860,
+     "ours": 0.9195,
+     "ours_s1": 0.9118,
+     "talknet_ft_talkset": 0.8551,
+     "lightasd_ft_talkset": 0.8501,
+     "gatefusion": 0.877
+    },
+    "yes": {
+     "n": 3647,
+     "pos": 58,
+     "ours": 0.0465,
+     "ours_s1": 0.0456,
+     "talknet_ft_talkset": 0.036,
+     "lightasd_ft_talkset": 0.0378,
+     "gatefusion": 0.0408
+    }
+   },
+   "wearer_voice": {
+    "no": {
+     "n": 68811,
+     "pos": 26773,
+     "ours": 0.9183,
+     "ours_s1": 0.9126,
+     "talknet_ft_talkset": 0.8537,
+     "lightasd_ft_talkset": 0.8471,
+     "gatefusion": 0.8748
+    },
+    "yes": {
+     "n": 20837,
+     "pos": 145,
+     "ours": 0.0789,
+     "ours_s1": 0.0737,
+     "talknet_ft_talkset": 0.0449,
+     "lightasd_ft_talkset": 0.0442,
+     "gatefusion": 0.0696
+    }
+   },
+   "silent_face_while_other_speaks": {
+    "other_face": {
+     "n": 35254,
+     "pos": 26918,
+     "ours": 0.9947,
+     "ours_s1": 0.9928,
+     "talknet_ft_talkset": 0.9859,
+     "lightasd_ft_talkset": 0.9779,
+     "gatefusion": 0.9888
+    },
+    "wearer_or_outside_only": {
+     "n": 51106,
+     "pos": 26918,
+     "ours": 0.9708,
+     "ours_s1": 0.962,
+     "talknet_ft_talkset": 0.9534,
+     "lightasd_ft_talkset": 0.9458,
+     "gatefusion": 0.9641
+    },
+    "nobody": {
+     "n": 57124,
+     "pos": 26918,
+     "ours": 0.9334,
+     "ours_s1": 0.9318,
+     "talknet_ft_talkset": 0.8781,
+     "lightasd_ft_talkset": 0.8809,
+     "gatefusion": 0.8946
+    }
+   },
+   "recall_by_run_length@fpr0.10": {
+    "run<=0.6s": {
+     "pos": 206,
+     "ours": 0.2476,
+     "ours_s1": 0.2621,
+     "talknet_ft_talkset": 0.2136,
+     "lightasd_ft_talkset": 0.1602,
+     "gatefusion": 0.2233
+    },
+    "run0.6-2s": {
+     "pos": 1333,
+     "ours": 0.6654,
+     "ours_s1": 0.6707,
+     "talknet_ft_talkset": 0.4111,
+     "lightasd_ft_talkset": 0.4014,
+     "gatefusion": 0.4996
+    },
+    "run>2s": {
+     "pos": 25379,
+     "ours": 0.9403,
+     "ours_s1": 0.9267,
+     "talknet_ft_talkset": 0.8321,
+     "lightasd_ft_talkset": 0.816,
+     "gatefusion": 0.8704
+    }
+   }
+  },
+  "window": {
+   "outside": {
+    "all": {
+     "n": 104783,
+     "pos": 17050,
+     "ours": 0.8646
+    },
+    "faces0": {
+     "n": 35750,
+     "pos": 13427,
+     "ours": 0.9077
+    },
+    "faces1": {
+     "n": 48495,
+     "pos": 3599,
+     "ours": 0.6671
+    },
+    "faces2+": {
+     "n": 20538,
+     "pos": 24,
+     "ours": 0.1473
+    },
+    "other_voice_no": {
+     "n": 80890,
+     "pos": 16876,
+     "ours": 0.8749
+    },
+    "other_voice_yes": {
+     "n": 23893,
+     "pos": 174,
+     "ours": 0.098
+    },
+    "face_speaking_no": {
+     "n": 77939,
+     "pos": 16992,
+     "ours": 0.8723
+    },
+    "face_speaking_yes": {
+     "n": 26844,
+     "pos": 58,
+     "ours": 0.0549
+    }
+   },
+   "wearer": {
+    "all": {
+     "n": 104783,
+     "pos": 23893,
+     "ours": 0.9114
+    },
+    "faces0": {
+     "n": 35750,
+     "pos": 8480,
+     "ours": 0.9162
+    },
+    "faces1": {
+     "n": 48495,
+     "pos": 10029,
+     "ours": 0.8827
+    },
+    "faces2+": {
+     "n": 20538,
+     "pos": 5384,
+     "ours": 0.9549
+    },
+    "other_voice_no": {
+     "n": 87733,
+     "pos": 23719,
+     "ours": 0.9327
+    },
+    "other_voice_yes": {
+     "n": 17050,
+     "pos": 174,
+     "ours": 0.0885
+    },
+    "face_speaking_no": {
+     "n": 77939,
+     "pos": 23751,
+     "ours": 0.9158
+    },
+    "face_speaking_yes": {
+     "n": 26844,
+     "pos": 142,
+     "ours": 0.1521
+    }
+   }
+  },
+  "angle": {
+   "visible/all": {
+    "n": 15932,
+    "mae": 3.2,
+    "median": 2.6,
+    "within20": 0.99
+   },
+   "visible/spk1": {
+    "n": 15914,
+    "mae": 3.2,
+    "median": 2.6,
+    "within20": 0.99
+   },
+   "visible/wearer_no": {
+    "n": 15932,
+    "mae": 3.2,
+    "median": 2.6,
+    "within20": 0.99
+   },
+   "visible/faces0": {
+    "n": 228,
+    "mae": 5.1,
+    "median": 3.3,
+    "within20": 0.974
+   },
+   "visible/faces1": {
+    "n": 11271,
+    "mae": 3.2,
+    "median": 2.7,
+    "within20": 0.989
+   },
+   "visible/faces2+": {
+    "n": 4433,
+    "mae": 2.9,
+    "median": 2.4,
+    "within20": 0.993
+   },
+   "outside/all": {
+    "n": 8251,
+    "mae": 7.2,
+    "median": 3.3,
+    "within20": 0.913
+   },
+   "outside/spk1": {
+    "n": 8251,
+    "mae": 7.2,
+    "median": 3.3,
+    "within20": 0.913
+   },
+   "outside/wearer_no": {
+    "n": 8251,
+    "mae": 7.2,
+    "median": 3.3,
+    "within20": 0.913
+   },
+   "outside/faces0": {
+    "n": 6796,
+    "mae": 7.4,
+    "median": 3.3,
+    "within20": 0.908
+   },
+   "outside/faces1": {
+    "n": 1397,
+    "mae": 6.2,
+    "median": 3.4,
+    "within20": 0.934
+   },
+   "outside/faces2+": {
+    "n": 58,
+    "mae": 4.5,
+    "median": 3.9,
+    "within20": 1.0
+   }
+  }
+ }
+}

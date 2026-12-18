@@ -1,0 +1,85 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+.test shard 2 32/15734 faces 37 26s
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/code/avsl/dolphin_feats.py", line 140, in <module>
+    main()
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/code/avsl/dolphin_feats.py", line 127, in main
+    f, bi, ki = feats(dm, mouth.to(a.device), fvalid.to(a.device), wav.to(a.device), a.sep)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/code/avsl/dolphin_feats.py", line 84, in feats
+    v = dm.video_encoder(mouth[bi, ki]).permute(0, 2, 1).contiguous()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/third_party/dolphin/look2hear/models/dolphin.py", line 1265, in forward
+    semantic_out = self.semantic_model(x)
+                   ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/third_party/dolphin/look2hear/models/dolphin.py", line 1184, in forward
+    x = layer(x)
+        ^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch/nn/modules/container.py", line 240, in forward
+    input = module(input)
+            ^^^^^^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/third_party/dolphin/look2hear/models/video_compoent.py", line 475, in forward
+    return self.fn(x, **kwargs) + x
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/third_party/dolphin/look2hear/models/video_compoent.py", line 798, in forward
+    x = super().forward(x, *args, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/third_party/dolphin/look2hear/models/video_compoent.py", line 790, in forward
+    return self.attn(x)
+           ^^^^^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/venv/lib/python3.11/site-packages/taylor_series_linear_attention/attention.py", line 223, in forward
+    q, k = map(self.taylor_expand_fn, (q, k))
+    ^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/venv/lib/python3.11/site-packages/taylor_series_linear_attention/attention.py", line 71, in second_taylor_expansion
+    x2 = einsum('... i, ... j -> ... i j', x, x) * (0.5 ** 0.5)
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+RuntimeError: NPU out of memory. Tried to allocate 13.88 GiB (NPU 7; 60.96 GiB total capacity; 38.03 GiB already allocated; 38.03 GiB current active; 2.53 GiB free; 54.50 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.
+[ERROR] 2026-11-26-17:31:38 (PID:919212, Device:7, RankID:-1) ERR99999 UNKNOWN applicaiton exception

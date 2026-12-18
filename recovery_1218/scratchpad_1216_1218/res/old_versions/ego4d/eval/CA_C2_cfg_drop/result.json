@@ -1,0 +1,9 @@
+{
+ "name": "CA_C2_cfg_drop",
+ "run": "/home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/runs/CA_C2_cfg_drop",
+ "rows": 472336,
+ "positives": 100448,
+ "unscored_rows": 0,
+ "mAP": 70.26,
+ "plain_AP": 70.26
+}

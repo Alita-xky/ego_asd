@@ -1,0 +1,96 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+train shard 3 view 1/87 samples 1158 audio 300s 15s
+train shard 3 view 2/87 samples 1151 audio 300s 20s
+train shard 3 view 3/87 samples 1383 audio 300s 25s
+train shard 3 view 4/87 samples 615 audio 300s 30s
+train shard 3 view 5/87 samples 798 audio 300s 34s
+train shard 3 view 6/87 samples 1500 audio 300s 39s
+train shard 3 view 7/87 samples 1480 audio 299s 44s
+train shard 3 view 8/87 samples 1500 audio 300s 49s
+train shard 3 view 9/87 samples 567 audio 300s 53s
+train shard 3 view 10/87 samples 1500 audio 300s 58s
+train shard 3 view 11/87 samples 1004 audio 300s 62s
+train shard 3 view 12/87 samples 1500 audio 299s 68s
+train shard 3 view 13/87 samples 864 audio 300s 72s
+train shard 3 view 14/87 samples 667 audio 300s 76s
+train shard 3 view 15/87 samples 968 audio 300s 79s
+train shard 3 view 16/87 samples 1500 audio 300s 84s
+train shard 3 view 17/87 samples 1053 audio 300s 88s
+train shard 3 view 18/87 samples 1494 audio 300s 92s
+train shard 3 view 19/87 samples 485 audio 300s 94s
+train shard 3 view 20/87 samples 1352 audio 300s 97s
+train shard 3 view 21/87 samples 1489 audio 300s 100s
+train shard 3 view 22/87 samples 657 audio 300s 103s
+train shard 3 view 23/87 samples 949 audio 300s 105s
+train shard 3 view 24/87 samples 1348 audio 300s 109s
+train shard 3 view 25/87 samples 748 audio 300s 111s
+train shard 3 view 26/87 samples 1259 audio 300s 114s
+train shard 3 view 27/87 samples 1499 audio 300s 117s
+train shard 3 view 28/87 samples 483 audio 300s 120s
+train shard 3 view 29/87 samples 468 audio 300s 122s
+train shard 3 view 30/87 samples 1379 audio 300s 125s
+train shard 3 view 31/87 samples 925 audio 300s 128s
+train shard 3 view 32/87 samples 1482 audio 300s 131s
+train shard 3 view 33/87 samples 1157 audio 300s 134s
+train shard 3 view 34/87 samples 1500 audio 299s 138s
+train shard 3 view 35/87 samples 981 audio 300s 142s
+train shard 3 view 36/87 samples 1452 audio 300s 146s
+train shard 3 view 37/87 samples 837 audio 300s 150s
+train shard 3 view 38/87 samples 1488 audio 300s 156s
+train shard 3 view 39/87 samples 761 audio 300s 160s
+train shard 3 view 40/87 samples 846 audio 300s 165s
+train shard 3 view 41/87 samples 1493 audio 300s 170s
+train shard 3 view 42/87 samples 1426 audio 300s 175s
+train shard 3 view 43/87 samples 1500 audio 300s 180s
+train shard 3 view 44/87 samples 409 audio 300s 184s
+train shard 3 view 45/87 samples 1311 audio 300s 189s
+train shard 3 view 46/87 samples 69 audio 300s 193s
+train shard 3 view 47/87 samples 1183 audio 300s 198s
+train shard 3 view 48/87 samples 876 audio 300s 203s
+train shard 3 view 49/87 samples 900 audio 300s 207s
+train shard 3 view 50/87 samples 513 audio 300s 212s
+train shard 3 view 51/87 samples 1211 audio 300s 217s
+train shard 3 view 52/87 samples 1274 audio 300s 222s
+train shard 3 view 53/87 samples 384 audio 300s 227s
+train shard 3 view 54/87 samples 845 audio 300s 231s
+train shard 3 view 55/87 samples 1297 audio 300s 237s
+train shard 3 view 56/87 samples 1476 audio 300s 242s
+train shard 3 view 57/87 samples 1393 audio 300s 248s
+train shard 3 view 58/87 samples 1500 audio 300s 253s
+train shard 3 view 59/87 samples 1079 audio 300s 258s
+train shard 3 view 60/87 samples 1498 audio 299s 264s
+train shard 3 view 61/87 samples 422 audio 300s 268s
+train shard 3 view 62/87 samples 1487 audio 300s 274s
+train shard 3 view 63/87 samples 953 audio 300s 278s
+train shard 3 view 64/87 samples 951 audio 300s 283s
+train shard 3 view 65/87 samples 1500 audio 300s 288s
+train shard 3 view 66/87 samples 588 audio 300s 293s
+train shard 3 view 67/87 samples 687 audio 300s 297s
+train shard 3 view 68/87 samples 1362 audio 300s 302s
+train shard 3 view 69/87 samples 1167 audio 300s 307s
+train shard 3 view 70/87 samples 1452 audio 300s 312s
+train shard 3 view 71/87 samples 1440 audio 300s 317s
+train shard 3 view 72/87 samples 1500 audio 300s 323s
+train shard 3 view 73/87 samples 659 audio 300s 327s
+train shard 3 view 74/87 samples 1471 audio 300s 332s
+train shard 3 view 75/87 samples 888 audio 300s 337s
+train shard 3 view 76/87 samples 1425 audio 300s 342s
+train shard 3 view 77/87 samples 1429 audio 300s 348s
+train shard 3 view 78/87 samples 1426 audio 300s 353s
+train shard 3 view 79/87 samples 727 audio 300s 358s
+train shard 3 view 80/87 samples 877 audio 300s 362s
+train shard 3 view 81/87 samples 188 audio 300s 366s
+train shard 3 view 82/87 samples 938 audio 300s 371s
+train shard 3 view 83/87 samples 1400 audio 300s 376s
+train shard 3 view 84/87 samples 864 audio 300s 381s
+train shard 3 view 85/87 samples 1489 audio 300s 386s
+train shard 3 view 86/87 samples 1061 audio 300s 391s
+train shard 3 view 87/87 samples 1396 audio 300s 396s
+SHARD_DONE train 3 87 397

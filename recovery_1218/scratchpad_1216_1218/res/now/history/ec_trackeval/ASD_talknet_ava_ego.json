@@ -1,0 +1,164 @@
+{
+ "gt": "/home/ma-user/modelarts/user-job-dir/ego_asd/ec/trackgt/egocom_test_gt.json",
+ "pred": "/home/ma-user/modelarts/user-job-dir/ego_asd/ident/tracks/ASD_talknet_ava_ego_egocom_tracks.json",
+ "results": {
+  "20": {
+   "all": {
+    "HOTA": 0.7,
+    "DetA": 0.34,
+    "AssA": 1.44,
+    "LocA_deg": 0.08,
+    "TP": 157,
+    "FN": 45524,
+    "FP": 85,
+    "gt": 45681,
+    "recall": 0.34,
+    "precision": 64.88,
+    "IDF1": 0.67
+   },
+   "visible": {
+    "HOTA": 0.7,
+    "DetA": 0.34,
+    "AssA": 1.44,
+    "LocA_deg": 0.08,
+    "TP": 157,
+    "FN": 45524,
+    "FP": 85,
+    "gt": 45681,
+    "recall": 0.34,
+    "precision": 64.88
+   },
+   "offscreen": {
+    "HOTA": 0.0,
+    "DetA": 0.0,
+    "AssA": 0.0,
+    "LocA_deg": NaN,
+    "TP": 0,
+    "FN": 0,
+    "FP": 0,
+    "gt": 0,
+    "recall": 0.0,
+    "precision": 0.0
+   },
+   "on_and_off": {
+    "HOTA": 0.0,
+    "DetA": 0.0,
+    "AssA": 0.0,
+    "LocA_deg": NaN,
+    "TP": 0,
+    "FN": 0,
+    "FP": 0,
+    "gt": 0,
+    "recall": 0.0,
+    "precision": 0.0
+   },
+   "multi": {
+    "HOTA": 0.79,
+    "DetA": 0.65,
+    "AssA": 0.96,
+    "LocA_deg": 0.0,
+    "TP": 1,
+    "FN": 153,
+    "FP": 0,
+    "gt": 154,
+    "recall": 0.65,
+    "precision": 100.0
+   },
+   "reentry": {
+    "HOTA": 0.0,
+    "DetA": 0.0,
+    "AssA": 0.0,
+    "LocA_deg": NaN,
+    "TP": 0,
+    "FN": 0,
+    "FP": 0,
+    "gt": 0,
+    "recall": 0.0,
+    "precision": 0.0,
+    "n_ids": 0
+   },
+   "n_gt_ids": 52,
+   "n_pred_ids": 32,
+   "thr_deg": 20.0
+  },
+  "10": {
+   "all": {
+    "HOTA": 0.7,
+    "DetA": 0.34,
+    "AssA": 1.45,
+    "LocA_deg": 0.01,
+    "TP": 156,
+    "FN": 45525,
+    "FP": 86,
+    "gt": 45681,
+    "recall": 0.34,
+    "precision": 64.46,
+    "IDF1": 0.67
+   },
+   "visible": {
+    "HOTA": 0.7,
+    "DetA": 0.34,
+    "AssA": 1.45,
+    "LocA_deg": 0.01,
+    "TP": 156,
+    "FN": 45525,
+    "FP": 86,
+    "gt": 45681,
+    "recall": 0.34,
+    "precision": 64.46
+   },
+   "offscreen": {
+    "HOTA": 0.0,
+    "DetA": 0.0,
+    "AssA": 0.0,
+    "LocA_deg": NaN,
+    "TP": 0,
+    "FN": 0,
+    "FP": 0,
+    "gt": 0,
+    "recall": 0.0,
+    "precision": 0.0
+   },
+   "on_and_off": {
+    "HOTA": 0.0,
+    "DetA": 0.0,
+    "AssA": 0.0,
+    "LocA_deg": NaN,
+    "TP": 0,
+    "FN": 0,
+    "FP": 0,
+    "gt": 0,
+    "recall": 0.0,
+    "precision": 0.0
+   },
+   "multi": {
+    "HOTA": 0.79,
+    "DetA": 0.65,
+    "AssA": 0.96,
+    "LocA_deg": 0.0,
+    "TP": 1,
+    "FN": 153,
+    "FP": 0,
+    "gt": 154,
+    "recall": 0.65,
+    "precision": 100.0
+   },
+   "reentry": {
+    "HOTA": 0.0,
+    "DetA": 0.0,
+    "AssA": 0.0,
+    "LocA_deg": NaN,
+    "TP": 0,
+    "FN": 0,
+    "FP": 0,
+    "gt": 0,
+    "recall": 0.0,
+    "precision": 0.0,
+    "n_ids": 0
+   },
+   "n_gt_ids": 52,
+   "n_pred_ids": 32,
+   "thr_deg": 10.0
+  }
+ }
+}

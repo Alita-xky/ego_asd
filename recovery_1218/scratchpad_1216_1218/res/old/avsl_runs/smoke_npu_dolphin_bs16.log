@@ -1,0 +1,22 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+{"model": "dolphin", "params_M_total_trainable": [7.93, 3.05], "train_samples": 45663, "device": "npu:0"}
+..step 0 loss 4.513 map=0.819 wearer=0.721 off=1.091 face=1.882 data 0.27s compute 40.23s
+step 1 loss 3.896 map=0.774 wearer=0.519 off=1.700 face=0.903 data 0.26s compute 0.64s
+step 2 loss 3.136 map=0.839 wearer=0.430 off=1.009 face=0.859 data 0.05s compute 0.64s
+step 3 loss 3.203 map=0.847 wearer=0.395 off=1.058 face=0.903 data 0.04s compute 0.64s
+step 4 loss 2.949 map=0.852 wearer=0.633 off=0.657 face=0.807 data 0.04s compute 0.64s
+step 5 loss 2.344 map=0.804 wearer=0.362 off=0.482 face=0.696 data 0.04s compute 0.64s
+step 6 loss 2.679 map=0.814 wearer=0.487 off=0.679 face=0.700 data 0.04s compute 0.64s
+step 7 loss 2.867 map=0.839 wearer=0.573 off=0.791 face=0.664 data 0.05s compute 0.64s
+step 8 loss 2.468 map=0.791 wearer=0.552 off=0.571 face=0.553 data 0.05s compute 0.63s
+step 9 loss 2.174 map=0.750 wearer=0.708 off=0.243 face=0.473 data 0.06s compute 0.63s
+step 10 loss 2.497 map=0.842 wearer=0.629 off=0.321 face=0.705 data 0.05s compute 0.63s
+step 11 loss 2.140 map=0.781 wearer=0.347 off=0.346 face=0.666 data 0.05s compute 0.63s
+SMOKE {"model": "dolphin", "bs": 16, "sec_per_step_compute": 0.637, "sec_per_step_data": 0.047, "train_split_samples": 545625, "est_hours_per_epoch": 6.0, "peak_mem_GB": 15.85, "device": "npu:0", "params_M_total_trainable": [7.93, 3.05], "eval_smoke": {"face_AP": 0.31472056035112456, "wearer_AP": 0.943760289932375, "offscreen_AP": 0.12987152943674685, "dist_pred_to_true_cells": 26.199649641395805, "dist_true_to_pred_cells": 5.029248279845043, "missed_speakers": 0, "samples": 80}}

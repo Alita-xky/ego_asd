@@ -1,0 +1,70 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+unused ckpt keys: ['mask_emb', 'label_embs_concat']
+views shard 2 1/58 day_1__con_1__part1 P3 lips 3502 audio 6872 17s
+views shard 2 2/58 day_1__con_1__part2 P3 lips 4408 audio 7354 20s
+views shard 2 3/58 day_1__con_1__part3 P3 lips 5175 audio 7355 23s
+views shard 2 4/58 day_1__con_1__part4 P3 lips 6918 audio 7355 27s
+views shard 2 5/58 day_1__con_1__part5 P3 lips 1925 audio 2057 28s
+views shard 2 6/58 day_1__con_3__part1 P3 lips 3882 audio 6730 31s
+views shard 2 7/58 day_1__con_3__part2 P3 lips 3571 audio 7430 34s
+views shard 2 8/58 day_1__con_3__part3 P3 lips 6733 audio 7430 38s
+views shard 2 9/58 day_1__con_3__part4 P3 lips 1791 audio 2067 39s
+views shard 2 10/58 day_1__con_5__part2 P1 lips 3815 audio 7496 42s
+views shard 2 11/58 day_1__con_5__part3 P2 lips 4699 audio 7495 45s
+views shard 2 12/58 day_1__con_5__part5 P1 lips 117 audio 114 45s
+views shard 2 13/58 day_2__con_1__part1 P2 lips 3791 audio 6647 48s
+views shard 2 14/58 day_2__con_1__part2 P2 lips 5660 audio 7485 52s
+views shard 2 15/58 day_2__con_1__part3 P2 lips 5744 audio 7484 55s
+views shard 2 16/58 day_2__con_1__part4 P2 lips 3434 audio 7481 58s
+views shard 2 17/58 day_2__con_1__part5 P2 lips 2424 audio 5674 60s
+views shard 2 18/58 day_2__con_2__part1 P2 lips 5766 audio 6378 63s
+views shard 2 19/58 day_2__con_2__part3 P1 lips 4451 audio 7483 66s
+views shard 2 20/58 day_2__con_2__part4 P2 lips 5210 audio 5166 68s
+views shard 2 21/58 day_2__con_4 P1 lips 30389 audio 35929 86s
+views shard 2 22/58 day_2__con_5 P1 lips 20737 audio 31688 99s
+views shard 2 23/58 day_2__con_6 P1 lips 38783 audio 31304 117s
+views shard 2 24/58 day_2__con_7 P1 lips 23786 audio 33325 131s
+views shard 2 25/58 day_3__con_1 P2 lips 34539 audio 30364 145s
+views shard 2 26/58 day_3__con_2 P2 lips 17455 audio 33193 158s
+views shard 2 27/58 day_3__con_3 P2 lips 33926 audio 36517 177s
+views shard 2 28/58 day_3__con_4 P2 lips 30207 audio 37801 193s
+views shard 2 29/58 day_3__con_5 P2 lips 28613 audio 34604 209s
+views shard 2 30/58 day_3__con_6 P2 lips 23020 audio 27827 221s
+views shard 2 31/58 day_4__con_1 P2 lips 38578 audio 37061 237s
+views shard 2 32/58 day_4__con_2 P2 lips 22869 audio 36831 250s
+views shard 2 33/58 day_4__con_3 P3 lips 23264 audio 30929 263s
+views shard 2 34/58 day_4__con_4 P3 lips 25216 audio 30872 276s
+views shard 2 35/58 day_4__con_6 P3 lips 27978 audio 28726 289s
+views shard 2 36/58 day_5__con_3 P1 lips 23401 audio 30518 301s
+views shard 2 37/58 day_5__con_6 P1 lips 22980 audio 29832 313s
+views shard 2 38/58 day_5__con_8 P1 lips 45546 audio 27663 330s
+views shard 2 39/58 day_6__con_1 P1 lips 14041 audio 35385 341s
+views shard 2 40/58 day_6__con_2 P1 lips 61837 audio 34866 361s
+views shard 2 41/58 day_6__con_3 P1 lips 31128 audio 39130 378s
+views shard 2 42/58 day_6__con_5 P1 lips 27264 audio 31908 393s
+views shard 2 43/58 day_6__con_6 P1 lips 25855 audio 38353 408s
+views shard 2 44/58 day_1__con_2__part1 P1 lips 4266 audio 6637 411s
+views shard 2 45/58 day_1__con_2__part2 P1 lips 7206 audio 7437 415s
+views shard 2 46/58 day_1__con_2__part3 P1 lips 6868 audio 7438 418s
+views shard 2 47/58 day_1__con_2__part4 P1 lips 6795 audio 7436 421s
+views shard 2 48/58 day_1__con_2__part5 P1 lips 1067 audio 982 422s
+views shard 2 49/58 day_5__con_5 P1 lips 31545 audio 42172 439s
+views shard 2 50/58 day_1__con_4__part1 P1 lips 4822 audio 7253 442s
+views shard 2 51/58 day_1__con_4__part2 P1 lips 5761 audio 7495 446s
+views shard 2 52/58 day_1__con_4__part3 P1 lips 6945 audio 7496 450s
+views shard 2 53/58 day_1__con_4__part4 P1 lips 5646 audio 6516 453s
+views shard 2 54/58 day_4__con_5 P1 lips 8076 audio 31073 463s
+views shard 2 55/58 day_5__con_1 P1 lips 76622 audio 43588 491s
+views shard 2 56/58 day_5__con_4 P2 lips 17988 audio 30909 503s
+views shard 2 57/58 day_5__con_7 P2 lips 34858 audio 29000 520s
+views shard 2 58/58 day_6__con_4 P2 lips 21248 audio 26071 531s
+SHARD_DONE views 2 58 531

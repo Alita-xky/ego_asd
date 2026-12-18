@@ -1,0 +1,19 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+val shard 1 view 1/10 samples 1247 audio 300s 14s
+val shard 1 view 2/10 samples 1379 audio 300s 19s
+val shard 1 view 3/10 samples 435 audio 300s 23s
+val shard 1 view 4/10 samples 1210 audio 300s 27s
+val shard 1 view 5/10 samples 884 audio 300s 32s
+val shard 1 view 6/10 samples 465 audio 300s 36s
+val shard 1 view 7/10 samples 1495 audio 300s 41s
+val shard 1 view 8/10 samples 1478 audio 300s 47s
+val shard 1 view 9/10 samples 437 audio 300s 51s
+val shard 1 view 10/10 samples 872 audio 300s 56s
+SHARD_DONE val 1 10 56

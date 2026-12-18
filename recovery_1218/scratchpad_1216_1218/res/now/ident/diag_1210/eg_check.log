@@ -1,0 +1,12 @@
+IDENT egS2 egocom {"DER": 0.3698, "miss": 0.1538, "fa": 0.1198, "conf": 0.0962, "off_recall": 0.6016, "off_recall_known": 0.616, "off_prec": 0.663, "off_named": 15323}
+diarizen_v2  extra labels: in labelled-silence windows  78.6 min, extra speakers in speech windows  22.0 min | says speech in 49% of labelled-silence windows
+pyannote_c1  extra labels: in labelled-silence windows 104.0 min, extra speakers in speech windows  23.9 min | says speech in 67% of labelled-silence windows
+ours         extra labels: in labelled-silence windows  26.3 min, extra speakers in speech windows   0.6 min | says speech in 21% of labelled-silence windows
+labelled speech 224.7 min, labelled silence 124.6 min
+DiariZen silence-FA runs 5912 (61.5 min): touching labelled speech (<=0.4 s) 5629 runs 58.2 min (median 0.4 s); isolated 283 runs 3.3 min (median 0.6 s); our system also says speech in 40% of these windows
+You have passed task=transcribe, but also have set `forced_decoder_ids` to [[1, None], [2, 50360]] which creates a conflict. `forced_decoder_ids` will be ignored in favor of task=transcribe.
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+DiariZen isolated FA runs    n=150: Whisper hears words in 94% | loudness median -37.7 dB
+control: labelled speech     n=100: Whisper hears words in 97% | loudness median -39.6 dB
+control: all agree silence   n=100: Whisper hears words in 56% | loudness median -49.1 dB
+EG_FA_DONE

@@ -1,0 +1,5 @@
+IDENT M_none ego4d_det {"DER": 0.6178, "miss": 0.3215, "fa": 0.0792, "conf": 0.2172, "off_recall": 0.0235, "off_recall_known": 0.0244, "off_prec": 0.0, "off_named": 0}
+IDENT M_recency ego4d_det {"DER": 0.5596, "miss": 0.3222, "fa": 0.0789, "conf": 0.1585, "off_recall": 0.2249, "off_recall_known": 0.2492, "off_prec": 0.5557, "off_named": 3986}
+IDENT M_voice_vlink ego4d_det {"DER": 0.5387, "miss": 0.3245, "fa": 0.0776, "conf": 0.1366, "off_recall": 0.2877, "off_recall_known": 0.3155, "off_prec": 0.3828, "off_named": 6889}
+IDENT M_voice_arc ego4d_det {"DER": 0.5335, "miss": 0.3236, "fa": 0.0779, "conf": 0.132, "off_recall": 0.3087, "off_recall_known": 0.3447, "off_prec": 0.4911, "off_named": 6088}
+IDENT M_voice_arcvoice ego4d_det {"DER": 0.5336, "miss": 0.3234, "fa": 0.0781, "conf": 0.1321, "off_recall": 0.3045, "off_recall_known": 0.34, "off_prec": 0.5057, "off_named": 5772}

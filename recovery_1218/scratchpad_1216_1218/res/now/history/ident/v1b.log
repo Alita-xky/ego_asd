@@ -1,0 +1,48 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+IDENT egocom train {"views": 131, "windows": 544708, "speech": 358864, "wearer": 125268, "visible_spk": 153697, "offscreen": 81710, "off_seen_before": 893, "off_seen_speaking_before": 80348, "off_never_seen": 665, "multi": 2114, "wearer_flag_mismatch": 0, "off_flag_mismatch": 0, "talk_overflow": 0, "off_total_person_windows": 81906}
+IDENT egocom val {"views": 18, "windows": 43179, "speech": 28942, "wearer": 9664, "visible_spk": 14951, "offscreen": 4367, "off_seen_before": 26, "off_seen_speaking_before": 4307, "off_never_seen": 37, "multi": 51, "wearer_flag_mismatch": 0, "off_flag_mismatch": 0, "talk_overflow": 0, "off_total_person_windows": 4370}
+IDENT easycom9 train {"views": 19, "windows": 72306, "speech": 56764, "wearer": 18487, "visible_spk": 40458, "offscreen": 5502, "off_seen_before": 124, "off_seen_speaking_before": 5400, "off_never_seen": 172, "multi": 10073, "wearer_flag_mismatch": 0, "off_flag_mismatch": 0, "talk_overflow": 0, "off_total_person_windows": 5696}
+IDENT easycom9 val {"views": 3, "windows": 17539, "speech": 15045, "wearer": 4465, "visible_spk": 11712, "offscreen": 1882, "off_seen_before": 50, "off_seen_speaking_before": 1872, "off_never_seen": 103, "multi": 4036, "wearer_flag_mismatch": 0, "off_flag_mismatch": 0, "talk_overflow": 0, "off_total_person_windows": 2025}
+IDENT ego4d train {"views": 350, "windows": 386937, "speech": 260370, "wearer": 107318, "visible_spk": 133736, "offscreen": 64011, "off_seen_before": 5095, "off_seen_speaking_before": 57238, "off_never_seen": 5394, "multi": 51933, "wearer_flag_mismatch": 1479, "off_flag_mismatch": 932, "talk_overflow": 0, "off_total_person_windows": 67727}
+IDENT ego4d val {"views": 39, "windows": 41241, "speech": 28555, "wearer": 10298, "visible_spk": 14622, "offscreen": 8561, "off_seen_before": 490, "off_seen_speaking_before": 7892, "off_never_seen": 465, "multi": 5669, "wearer_flag_mismatch": 146, "off_flag_mismatch": 119, "talk_overflow": 0, "off_total_person_windows": 8847}
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+IDENT V_voice_to0.3 egocom {"DER": 0.3469, "miss": 0.1099, "fa": 0.1686, "conf": 0.0684, "off_recall": 0.6693, "off_recall_known": 0.6876, "off_prec": 0.6067, "off_named": 18865}
+IDENT V_voice_to0.3 easycom9 {"DER": 0.2859, "miss": 0.2054, "fa": 0.0468, "conf": 0.0338, "off_recall": 0.3851, "off_recall_known": 0.3896, "off_prec": 0.5462, "off_named": 899}
+IDENT V_voice_to0.3 ego4d {"DER": 0.597, "miss": 0.3706, "fa": 0.1108, "conf": 0.1156, "off_recall": 0.3192, "off_recall_known": 0.342, "off_prec": 0.3545, "off_named": 15528}
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+IDENT V_voice_to0.2 egocom {"DER": 0.3609, "miss": 0.098, "fa": 0.1885, "conf": 0.0744, "off_recall": 0.6927, "off_recall_known": 0.7117, "off_prec": 0.5656, "off_named": 20945}
+IDENT V_voice_to0.2 easycom9 {"DER": 0.2957, "miss": 0.1993, "fa": 0.0594, "conf": 0.037, "off_recall": 0.4322, "off_recall_known": 0.4375, "off_prec": 0.4383, "off_named": 1257}
+IDENT V_voice_to0.2 ego4d {"DER": 0.6278, "miss": 0.3328, "fa": 0.1546, "conf": 0.1403, "off_recall": 0.4032, "off_recall_known": 0.4334, "off_prec": 0.2753, "off_named": 22888}
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+IDENT V_voice_to0.1 egocom {"DER": 0.3984, "miss": 0.0808, "fa": 0.2332, "conf": 0.0844, "off_recall": 0.7213, "off_recall_known": 0.741, "off_prec": 0.4972, "off_named": 24810}
+IDENT V_voice_to0.1 easycom9 {"DER": 0.3223, "miss": 0.1877, "fa": 0.0902, "conf": 0.0445, "off_recall": 0.5027, "off_recall_known": 0.5092, "off_prec": 0.3136, "off_named": 2044}
+IDENT V_voice_to0.1 ego4d {"DER": 0.7081, "miss": 0.2553, "fa": 0.2604, "conf": 0.1924, "off_recall": 0.5264, "off_recall_known": 0.5662, "off_prec": 0.2224, "off_named": 37617}
+IDENT_V1B_DONE

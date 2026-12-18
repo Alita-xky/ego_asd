@@ -1,0 +1,9 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+ASD egocom {"faces": 89648, "speaking": 26918, "gatefusion": 0.8633, "lightasd_ava": 0.4231, "lightasd_ava_avacrop": 0.2861, "lightasd_avacrop_smoke": "incomplete 934/89648", "lightasd_ft_ava": 0.8384, "lightasd_ft_talkset": 0.8296, "lightasd_talkset": 0.546, "loconet_ava": 0.6839, "loconet_smoke": "incomplete 934/89648", "talknet_ava": 0.3392, "talknet_ava_avacrop": 0.2682, "talknet_avacrop_smoke": "incomplete 934/89648", "talknet_ego4d": 0.4906, "talknet_ft_ava": 0.8182, "talknet_ft_ego4d": 0.7702, "talknet_ft_talkset": 0.8388, "talknet_smoke": "incomplete 934/89648", "talknet_talkset": 0.2785, "P1": 0.8969, "ctx": 0.9069}

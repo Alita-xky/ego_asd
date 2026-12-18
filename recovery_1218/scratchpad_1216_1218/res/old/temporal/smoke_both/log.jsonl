@@ -1,0 +1,1 @@
+{"epoch": 0, "train_loss": 0.37198, "loss": 0.247695, "val": {"egocom": {"face_AP": 0.9361, "wearer_AP": 0.9103, "off_AP": 0.6849, "bce": 0.16604}, "ego4d": {"face_AP": 0.6241, "wearer_AP": 0.9171, "off_AP": 0.538, "bce": 0.32935}}, "minutes": 0.3}

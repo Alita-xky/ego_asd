@@ -1,0 +1,27 @@
+{
+ "0": {
+  "name": "EC_S01_R0",
+  "dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/ec/avsl_cache/EC_S01_R0/P2",
+  "sec": 780.45
+ },
+ "1": {
+  "name": "EC_S01_R1",
+  "dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/ec/avsl_cache/EC_S01_R1/P2",
+  "sec": 608.5
+ },
+ "2": {
+  "name": "EC_S02_R0",
+  "dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/ec/avsl_cache/EC_S02_R0/P2",
+  "sec": 420.35
+ },
+ "3": {
+  "name": "EC_S02_R1",
+  "dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/ec/avsl_cache/EC_S02_R1/P2",
+  "sec": 1121.6
+ },
+ "4": {
+  "name": "EC_S03_R0",
+  "dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/ec/avsl_cache/EC_S03_R0/P2",
+  "sec": 1680.65
+ }
+}

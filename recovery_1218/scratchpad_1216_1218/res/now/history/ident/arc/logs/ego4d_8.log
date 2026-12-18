@@ -1,0 +1,45 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/0511dce9-c126-4a11-92ba-8082a4ec89bd/P1 tracks 93 embedded 93 with_landmarks 73 475s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/0b4cacb1-970f-4ef0-85da-371d81f899e0/P1 tracks 116 embedded 116 with_landmarks 98 558s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/108cebaa-777d-42dd-8b1e-69ea7f443a0a/P1 tracks 17 embedded 17 with_landmarks 6 100s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/157c8e81-117a-4a15-a047-9a574181d44b/P1 tracks 23 embedded 23 with_landmarks 19 128s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/1acfcabc-653a-4c03-adf7-64838d09a7b4/P1 tracks 6 embedded 6 with_landmarks 6 43s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/224d8b17-7eaf-4529-9b75-c6ce3078d640/P1 tracks 50 embedded 50 with_landmarks 45 249s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/2e4e0dac-ab21-49ff-9563-e320acd73f2f/P1 tracks 198 embedded 198 with_landmarks 90 701s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/3492c684-74b5-4317-9e5c-320f3ea01899/P1 tracks 66 embedded 66 with_landmarks 57 341s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/394d1df6-bced-4f04-8c2a-a1ea3a04b984/P1 tracks 136 embedded 136 with_landmarks 67 652s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/3c3207e6-57b9-4be1-96fc-5b2168ae3cd3/P1 tracks 265 embedded 265 with_landmarks 116 1085s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/421f1c8b-5237-4735-9003-82021ba651b1/P1 tracks 278 embedded 278 with_landmarks 111 1102s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/4ca3d9cf-4972-4e1d-aca3-28b036d6bdc5/P1 tracks 72 embedded 72 with_landmarks 58 368s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/50d3035c-2503-4bcf-b28b-e66c92c98f09/P1 tracks 17 embedded 17 with_landmarks 17 101s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/5753e3fe-f1c5-426b-9f45-5a8efa6b5370/P1 tracks 23 embedded 23 with_landmarks 8 122s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/5c8f8839-4bf9-45e0-beb0-6c17a5ead0d5/P1 tracks 11 embedded 11 with_landmarks 11 71s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/604bf883-ce55-4c59-bcc1-3ceea1128211/P1 tracks 64 embedded 63 with_landmarks 31 320s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/66ddb7ae-90d6-4a58-9f3c-7f1d2604ecb0/P1 tracks 28 embedded 28 with_landmarks 25 150s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/6dbfc053-7899-40d8-9827-0ccd21f3ee0a/P1 tracks 33 embedded 33 with_landmarks 21 174s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/77e09fd6-b560-4439-addc-a1a8a3122046/P1 tracks 7 embedded 7 with_landmarks 2 49s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/7fd21591-6a33-49cf-a32f-f8dfdf5ae697/P1 tracks 4 embedded 4 with_landmarks 4 34s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/85506322-449a-45c0-b77a-48a8077b4bbd/P1 tracks 20 embedded 20 with_landmarks 12 112s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/8e9f89d2-f02a-4c75-8831-6785ef6bd7f5/P1 tracks 193 embedded 193 with_landmarks 154 897s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/9767a3ca-0a9c-480f-adfe-e4164c52c760/P1 tracks 67 embedded 67 with_landmarks 37 297s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/a2d94b61-57c7-4ec2-ad94-94b3585a6b64/P1 tracks 145 embedded 145 with_landmarks 58 629s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/ac7d3d16-d74d-4fe3-a1e0-cab0b1adf492/P1 tracks 80 embedded 80 with_landmarks 66 373s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/b844cb2d-6428-4d5e-abac-958f2704d4c8/P1 tracks 60 embedded 60 with_landmarks 50 304s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/bc8bae7f-ad9f-4f72-ae5c-b3e7ca8dd8f0/P1 tracks 204 embedded 204 with_landmarks 121 872s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/c2413391-7c1b-4fd6-8b1d-98ee7888b9f8/P1 tracks 27 embedded 27 with_landmarks 14 148s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/c96fa96d-d23c-444e-bdef-481317308bb8/P1 tracks 440 embedded 440 with_landmarks 278 1711s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/d0af657d-9c21-447c-a4f9-199b38deac5b/P1 tracks 68 embedded 68 with_landmarks 50 337s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/d6adb1ae-f689-438b-ab81-8a2e37f9654e/P1 tracks 4 embedded 4 with_landmarks 4 30s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/dfe025f3-573e-4297-b17a-30e990cfa310/P1 tracks 22 embedded 22 with_landmarks 13 113s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/e7633ad6-e406-4a18-b1ba-6c834ec9c047/P1 tracks 79 embedded 79 with_landmarks 57 390s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/ee1893cb-2ff7-40e0-af8d-19518696b698/P1 tracks 203 embedded 203 with_landmarks 119 910s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/f55f890d-fd90-43f6-a11a-a1920c21890a/P1 tracks 3 embedded 3 with_landmarks 3 31s
+ARC ego4d /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/avsl_cache/fc0f4c90-a1ee-4147-990e-de231394f484/P1 tracks 14 embedded 14 with_landmarks 1 74s
+ARC_DONE ego4d shard 8/12 views 36 234.2 min

@@ -1,0 +1,19 @@
+{
+ "loss": 0.04477055642458656,
+ "samples": 104783,
+ "E1_mean": 9.703882046838341,
+ "E1_std": 16.603177807299637,
+ "E2_mean": 4.48918842322001,
+ "E2_std": 8.217430687356375,
+ "scored_samples": 26740,
+ "invalid": 104,
+ "true_speakers": 26918,
+ "samples_with_speaker": 26844,
+ "invalid_rate": 0.0038635857047328924,
+ "false_alarm_rate": 0.42555075122852487,
+ "samples_without_speaker": 77939,
+ "face_AP": 0.7530847668652367,
+ "E1_px": 73.31821990944525,
+ "E2_px": 33.91831253099563,
+ "ckpt": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_runs/C_dolphin_rand/ckpt/best_ep28.pt"
+}

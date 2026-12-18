@@ -1,0 +1,36 @@
+{
+ "loss": 0.05928136669183413,
+ "samples": 104783,
+ "E1_mean": 9.957773613405296,
+ "E1_std": 13.018413208193492,
+ "E2_mean": 6.675136750368908,
+ "E2_std": 9.027491090734964,
+ "scored_samples": 26425,
+ "invalid": 422,
+ "true_speakers": 26918,
+ "samples_with_speaker": 26844,
+ "face_loss": 0.3031971610539099,
+ "sel_loss": 0.3624785277457441,
+ "face_AP_map": 0.7795155794520877,
+ "invalid_rate": 0.015677241994204623,
+ "false_alarm_rate": 0.28600572242394695,
+ "samples_without_speaker": 77939,
+ "face_AP": 0.8396530139637056,
+ "E1_px": 75.2365117457289,
+ "E2_px": 50.43436655834286,
+ "breakdown": {
+  "fa_faces": 0.519,
+  "fa_nofaces": 0.0,
+  "fa_wearer": 0.2525,
+  "fa_outside": 0.4846,
+  "fa_nobody": 0.6985
+ },
+ "breakdown_n": {
+  "fa_faces": 42946,
+  "fa_nofaces": 34993,
+  "fa_wearer": 15423,
+  "fa_outside": 3875,
+  "fa_nobody": 23648
+ },
+ "ckpt": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_runs/G1_face/ckpt/best_ep10.pt"
+}

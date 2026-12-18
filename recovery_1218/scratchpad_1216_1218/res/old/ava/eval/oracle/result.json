@@ -1,0 +1,7 @@
+{
+ "name": "oracle",
+ "run": "",
+ "rows": 768307,
+ "unscored_rows": 0,
+ "mAP": 100.0
+}

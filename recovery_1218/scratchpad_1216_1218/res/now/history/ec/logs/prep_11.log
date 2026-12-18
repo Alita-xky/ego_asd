@@ -1,0 +1,17 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+.EC_S11_R0: direction rows 37 visible 35 spearman(azimuth, box x) -0.993
+EC_S11_R0: 1200 frames20 tracks 47 face-frames 3513 detected 0.22 det 114s total 168s
+EC_S11_R1: direction rows 514 visible 437 spearman(azimuth, box x) -0.997
+EC_S11_R1: 12002 frames20 tracks 211 face-frames 37115 detected 0.34 det 698s total 1274s
+EC_S11_R2: direction rows 87 visible 82 spearman(azimuth, box x) -0.952
+EC_S11_R2: 1200 frames20 tracks 10 face-frames 3292 detected 0.44 det 68s total 117s
+EC_S11_R3: direction rows 512 visible 428 spearman(azimuth, box x) -0.994
+EC_S11_R3: 12952 frames20 tracks 231 face-frames 34583 detected 0.45 det 676s total 1562s
+SESSION_DONE 11

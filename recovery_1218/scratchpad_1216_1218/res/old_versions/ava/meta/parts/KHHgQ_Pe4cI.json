@@ -1,0 +1,1 @@
+{"conv": "KHHgQ_Pe4cI", "split": "test", "duration": 910.0, "W": 1920, "H": 1080, "rows": 23849, "rows_outside": 0, "tracks": 196, "track_rows": 19930, "samples": 15655, "faces_at_samples": 19314, "max_faces": 5, "over_k8": 0, "labelled_pos": 4889, "labelled_neg": 14424, "det_frames": 7928, "kps_matched": 9597, "kps_fallback_tracks": 3, "seconds": 744}

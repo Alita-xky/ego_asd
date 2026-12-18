@@ -1,0 +1,148 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+{"params_M": 7.37, "train": {"egocom": 544708, "easycom": 54767, "ava": 325910}, "val": {"egocom": 43179, "easycom": 17539, "ava": 31180}, "start_epoch": 0}
+ep 0 step 0/14460 loss 1.8721 14s
+ep 0 step 2000/14460 loss 0.8472 199s
+ep 0 step 4000/14460 loss 0.7764 388s
+ep 0 step 6000/14460 loss 0.7282 571s
+ep 0 step 8000/14460 loss 0.6910 761s
+ep 0 step 10000/14460 loss 0.6572 947s
+ep 0 step 12000/14460 loss 0.6295 1133s
+ep 0 step 14000/14460 loss 0.6064 1308s
+EPOCH {"loss": 0.45406973567667536, "epoch": 0, "train_loss": 0.6018987659679162, "minutes": 27.1, "val": {"egocom": {"sel_loss": 0.3021554958184251, "loss": 0.11136365928962481, "face_loss": 0.19079183652880027, "E1_mean": 16.47276291756632, "E2_mean": 8.17509907184337}, "easycom": {"sel_loss": 0.7450857500761426, "loss": 0.3254789753578443, "face_loss": 0.4196067747182983, "E1_mean": 28.048281198591205, "E2_mean": 12.160470795118602}, "ava": {"sel_loss": 0.3149679611354584, "loss": 0.11427144110740435, "face_loss": 0.20069652002805402, "E1_mean": 22.201993165620195, "E2_mean": 6.84492368531757}}, "wait": 0}
+ep 1 step 0/14460 loss 0.4006 2s
+ep 1 step 2000/14460 loss 0.4483 182s
+ep 1 step 4000/14460 loss 0.4421 360s
+ep 1 step 6000/14460 loss 0.4360 536s
+ep 1 step 8000/14460 loss 0.4315 714s
+ep 1 step 10000/14460 loss 0.4278 895s
+ep 1 step 12000/14460 loss 0.4238 1072s
+ep 1 step 14000/14460 loss 0.4204 1253s
+EPOCH {"loss": 0.39706613606559754, "epoch": 1, "train_loss": 0.4196099134770699, "minutes": 26.4, "val": {"egocom": {"sel_loss": 0.2716088419019487, "loss": 0.08230781234990105, "face_loss": 0.18930102955204767, "E1_mean": 11.989114552477025, "E2_mean": 6.854191231417884}, "easycom": {"sel_loss": 0.6420525363102437, "loss": 0.2683770452621855, "face_loss": 0.37367549104805825, "E1_mean": 29.186432433767624, "E2_mean": 10.494718343777953}, "ava": {"sel_loss": 0.27753702998460006, "loss": 0.08368660016511068, "face_loss": 0.1938504298194894, "E1_mean": 17.02684313495965, "E2_mean": 5.535969307493706}}, "wait": 0}
+ep 2 step 0/14460 loss 0.2859 1s
+ep 2 step 2000/14460 loss 0.3851 192s
+ep 2 step 4000/14460 loss 0.3843 378s
+ep 2 step 6000/14460 loss 0.3829 569s
+ep 2 step 8000/14460 loss 0.3807 757s
+ep 2 step 10000/14460 loss 0.3790 945s
+ep 2 step 12000/14460 loss 0.3775 1126s
+ep 2 step 14000/14460 loss 0.3760 1300s
+EPOCH {"loss": 0.3494199966035843, "epoch": 2, "train_loss": 0.3756980553752708, "minutes": 27.5, "val": {"egocom": {"sel_loss": 0.26914674119224113, "loss": 0.07305108066252672, "face_loss": 0.19609566052971444, "E1_mean": 10.984781206010899, "E2_mean": 6.4590554993560065}, "easycom": {"sel_loss": 0.5118026498645039, "loss": 0.213953240120538, "face_loss": 0.2978494097439659, "E1_mean": 27.293434093166418, "E2_mean": 7.848934774001262}, "ava": {"sel_loss": 0.267310598754008, "loss": 0.07487722139825269, "face_loss": 0.1924333773557553, "E1_mean": 15.656863195032663, "E2_mean": 5.351393082281201}}, "wait": 0}
+ep 3 step 0/14460 loss 0.2935 2s
+ep 3 step 2000/14460 loss 0.3530 195s
+ep 3 step 4000/14460 loss 0.3564 390s
+ep 3 step 6000/14460 loss 0.3555 581s
+ep 3 step 8000/14460 loss 0.3536 773s
+ep 3 step 10000/14460 loss 0.3514 955s
+ep 3 step 12000/14460 loss 0.3512 1134s
+ep 3 step 14000/14460 loss 0.3503 1330s
+EPOCH {"loss": 0.3422560738559555, "epoch": 3, "train_loss": 0.3499055622486799, "minutes": 27.8, "val": {"egocom": {"sel_loss": 0.2576130170784011, "loss": 0.06738752283111227, "face_loss": 0.19022549424728888, "E1_mean": 10.158405698042998, "E2_mean": 6.315923332427537}, "easycom": {"sel_loss": 0.5051678994233921, "loss": 0.20537196124311632, "face_loss": 0.29979593818027583, "E1_mean": 24.604514931073325, "E2_mean": 8.438894751581504}, "ava": {"sel_loss": 0.2639873050660734, "loss": 0.06883029770037379, "face_loss": 0.19515700736569958, "E1_mean": 13.843442773955896, "E2_mean": 4.963422576457241}}, "wait": 0}
+ep 4 step 0/14460 loss 0.4566 2s
+ep 4 step 2000/14460 loss 0.3342 194s
+ep 4 step 4000/14460 loss 0.3337 384s
+ep 4 step 6000/14460 loss 0.3336 580s
+ep 4 step 8000/14460 loss 0.3333 764s
+ep 4 step 10000/14460 loss 0.3330 948s
+ep 4 step 12000/14460 loss 0.3325 1143s
+ep 4 step 14000/14460 loss 0.3321 1334s
+EPOCH {"loss": 0.3284003828076597, "epoch": 4, "train_loss": 0.331701002983617, "minutes": 28.1, "val": {"egocom": {"sel_loss": 0.2489422009214985, "loss": 0.06175835098806485, "face_loss": 0.18718384993343365, "E1_mean": 9.50253824533029, "E2_mean": 5.944036438753117}, "easycom": {"sel_loss": 0.47956886321800696, "loss": 0.18570890075376487, "face_loss": 0.2938599624642421, "E1_mean": 26.75710548192886, "E2_mean": 7.029826941223666}, "ava": {"sel_loss": 0.25669008428347373, "loss": 0.06399859862050819, "face_loss": 0.1926914856629655, "E1_mean": 13.901944974086595, "E2_mean": 4.934578110840289}}, "wait": 0}
+ep 5 step 0/14460 loss 0.2175 1s
+ep 5 step 2000/14460 loss 0.3181 199s
+ep 5 step 4000/14460 loss 0.3178 396s
+ep 5 step 6000/14460 loss 0.3171 578s
+ep 5 step 8000/14460 loss 0.3170 760s
+ep 5 step 10000/14460 loss 0.3166 953s
+ep 5 step 12000/14460 loss 0.3162 1146s
+ep 5 step 14000/14460 loss 0.3160 1344s
+EPOCH {"loss": 0.3347352559349473, "epoch": 5, "train_loss": 0.3158707245891039, "minutes": 28.1, "val": {"egocom": {"sel_loss": 0.2568035395861479, "loss": 0.059430817139411264, "face_loss": 0.19737272244673662, "E1_mean": 9.395684921714377, "E2_mean": 5.699305247508022}, "easycom": {"sel_loss": 0.4808572638628862, "loss": 0.18877952636491274, "face_loss": 0.29207773749797344, "E1_mean": 22.638372213030486, "E2_mean": 7.9118508320438}, "ava": {"sel_loss": 0.2665449643558079, "loss": 0.06286937465525046, "face_loss": 0.20367558970055744, "E1_mean": 13.437476616672273, "E2_mean": 4.719332835639782}}, "wait": 1}
+ep 6 step 0/14460 loss 0.3599 2s
+ep 6 step 2000/14460 loss 0.3030 198s
+ep 6 step 4000/14460 loss 0.3044 381s
+ep 6 step 6000/14460 loss 0.3033 564s
+ep 6 step 8000/14460 loss 0.3025 755s
+ep 6 step 10000/14460 loss 0.3018 949s
+ep 6 step 12000/14460 loss 0.3015 1145s
+ep 6 step 14000/14460 loss 0.3013 1340s
+EPOCH {"loss": 0.3420502619267629, "epoch": 6, "train_loss": 0.3012111306796917, "minutes": 28.1, "val": {"egocom": {"sel_loss": 0.2558669621475703, "loss": 0.058098754189757865, "face_loss": 0.19776820795781244, "E1_mean": 8.78273139631226, "E2_mean": 5.276153278118962}, "easycom": {"sel_loss": 0.5080857743390222, "loss": 0.18338955095331674, "face_loss": 0.32469622338570553, "E1_mean": 23.273234395849745, "E2_mean": 7.57717131075118}, "ava": {"sel_loss": 0.2621980492936961, "loss": 0.061184326083936404, "face_loss": 0.20101372320975971, "E1_mean": 13.273110114670928, "E2_mean": 4.695574501606162}}, "wait": 2}
+ep 7 step 0/14460 loss 0.2285 1s
+ep 7 step 2000/14460 loss 0.2865 183s
+ep 7 step 4000/14460 loss 0.2887 369s
+ep 7 step 6000/14460 loss 0.2875 561s
+ep 7 step 8000/14460 loss 0.2868 751s
+ep 7 step 10000/14460 loss 0.2876 949s
+ep 7 step 12000/14460 loss 0.2881 1150s
+ep 7 step 14000/14460 loss 0.2880 1348s
+EPOCH {"loss": 0.3455306975576065, "epoch": 7, "train_loss": 0.2879796276844098, "minutes": 27.9, "val": {"egocom": {"sel_loss": 0.2602520210246514, "loss": 0.05591707066888291, "face_loss": 0.2043349503557685, "E1_mean": 8.436033951377444, "E2_mean": 5.3822378177471375}, "easycom": {"sel_loss": 0.5134151603773163, "loss": 0.18731655580913933, "face_loss": 0.3260986045681769, "E1_mean": 24.180444383807114, "E2_mean": 7.514000502051742}, "ava": {"sel_loss": 0.26292491127085194, "loss": 0.060335033974503335, "face_loss": 0.2025898772963486, "E1_mean": 12.736627323065743, "E2_mean": 4.919484708166786}}, "wait": 3}
+ep 8 step 0/14460 loss 0.4189 1s
+ep 8 step 2000/14460 loss 0.2760 188s
+ep 8 step 4000/14460 loss 0.2767 383s
+ep 8 step 6000/14460 loss 0.2764 576s
+ep 8 step 8000/14460 loss 0.2765 778s
+ep 8 step 10000/14460 loss 0.2767 981s
+ep 8 step 12000/14460 loss 0.2765 1176s
+ep 8 step 14000/14460 loss 0.2764 1369s
+EPOCH {"loss": 0.34498825882733675, "epoch": 8, "train_loss": 0.2762759496342132, "minutes": 28.2, "val": {"egocom": {"sel_loss": 0.26130894654710174, "loss": 0.05529004480695717, "face_loss": 0.2060189017401446, "E1_mean": 8.377287300463088, "E2_mean": 5.151094696895754}, "easycom": {"sel_loss": 0.49436741237679904, "loss": 0.18076708228240515, "face_loss": 0.31360033009439386, "E1_mean": 21.91680696231756, "E2_mean": 7.445795578974532}, "ava": {"sel_loss": 0.2792884175581093, "loss": 0.058481034123433744, "face_loss": 0.22080738343467557, "E1_mean": 13.021786740001884, "E2_mean": 4.372793311857198}}, "wait": 4}
+ep 9 step 0/14460 loss 0.3211 2s
+ep 9 step 2000/14460 loss 0.2634 195s
+ep 9 step 4000/14460 loss 0.2633 383s
+ep 9 step 6000/14460 loss 0.2644 585s
+ep 9 step 8000/14460 loss 0.2650 782s
+ep 9 step 10000/14460 loss 0.2653 975s
+ep 9 step 12000/14460 loss 0.2657 1163s
+ep 9 step 14000/14460 loss 0.2657 1346s
+EPOCH {"loss": 0.3772480320152683, "epoch": 9, "train_loss": 0.26566373963989615, "minutes": 28.1, "val": {"egocom": {"sel_loss": 0.2801775800210454, "loss": 0.055671791272402384, "face_loss": 0.22450578874864302, "E1_mean": 8.243427250620714, "E2_mean": 5.155998765856622}, "easycom": {"sel_loss": 0.5661549324068759, "loss": 0.1924457139054089, "face_loss": 0.37370921850146693, "E1_mean": 21.37399440946888, "E2_mean": 8.094869822705245}, "ava": {"sel_loss": 0.2854115836178837, "loss": 0.06089258262497206, "face_loss": 0.22451900099291167, "E1_mean": 12.706754625973163, "E2_mean": 4.834729932905743}}, "wait": 5}
+ep 10 step 0/14460 loss 0.2263 2s
+ep 10 step 2000/14460 loss 0.2524 187s
+ep 10 step 4000/14460 loss 0.2540 385s
+ep 10 step 6000/14460 loss 0.2540 584s
+ep 10 step 8000/14460 loss 0.2544 780s
+ep 10 step 10000/14460 loss 0.2547 970s
+ep 10 step 12000/14460 loss 0.2554 1153s
+ep 10 step 14000/14460 loss 0.2554 1345s
+EPOCH {"loss": 0.36485404765777146, "epoch": 10, "train_loss": 0.2555602139093902, "minutes": 28.2, "val": {"egocom": {"sel_loss": 0.28371003864205735, "loss": 0.054939418916094794, "face_loss": 0.22877061972596255, "E1_mean": 8.167355376560367, "E2_mean": 4.904120721792123}, "easycom": {"sel_loss": 0.5300595734326412, "loss": 0.1857578691061767, "face_loss": 0.3443017043264645, "E1_mean": 24.45333252923092, "E2_mean": 7.4578614003221295}, "ava": {"sel_loss": 0.28079253089861583, "loss": 0.058308628970766684, "face_loss": 0.22248390192784914, "E1_mean": 13.45328246576747, "E2_mean": 4.50570742153096}}, "wait": 6}
+ep 11 step 0/14460 loss 0.1677 2s
+ep 11 step 2000/14460 loss 0.2438 199s
+ep 11 step 4000/14460 loss 0.2443 397s
+ep 11 step 6000/14460 loss 0.2449 590s
+ep 11 step 8000/14460 loss 0.2450 776s
+ep 11 step 10000/14460 loss 0.2455 958s
+ep 11 step 12000/14460 loss 0.2459 1151s
+ep 11 step 14000/14460 loss 0.2466 1349s
+EPOCH {"loss": 0.3791441802410638, "epoch": 11, "train_loss": 0.2466092721123022, "minutes": 28.1, "val": {"egocom": {"sel_loss": 0.29655090689177116, "loss": 0.05516673337528673, "face_loss": 0.24138417351648445, "E1_mean": 7.503408594530259, "E2_mean": 4.649120407024701}, "easycom": {"sel_loss": 0.5412472720620665, "loss": 0.18952792451746536, "face_loss": 0.3517193475446011, "E1_mean": 19.87253013329319, "E2_mean": 7.837086312522911}, "ava": {"sel_loss": 0.2996343617693537, "loss": 0.05995832561635346, "face_loss": 0.23967603615300026, "E1_mean": 12.661288257723955, "E2_mean": 4.399224017796025}}, "wait": 7}
+ep 12 step 0/14460 loss 0.2580 2s
+ep 12 step 2000/14460 loss 0.2352 196s
+ep 12 step 4000/14460 loss 0.2345 390s
+ep 12 step 6000/14460 loss 0.2348 578s
+ep 12 step 8000/14460 loss 0.2361 761s
+ep 12 step 10000/14460 loss 0.2371 952s
+ep 12 step 12000/14460 loss 0.2376 1151s
+ep 12 step 14000/14460 loss 0.2383 1343s
+EPOCH {"loss": 0.3778852629323397, "epoch": 12, "train_loss": 0.23821033107453232, "minutes": 28.1, "val": {"egocom": {"sel_loss": 0.29545794824086974, "loss": 0.05404504645469062, "face_loss": 0.2414129017861791, "E1_mean": 7.621302548730652, "E2_mean": 4.789262859780035}, "easycom": {"sel_loss": 0.5289382775926343, "loss": 0.18634494648137287, "face_loss": 0.34259333111126145, "E1_mean": 24.639786842956187, "E2_mean": 7.138759663708082}, "ava": {"sel_loss": 0.30925956296351514, "loss": 0.05796091497339299, "face_loss": 0.25129864799012214, "E1_mean": 11.838080446099772, "E2_mean": 4.34044139969622}}, "wait": 8}
+ep 13 step 0/14460 loss 0.2168 2s
+ep 13 step 2000/14460 loss 0.2268 197s
+ep 13 step 4000/14460 loss 0.2272 383s
+ep 13 step 6000/14460 loss 0.2282 569s
+ep 13 step 8000/14460 loss 0.2287 762s
+ep 13 step 10000/14460 loss 0.2295 957s
+ep 13 step 12000/14460 loss 0.2295 1151s
+ep 13 step 14000/14460 loss 0.2298 1347s
+EPOCH {"loss": 0.3825165498406588, "epoch": 13, "train_loss": 0.23001948051614385, "minutes": 28.2, "val": {"egocom": {"sel_loss": 0.30617533005314734, "loss": 0.054013424723694754, "face_loss": 0.2521619053294526, "E1_mean": 8.14336130865685, "E2_mean": 5.203740730511458}, "easycom": {"sel_loss": 0.5462194674821079, "loss": 0.18891923547647474, "face_loss": 0.35730023200563316, "E1_mean": 21.223472816378425, "E2_mean": 7.953515663730782}, "ava": {"sel_loss": 0.2951548519867212, "loss": 0.05798838219887352, "face_loss": 0.23716646978784767, "E1_mean": 13.123773589523113, "E2_mean": 4.860121387732538}}, "wait": 9}
+ep 14 step 0/14460 loss 0.1479 2s
+ep 14 step 2000/14460 loss 0.2175 209s
+ep 14 step 4000/14460 loss 0.2184 430s
+ep 14 step 6000/14460 loss 0.2193 657s
+ep 14 step 8000/14460 loss 0.2205 889s
+ep 14 step 10000/14460 loss 0.2211 1158s
+ep 14 step 12000/14460 loss 0.2218 1451s
+ep 14 step 14000/14460 loss 0.2221 1740s
+EPOCH {"loss": 0.4069313686249126, "epoch": 14, "train_loss": 0.22202880462837787, "minutes": 35.7, "val": {"egocom": {"sel_loss": 0.3321794975402309, "loss": 0.05346369692164221, "face_loss": 0.2787158006185887, "E1_mean": 7.904119336077563, "E2_mean": 4.6800152068265035}, "easycom": {"sel_loss": 0.5606913346534064, "loss": 0.18799898893013192, "face_loss": 0.3726923457232745, "E1_mean": 22.77745261201107, "E2_mean": 7.646418458380067}, "ava": {"sel_loss": 0.3279232736811005, "loss": 0.058623466116804544, "face_loss": 0.269299807564296, "E1_mean": 12.11931926750684, "E2_mean": 4.575325918796903}}, "wait": 10}
+EARLY_STOP 14
+TEST egocom 0.8994398439789456
+TEST easycom 0.9333418694353142
+TEST ava 0.8928498111065278

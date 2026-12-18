@@ -1,0 +1,7 @@
+{
+ "name": "CA_C0_base",
+ "run": "/home/ma-user/modelarts/user-job-dir/ego_asd/cfgabl/C0_base/ava",
+ "rows": 768307,
+ "unscored_rows": 2995,
+ "mAP": 89.08
+}

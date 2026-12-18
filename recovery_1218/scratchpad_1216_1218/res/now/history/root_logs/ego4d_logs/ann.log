@@ -1,0 +1,35 @@
+manifest: saved (50774 files in release v2_1)
+ego4d v2_1: 4 files, 744.6 MB + 2 metadata files (7.7 KB)
+  annotations                         3 files    659.5 MB  + 2 metadata (7.7 KB)
+  metadata                            1 files     85.0 MB
+to fetch: 4 files, 659.5 MB (2 already complete)
+0/4 files  0 B/659.5 MB  0 B/s  eta ?
+3/4 files  91.7 MB/659.5 MB  1.5 MB/s  eta 6m 16s
+3/4 files  110.5 MB/659.5 MB  935.6 KB/s  eta 10m 00s
+3/4 files  159.7 MB/659.5 MB  902.8 KB/s  eta 9m 26s
+3/4 files  232.7 MB/659.5 MB  986.5 KB/s  eta 7m 23s
+3/4 files  293.2 MB/659.5 MB  994.3 KB/s  eta 6m 17s
+3/4 files  313.5 MB/659.5 MB  885.6 KB/s  eta 6m 40s
+3/4 files  319.5 MB/659.5 MB  771.2 KB/s  eta 7m 31s
+3/4 files  322.0 MB/659.5 MB  668.6 KB/s  eta 8m 36s
+3/4 files  323.5 MB/659.5 MB  591.5 KB/s  eta 9m 41s
+3/4 files  324.7 MB/659.5 MB  520.4 KB/s  eta 10m 58s
+3/4 files  326.0 MB/659.5 MB  469.5 KB/s  eta 12m 07s
+3/4 files  327.0 MB/659.5 MB  428.2 KB/s  eta 13m 15s
+3/4 files  327.7 MB/659.5 MB  396.0 KB/s  eta 14m 17s
+3/4 files  329.2 MB/659.5 MB  371.3 KB/s  eta 15m 11s
+3/4 files  331.2 MB/659.5 MB  349.4 KB/s  eta 16m 02s
+3/4 files  334.2 MB/659.5 MB  330.8 KB/s  eta 16m 47s
+3/4 files  336.2 MB/659.5 MB  313.0 KB/s  eta 17m 37s
+3/4 files  337.7 MB/659.5 MB  298.0 KB/s  eta 18m 25s
+3/4 files  340.5 MB/659.5 MB  284.2 KB/s  eta 19m 09s
+3/4 files  346.7 MB/659.5 MB  275.8 KB/s  eta 19m 21s
+3/4 files  372.2 MB/659.5 MB  282.8 KB/s  eta 17m 20s
+3/4 files  440.7 MB/659.5 MB  319.7 KB/s  eta 11m 40s
+3/4 files  525.5 MB/659.5 MB  365.5 KB/s  eta 6m 15s
+3/4 files  568.7 MB/659.5 MB  379.7 KB/s  eta 4m 04s
+3/4 files  580.7 MB/659.5 MB  373.1 KB/s  eta 3m 36s
+3/4 files  593.7 MB/659.5 MB  367.5 KB/s  eta 3m 03s
+3/4 files  608.0 MB/659.5 MB  363.0 KB/s  eta 2m 25s
+3/4 files  632.7 MB/659.5 MB  364.8 KB/s  eta 1m 15s
+done: 4 fetched, 2 already present, 0 failed. log: /home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/.lab22/logs/20261127T1609Z-854117f2.log

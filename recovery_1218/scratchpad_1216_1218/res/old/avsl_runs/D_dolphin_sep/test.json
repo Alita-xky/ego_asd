@@ -1,0 +1,19 @@
+{
+ "loss": 0.04349687082439794,
+ "samples": 104783,
+ "E1_mean": 9.533520414125942,
+ "E1_std": 16.03165264082505,
+ "E2_mean": 4.39710605338526,
+ "E2_std": 7.566819944577589,
+ "scored_samples": 26658,
+ "invalid": 188,
+ "true_speakers": 26918,
+ "samples_with_speaker": 26844,
+ "invalid_rate": 0.006984174158555613,
+ "false_alarm_rate": 0.36096177780058764,
+ "samples_without_speaker": 77939,
+ "face_AP": 0.7628526586892409,
+ "E1_px": 72.03104312895155,
+ "E2_px": 33.222579070021965,
+ "ckpt": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_runs/D_dolphin_sep/ckpt/best_ep34.pt"
+}

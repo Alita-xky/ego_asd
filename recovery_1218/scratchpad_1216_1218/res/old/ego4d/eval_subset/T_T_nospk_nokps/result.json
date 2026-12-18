@@ -1,0 +1,9 @@
+{
+ "name": "T_T_nospk",
+ "subset": "nokps",
+ "rows": 28469,
+ "positives": 2723,
+ "chance": 9.6,
+ "tracks": 987,
+ "mAP": 48.83
+}

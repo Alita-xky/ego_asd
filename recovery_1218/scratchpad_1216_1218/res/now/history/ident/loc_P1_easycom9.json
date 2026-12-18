@@ -1,0 +1,108 @@
+{
+ "e12": {
+  "ctx": {
+   "E1_cells": 1.803,
+   "E2_cells": 2.577,
+   "E1_px": 13.6,
+   "E2_px": 19.5,
+   "invalid_rate": 0.1482,
+   "false_alarm_rate": 0.0373,
+   "scored": 11002,
+   "samples": 23025,
+   "speakers": 14038,
+   "no_speaker_samples": 10041
+  },
+  "win": {
+   "E1_cells": 2.959,
+   "E2_cells": 2.996,
+   "E1_px": 22.4,
+   "E2_px": 22.6,
+   "invalid_rate": 0.1269,
+   "false_alarm_rate": 0.0633,
+   "scored": 11276,
+   "samples": 23025,
+   "speakers": 14038,
+   "no_speaker_samples": 10041
+  }
+ },
+ "angle": {
+  "expected": {
+   "all": {
+    "n": 8969,
+    "mae_deg": 8.44,
+    "median_deg": 3.67,
+    "within10": 0.7992,
+    "within20": 0.8939
+   },
+   "visible": {
+    "n": 8614,
+    "mae_deg": 6.5,
+    "median_deg": 3.49,
+    "within10": 0.8289,
+    "within20": 0.9269
+   },
+   "outside": {
+    "n": 355,
+    "mae_deg": 55.52,
+    "median_deg": 58.2,
+    "within10": 0.0789,
+    "within20": 0.093
+   },
+   "within_bin_range": {
+    "n": 8493,
+    "mae_deg": 6.02,
+    "median_deg": 3.41,
+    "within10": 0.8427,
+    "within20": 0.9388
+   },
+   "beyond_bin_range": {
+    "n": 476,
+    "mae_deg": 51.62,
+    "median_deg": 51.25,
+    "within10": 0.0231,
+    "within20": 0.0924
+   }
+  },
+  "argmax": {
+   "all": {
+    "n": 8969,
+    "mae_deg": 9.11,
+    "median_deg": 4.45,
+    "within10": 0.7872,
+    "within20": 0.8943
+   },
+   "visible": {
+    "n": 8614,
+    "mae_deg": 7.4,
+    "median_deg": 4.29,
+    "within10": 0.8163,
+    "within20": 0.9251
+   },
+   "outside": {
+    "n": 355,
+    "mae_deg": 50.61,
+    "median_deg": 43.33,
+    "within10": 0.0789,
+    "within20": 0.1465
+   },
+   "within_bin_range": {
+    "n": 8493,
+    "mae_deg": 7.02,
+    "median_deg": 4.19,
+    "within10": 0.8266,
+    "within20": 0.9335
+   },
+   "beyond_bin_range": {
+    "n": 476,
+    "mae_deg": 46.52,
+    "median_deg": 40.29,
+    "within10": 0.084,
+    "within20": 0.1954
+   }
+  },
+  "label_abs_deg_mean": 17.65,
+  "bin_range_deg": 47.6,
+  "labelled": 8969,
+  "share_beyond_bin_range": 0.0531
+ }
+}

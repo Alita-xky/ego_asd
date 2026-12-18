@@ -1,0 +1,9 @@
+{
+ "name": "AVA_G3_s2",
+ "run": "/home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/runs/AVA_G3_s2",
+ "rows": 472336,
+ "positives": 100448,
+ "unscored_rows": 0,
+ "mAP": 36.34,
+ "plain_AP": 36.31
+}

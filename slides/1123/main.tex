@@ -1,0 +1,233 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+\usepackage[fontset=macnew]{ctex}
+\usepackage{booktabs,graphicx,tikz,xcolor,array,amssymb}
+\usetikzlibrary{arrows.meta,positioning,fit}
+
+% ---------- 简洁样式 ----------
+\definecolor{ink}{HTML}{0B0B0B}\definecolor{ink2}{HTML}{52514E}\definecolor{acc}{HTML}{2A78D6}
+\definecolor{cA}{HTML}{2A78D6}\definecolor{cB}{HTML}{EB6834}\definecolor{cC}{HTML}{1BAF7A}\definecolor{cD}{HTML}{EDA100}
+\definecolor{soft}{HTML}{F3F2EF}
+\setbeamertemplate{navigation symbols}{}
+\setbeamercolor{normal text}{fg=ink}\setbeamercolor{structure}{fg=acc}
+\setbeamercolor{frametitle}{fg=ink}\setbeamerfont{frametitle}{size=\large,series=\bfseries}
+\setbeamertemplate{frametitle}{\vspace*{0.6em}\insertframetitle\par\vspace{-0.35em}{\color{acc}\rule{\linewidth}{0.6pt}}}
+\setbeamertemplate{footline}{\hfill{\color{ink2}\scriptsize\insertframenumber\,/\,\inserttotalframenumber}\hspace*{1.2em}\vspace*{0.7em}}
+\setbeamertemplate{itemize items}{\color{acc}\textbullet}
+\setbeamertemplate{itemize subitem}{\color{ink2}--}
+\setlength{\leftmargini}{1.1em}
+\newcommand{\muted}[1]{{\color{ink2}#1}}
+\makeatletter\newcommand{\tabinput}[1]{\@@input #1 }\makeatother
+\newcommand{\ok}{\leavevmode{\color{cC}$\checkmark$}}
+\tikzset{box/.style={draw=ink2!60,rounded corners=2pt,fill=soft,align=center,font=\scriptsize,inner sep=4pt,minimum height=2.2em},
+         hl/.style={box,draw=acc,fill=acc!8},arr/.style={-{Stealth[length=4pt]},ink2,line width=0.6pt}}
+
+\title{第一人称视角下的视听说话人定位：进展汇报}
+\date{2026 年 11 月 23 日}
+
+\begin{document}
+
+\begin{frame}[plain]
+  \vspace{2.2em}
+  {\Large\bfseries 第一人称视角下的视听说话人定位}\par\vspace{0.4em}
+  {\large 进展汇报}\par\vspace{0.4em}
+  {\color{ink2}在 EgoCom 上复现 Zhao 等人（2023）的方法，并把看画面的部分换成 DOLPHIN}\par
+  {\color{acc}\rule{0.55\linewidth}{0.6pt}}\par\vspace{1.2em}
+  {\small 2026 年 11 月 23 日}
+\end{frame}
+
+% ---------------------------------------------------------------
+\begin{frame}{三项任务都已完成}
+\vspace{0.5em}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.32\linewidth}>{\raggedright\arraybackslash}p{0.63\linewidth}@{}}
+\toprule
+\textbf{任务} & \textbf{结果} \\ \midrule
+1\ 配置 EgoCom 数据集 & \ok\ 数据已下好；另外补做了“每张脸每一帧在不在说话”的标注，63 段全部完成 \\[0.6em]
+2\ 复现 Zhao，主干换成 DOLPHIN & \ok\ 复现了 Zhao（A 组），并做了三个 DOLPHIN 版本（B、C、D） \\[0.6em]
+3\ 单卡能否训练，效果如何 & \ok\ 单卡能训；换成 DOLPHIN 后定位误差少了一半，人脸 AP 从 0.72 提高到 0.77 \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+% ---------------------------------------------------------------
+\begin{frame}{数据：自己补做了“谁在说话”的标注}
+\centering
+\begin{tikzpicture}[node distance=0.35cm and 0.45cm]
+\node[box] (tr) {文字转写\\（谁在什么时候说）};
+\node[box,right=of tr] (nf) {每人自己的话筒\\（对齐时间）};
+\node[box,right=of nf] (face) {找出并跟踪\\画面里的每张脸};
+\node[box,right=of face] (id) {认出每张脸是谁};
+\node[hl,right=of id] (lab) {每张脸、每一帧\\在不在说话};
+\draw[arr] (tr) -- (nf); \draw[arr] (nf) -- (face); \draw[arr] (face) -- (id); \draw[arr] (id) -- (lab);
+\end{tikzpicture}\par\vspace{0.6em}
+\includegraphics[width=0.9\linewidth]{figs/gt_overlay.jpg}\par
+\muted{\scriptsize 绿色圆圈：模型要预测的说话人位置}\par\vspace{0.6em}
+\raggedright\small
+\begin{itemize}
+\item 63 段对话，38.5 小时；官方划分：训练 48 段，验证 6 段，测试 9 段
+\item 发现 EgoCom 有 9 段视频的音轨装错了（装成了别人的），已改正并重新标注
+\end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------
+\begin{frame}{方法：A 组复现 Zhao，B/C/D 只换“看”的部分}
+\centering
+\begin{tikzpicture}[node distance=0.35cm and 0.45cm]
+\node[box,minimum width=2.6cm] (gcc) {左右耳的时间差};
+\node[box,right=of gcc] (aud) {声音编码器};
+\node[box,below=0.55cm of gcc,minimum width=2.6cm] (img) {整帧画面};
+\node[box,right=of img] (vit) {画面编码器};
+\node[box,right=1.4cm of aud,yshift=-0.55cm,minimum height=3.2em] (att) {注意力融合};
+\node[box,right=of att] (map) {说话人位置图};
+\draw[arr] (gcc) -- (aud); \draw[arr] (img) -- (vit); \draw[arr] (aud) -- (att); \draw[arr] (vit) -- (att); \draw[arr] (att) -- (map);
+\node[left=0.15cm of img,font=\scriptsize\bfseries,text=cA] {A};
+\node[box,below=0.5cm of img,minimum width=2.6cm,draw=cB] (face) {每张脸的嘴部};
+\node[hl,right=of face,draw=cB,fill=cB!8] (dol) {DOLPHIN};
+\draw[arr] (face) -- (dol); \draw[arr,cB] (dol.east) -| ([xshift=-0.3cm]att.south);
+\node[left=0.15cm of face,font=\scriptsize\bfseries,text=cB] {B/C/D};
+\end{tikzpicture}\par\vspace{0.8em}
+\raggedright\small
+\begin{itemize}
+\item \textbf{A}：照 Zhao 的代码原样复现。眼镜只有左右两个麦克风，也没有动作捕捉，所以用人脸位置当标签
+\item \textbf{B}：把“看整帧画面”换成 DOLPHIN 看每张脸的嘴，听的部分不动
+\item \textbf{C}：和 B 一样，但 DOLPHIN 用随机参数，看提升是不是真的来自 DOLPHIN
+\item \textbf{D}：B 再加上 DOLPHIN 分离出的声音
+\end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------
+\begin{frame}{结果：复现成功；换成 DOLPHIN 后明显更好}
+\centering
+\begin{tabular}{@{}lccc@{}}
+\toprule
+测试集（9 段对话） & 定位误差 E2 ↓ & 误报 ↓ & 人脸 AP ↑ \\ \midrule
+A\ Zhao 复现 & 8.1 & 49.7\% & 0.719 \\
+B\ DOLPHIN & 4.5 & 36.2\% & \textbf{0.765} \\
+C\ DOLPHIN 随机参数 & 4.5 & 42.6\% & 0.753 \\
+D\ DOLPHIN + 分离器 & \textbf{4.4} & \textbf{36.1\%} & 0.763 \\
+\bottomrule
+\end{tabular}\par\vspace{0.2em}
+\muted{\scriptsize 误报：画面里没人说话却报了。人脸 AP：判断每张脸在不在说话的准确度；不听声音只靠画面猜是 0.30--0.41。}\par\vspace{1em}
+\raggedright\small
+\begin{itemize}
+\item A 的 AP 远高于不听声音的猜法，说明复现成功、模型用上了声音
+\item 提升主要来自“一张脸一张脸地看”：C 用随机参数也差不多好
+\item DOLPHIN 预训练的作用主要是少报不说话的脸（误报 42.6\% 降到 36.2\%）；分离器没有帮助
+\item 每组只训了一次，B 和 C 的差距还要多跑几次确认
+\end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------
+\begin{frame}{单卡训练：完全可以}
+\centering
+\begin{tabular}{@{}lcc@{}}
+\toprule
+昇腾 910B2 单卡 & 显存 & 训一轮 \\ \midrule
+A\ Zhao 原版 & 0.7 GB & 0.6 小时 \\
+DOLPHIN 一起训练 & 16 GB & 6 小时 \\
+\textbf{实际做法：DOLPHIN 参数固定，特征提前算好} & \textbf{约 3 GB} & \textbf{0.3--0.4 小时} \\
+\bottomrule
+\end{tabular}\par\vspace{1em}
+\raggedright\small
+\begin{itemize}
+\item DOLPHIN 一起训练也能放进一张卡，但太慢；固定住以后，成本和 Zhao 原版差不多
+\item 昆仑 P800 上也跑通了
+\end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------
+\begin{frame}{还没解决的两个问题}
+\centering\includegraphics[width=0.9\linewidth]{figs/motion.pdf}\par\vspace{0.4em}
+\raggedright\small
+\begin{itemize}
+\item \textbf{转头}：头转得越快，四组都越差。最快的 10\% 样本上，AP 从约 0.78 掉到 0.52--0.61
+\item \textbf{说话的人不在画面里}（画面外的人，或戴眼镜的人自己）：四组有 61\%--77\% 在乱报，这是目前最大的问题
+\end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------
+\begin{frame}{新发现：几个人同时戴眼镜，可以自动标出说话人方向}
+\centering\includegraphics[width=0.88\linewidth]{figs/direction.pdf}\par\vspace{0.4em}
+\raggedright\small
+\begin{itemize}
+\item 某人单独说话时，其他人左右耳听到的时间差就说明他在哪个方向，在不在画面里都能用
+\item 一共约 10 小时，其中 30\% 在画面外；在画面里时，判断偏左还是偏右 97.6\% 正确
+\item 不需要动作捕捉。已经用到训练里，效果见下一页
+\end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------
+\begin{frame}{用上新标签以后：误报少了，还能说出画面外的人在哪边}
+\centering\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+测试集 & 定位误差 E2 ↓ & 漏报 ↓ & 误报 ↓ & 人脸 AP ↑ \\ \midrule
+B\ DOLPHIN & \textbf{4.5} & \textbf{0.8\%} & 36.2\% & 0.765 \\
+B + 判断“有没有画面里的人在说” & 5.1 & 1.1\% & 31.8\% & 0.763 \\
+B + 上面的判断 + 方向 & 5.3 & 1.3\% & 30.0\% & 0.771 \\
+\quad 再按这个判断决定报不报 & -- & 9.4\% & \textbf{12.0\%} & \textbf{0.838} \\
+\bottomrule
+\end{tabular}\par\vspace{0.5em}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+说话人在画面外（8,251 个样本） & 模型 & 直接从声音算 \\ \midrule
+判断在左边还是右边 & \textbf{95\%} & 60\% \\
+8 个方向档位，误差不超过一档 & \textbf{91\%} & -- \\
+\bottomrule
+\end{tabular}\par\vspace{0.6em}
+\raggedright
+\begin{itemize}
+\item 两种新标签都是自动得到的，不用人工标
+\item 误报减少主要靠“有没有画面里的人在说”这个判断；加方向只多降了一点，每组只训了一次，还不能确定
+\item 方向带来新能力：原方法只能在画面里画位置，现在画面外的人在哪边也能说出来
+\item 代价：定位误差 4.5 变成 5.3；按判断决定报不报时，漏报从 1\% 升到 9\%
+\end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------
+\begin{frame}{近期工作（一）：判断“谁在说话”}
+\small\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.47\linewidth}>{\raggedright\arraybackslash}p{0.26\linewidth}@{}}
+\toprule
+\textbf{工作} & \textbf{做法} & \textbf{结果} \\ \midrule
+GateFusion\par\muted{\scriptsize WACV 2026} & Whisper、AV-HuBERT 等大预训练模型，分层融合声音和嘴型 & Ego4D 77.8 mAP（目前最好） \\[0.15em]
+PAIR-Net\par\muted{\scriptsize CVPR 2025 研讨会} & Whisper 听声音，AV-HuBERT 看嘴 & Ego4D 76.6 mAP \\[0.15em]
+EgoASD\par\muted{\scriptsize ICASSP 2025} & 针对第一人称的抖动和模糊，做小模型 & EasyCom 提高 1.7 mAP，模型小 2.5 倍 \\[0.15em]
+SCAN、SL-ASD\par\muted{\scriptsize ICASSP 2025 等} & 脸看不清时，用“这张脸配不配这个声音”来补 & Ego4D 相对提高 10\%--15\% \\[0.15em]
+Online TTM、CCI\par\muted{\scriptsize MM / CVPR 2026} & 任务改成“谁在跟我说话” & Ego4D 等 \\[0.15em]
+MuSED\par\muted{\scriptsize 2024} & 先学“从混合声音里提取某人的声音”，再拿来判断谁在说话 & AVA 95.6 mAP（非第一人称） \\
+\bottomrule
+\end{tabular}\par\vspace{0.6em}
+\muted{\small 趋势：靠大预训练模型在 Ego4D 上提分；几乎都只用单声道；2025--2026 年没有在 EgoCom 上做的工作。}
+\end{frame}
+
+% ---------------------------------------------------------------
+\begin{frame}{近期工作（二）：判断“在哪说话”}
+\small\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.47\linewidth}>{\raggedright\arraybackslash}p{0.26\linewidth}@{}}
+\toprule
+\textbf{工作} & \textbf{做法} & \textbf{结果} \\ \midrule
+MuST\par\muted{\scriptsize ECCV 2024} & 眼镜上 6 个麦克风，加头部姿态传感器 & EasyCom 89.9 mAP \\[0.15em]
+EgoAdapt\par\muted{\scriptsize ICCV 2025} & 把 MuST 压缩成小模型 & 89.7 mAP，计算量少约 90\% \\[0.15em]
+Egomotion-SSL\par\muted{\scriptsize CVPR 2025} & 从视频里估计头怎么转，用它当标签学双声道方向；声源不必在画面里 & 真实双耳录音上，前后判断 69\% 正确 \\[0.15em]
+HALo\par\muted{\scriptsize 预印本 2026.04} & 只用眼镜记录的头部朝向，找出对话对象在哪些方向 & 真实眼镜数据 F1 0.62 \\[0.15em]
+双耳助听器定位\par\muted{\scriptsize ICASSP 2026} & 真实双耳录音，同时定位多个说话人 & 只用声音，不看画面 \\[0.15em]
+SEA-LM、OWL 等\par\muted{\scriptsize 2025--2026} & 空间音频大模型：输入多麦克风声音，输出方向和文字 & 多在仿真数据上 \\
+\bottomrule
+\end{tabular}\par\vspace{0.6em}
+\muted{\small 趋势：转向空间音频大模型；用头部运动当线索或标签。EasyCom 上的定位精度自 2024 年后没有再提高。}
+\end{frame}
+
+% ---------------------------------------------------------------
+\begin{frame}{调研结论：哪些还没人做}
+\vspace{0.4em}
+\begin{itemize}
+\item \textbf{真实双耳录音上的视听说话人定位}：没找到。有的只用声音（助听器），有的只在仿真数据上
+\item \textbf{用分离模型（如 DOLPHIN）做检测或定位}：没有。引用 DOLPHIN 的 9 篇都在做分离；最接近的是 MuSED（2024）
+\item \textbf{双耳音频 + 视频 + 每张脸的说话标签的数据}：2025--2026 年的新数据集都不全。CHiME-9 MCoRec 只有单声道；ECHI 和 SLT 2026 智能眼镜比赛没有视频标注
+\item \textbf{用几个人同时戴眼镜自动得到方向标签}：没有。HALo 用的是动作捕捉
+\item \textbf{EgoCom 上的说话人检测}：2025--2026 年没有新工作
+\end{itemize}\par\vspace{0.8em}
+\muted{\small 这几点正好是我们已经有的：EgoCom 上每张脸的标签、双耳定位的复现、DOLPHIN 作主干、多人佩戴得到的方向标签。}
+\end{frame}
+
+\end{document}

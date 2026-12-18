@@ -1,0 +1,88 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+{"params_M": 7.37, "train": {"egocom": 544708, "easycom9": 72306, "ego4d": 386937}, "val": {"egocom": 43179, "ego4d": 41241}, "start_epoch": 0}
+ep 0 step 0/15687 loss 3.6734 15s
+ep 0 step 2000/15687 loss 1.7647 261s
+ep 0 step 4000/15687 loss 1.6455 500s
+ep 0 step 6000/15687 loss 1.5701 740s
+ep 0 step 8000/15687 loss 1.4980 981s
+ep 0 step 10000/15687 loss 1.4379 1224s
+ep 0 step 12000/15687 loss 1.3905 1465s
+ep 0 step 14000/15687 loss 1.3533 1708s
+EPOCH {"loss": 0.45706120269432937, "epoch": 0, "train_loss": 1.3263490374122904, "minutes": 35.6, "val": {"egocom": {"sel_loss": 0.31971228275108243, "loss": 0.10816815816988093, "face_loss": 0.21154412458120153, "E1_mean": 19.939135919855097, "E2_mean": 7.363440347945884}, "ego4d": {"sel_loss": 0.5944101226375763, "loss": 0.2097174325046783, "face_loss": 0.38469269013289803, "E1_mean": 39.30159315616667, "E2_mean": 10.040062547052965}}, "wait": 0}
+ep 1 step 0/15687 loss 1.2847 2s
+ep 1 step 2000/15687 loss 1.0690 248s
+ep 1 step 4000/15687 loss 1.0582 495s
+ep 1 step 6000/15687 loss 1.0482 743s
+ep 1 step 8000/15687 loss 1.0426 990s
+ep 1 step 10000/15687 loss 1.0350 1237s
+ep 1 step 12000/15687 loss 1.0275 1480s
+ep 1 step 14000/15687 loss 1.0209 1725s
+EPOCH {"loss": 0.41377207528193277, "epoch": 1, "train_loss": 1.0153349154526408, "minutes": 35.9, "val": {"egocom": {"sel_loss": 0.28591163878767223, "loss": 0.0813039686112306, "face_loss": 0.20460767017644166, "E1_mean": 13.452386401229534, "E2_mean": 6.503605246801113}, "ego4d": {"sel_loss": 0.5416325117761933, "loss": 0.17976072553748207, "face_loss": 0.36187178623871125, "E1_mean": 36.19141378704808, "E2_mean": 8.555030822284904}}, "wait": 0}
+ep 2 step 0/15687 loss 0.8230 1s
+ep 2 step 2000/15687 loss 0.9534 248s
+ep 2 step 4000/15687 loss 0.9488 493s
+ep 2 step 6000/15687 loss 0.9458 734s
+ep 2 step 8000/15687 loss 0.9424 978s
+ep 2 step 10000/15687 loss 0.9385 1221s
+ep 2 step 12000/15687 loss 0.9352 1462s
+ep 2 step 14000/15687 loss 0.9319 1701s
+EPOCH {"loss": 0.3942907866776127, "epoch": 2, "train_loss": 0.9296853133222952, "minutes": 35.2, "val": {"egocom": {"sel_loss": 0.25843577663754946, "loss": 0.06906083542791906, "face_loss": 0.18937494120963042, "E1_mean": 11.906606271986467, "E2_mean": 5.774084349019659}, "ego4d": {"sel_loss": 0.5301457967176759, "loss": 0.1705534636151611, "face_loss": 0.35959233310251476, "E1_mean": 35.57581099942086, "E2_mean": 8.453012496237417}}, "wait": 0}
+ep 3 step 0/15687 loss 0.7467 2s
+ep 3 step 2000/15687 loss 0.8925 239s
+ep 3 step 4000/15687 loss 0.8924 479s
+ep 3 step 6000/15687 loss 0.8883 723s
+ep 3 step 8000/15687 loss 0.8852 975s
+ep 3 step 10000/15687 loss 0.8841 1225s
+ep 3 step 12000/15687 loss 0.8813 1467s
+ep 3 step 14000/15687 loss 0.8787 1711s
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/code/avsl/joint_zhao.py", line 183, in <module>
+    main()
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/code/avsl/joint_zhao.py", line 150, in main
+    per = {s: T.evaluate(model, d, dev, full=False) for s, d in va.items()}
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/code/avsl/joint_zhao.py", line 150, in <dictcomp>
+    per = {s: T.evaluate(model, d, dev, full=False) for s, d in va.items()}
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/code/avsl/train_zhao.py", line 130, in evaluate
+    pred = modified_nms_fast(lo[i], 6, 0); gt = np.argwhere(sp[i] == 1); fire = int(len(pred) > 0)
+                                                ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/numpy/core/numeric.py", line 557, in _argwhere_dispatcher
+    def _argwhere_dispatcher(a):
+    
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch/utils/data/_utils/signal_handling.py", line 73, in handler
+    _error_if_any_worker_fails()
+RuntimeError: DataLoader worker (pid 3675742) is killed by signal: Terminated. 
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+Process ForkServerProcess-10:
+Traceback (most recent call last):
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/venv/lib/python3.11/site-packages/tbe/common/repository_manager/utils/common.py", line 110, in daemon_process
+    os.kill(mgr_pid, signal.SIGKILL)
+ProcessLookupError: [Errno 3] No such process
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 4 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/multiprocessing/resource_tracker.py:267: UserWarning: resource_tracker: '/mp-fnz76e7a': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))

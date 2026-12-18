@@ -1,0 +1,68 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+test 74650
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+test shard 0 view 1/50 samples 1493 grid 1501 17s
+test shard 0 view 2/50 samples 1493 grid 1500 19s
+test shard 0 view 3/50 samples 1493 grid 1501 22s
+test shard 0 view 4/50 samples 1493 grid 1500 24s
+test shard 0 view 5/50 samples 1493 grid 1501 27s
+test shard 0 view 6/50 samples 1493 grid 1500 29s
+test shard 0 view 7/50 samples 1493 grid 1501 32s
+test shard 0 view 8/50 samples 1493 grid 1501 34s
+test shard 0 view 9/50 samples 1493 grid 1501 37s
+test shard 0 view 10/50 samples 1493 grid 1501 39s
+test shard 0 view 11/50 samples 1493 grid 1501 42s
+test shard 0 view 12/50 samples 1493 grid 1501 44s
+test shard 0 view 13/50 samples 1493 grid 1501 47s
+test shard 0 view 14/50 samples 1493 grid 1501 49s
+test shard 0 view 15/50 samples 1493 grid 1501 52s
+test shard 0 view 16/50 samples 1493 grid 1500 54s
+test shard 0 view 17/50 samples 1493 grid 1501 57s
+test shard 0 view 18/50 samples 1493 grid 1501 59s
+test shard 0 view 19/50 samples 1493 grid 1500 62s
+test shard 0 view 20/50 samples 1493 grid 1500 64s
+test shard 0 view 21/50 samples 1493 grid 1500 66s
+test shard 0 view 22/50 samples 1493 grid 1500 69s
+test shard 0 view 23/50 samples 1493 grid 1500 71s
+test shard 0 view 24/50 samples 1493 grid 1500 74s
+test shard 0 view 25/50 samples 1493 grid 1501 76s
+test shard 0 view 26/50 samples 1493 grid 1500 79s
+test shard 0 view 27/50 samples 1493 grid 1501 81s
+test shard 0 view 28/50 samples 1493 grid 1501 84s
+test shard 0 view 29/50 samples 1493 grid 1501 86s
+test shard 0 view 30/50 samples 1493 grid 1500 89s
+test shard 0 view 31/50 samples 1493 grid 1500 91s
+test shard 0 view 32/50 samples 1493 grid 1500 94s
+test shard 0 view 33/50 samples 1493 grid 1501 96s
+test shard 0 view 34/50 samples 1493 grid 1500 98s
+test shard 0 view 35/50 samples 1493 grid 1501 101s
+test shard 0 view 36/50 samples 1493 grid 1501 103s
+test shard 0 view 37/50 samples 1493 grid 1501 106s
+test shard 0 view 38/50 samples 1493 grid 1501 108s
+test shard 0 view 39/50 samples 1493 grid 1501 111s
+test shard 0 view 40/50 samples 1493 grid 1500 113s
+test shard 0 view 41/50 samples 1493 grid 1501 115s
+test shard 0 view 42/50 samples 1493 grid 1500 118s
+test shard 0 view 43/50 samples 1493 grid 1500 120s
+test shard 0 view 44/50 samples 1493 grid 1501 123s
+test shard 0 view 45/50 samples 1493 grid 1500 125s
+test shard 0 view 46/50 samples 1493 grid 1501 128s
+test shard 0 view 47/50 samples 1493 grid 1501 130s
+test shard 0 view 48/50 samples 1493 grid 1501 132s
+test shard 0 view 49/50 samples 1493 grid 1500 135s
+test shard 0 view 50/50 samples 1493 grid 1500 137s
+SHARD_DONE test 0 50 137

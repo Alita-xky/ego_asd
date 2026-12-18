@@ -1,0 +1,18 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+EC_S01_R0 steps 3897 orb 3897 lk 3897
+EC_S01_R1 steps 3040 orb 3040 lk 3040
+EC_S02_R0 steps 2098 orb 2098 lk 2098
+EC_S02_R1 steps 5603 orb 5603 lk 5603
+EC_S03_R0 steps 8396 orb 8396 lk 8396
+orb sign +1: per-0.2s error median 1.09 p90 11.87 p99 47.0 (n 23034); drift over 1 / 5 / 15 s: median 4.9 / 15.0 / 24.3  p90 47.6 / 88.7 / 116.7
+orb sign -1: per-0.2s error median 0.37 p90 3.44 p99 12.5 (n 23034); drift over 1 / 5 / 15 s: median 0.7 / 1.0 / 1.4  p90 5.5 / 5.9 / 8.0
+lk sign +1: per-0.2s error median 1.07 p90 11.59 p99 36.6 (n 23034); drift over 1 / 5 / 15 s: median 4.8 / 14.8 / 26.6  p90 45.5 / 75.4 / 101.6
+lk sign -1: per-0.2s error median 0.36 p90 3.36 p99 15.2 (n 23034); drift over 1 / 5 / 15 s: median 0.7 / 1.1 / 2.4  p90 6.1 / 18.4 / 43.2
+YAW_CHECK2_DONE

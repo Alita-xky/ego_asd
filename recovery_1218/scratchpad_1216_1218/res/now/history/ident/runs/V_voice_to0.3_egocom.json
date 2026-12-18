@@ -1,0 +1,42 @@
+{
+ "src": "egocom",
+ "split": "test",
+ "args": {
+  "srcs": "egocom,easycom9,ego4d",
+  "split": "test",
+  "s1": "/home/ma-user/modelarts/user-job-dir/ego_asd/s1x/J4E9_W3_s1",
+  "idx": "",
+  "s2": "/home/ma-user/modelarts/user-job-dir/ego_asd/temporal/T_ctx_regA",
+  "mem": "voice",
+  "upd": "pred",
+  "link": "oracle",
+  "t_f": 0.5,
+  "t_w": 0.5,
+  "t_off": 0.3,
+  "t_sim": 0.3,
+  "m_min": 1.0,
+  "out": "/home/ma-user/modelarts/user-job-dir/ego_asd/ident/runs",
+  "name": "V_voice_to0.3"
+ },
+ "counts": {
+  "gt": 67872,
+  "miss": 7457,
+  "fa": 11442,
+  "conf": 4645,
+  "off_gt": 17102,
+  "off_hit": 11446,
+  "off_known": 16638,
+  "off_known_hit": 11441,
+  "off_named": 18865,
+  "off_named_ok": 11446,
+  "windows": 104783
+ },
+ "DER": 0.3469,
+ "miss": 0.1099,
+ "fa": 0.1686,
+ "conf": 0.0684,
+ "off_recall": 0.6693,
+ "off_recall_known": 0.6876,
+ "off_prec": 0.6067,
+ "off_named": 18865
+}

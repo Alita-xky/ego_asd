@@ -1,0 +1,19 @@
+{
+ "loss": 0.08617418039103168,
+ "samples": 104783,
+ "E1_mean": 11.82382479111516,
+ "E1_std": 14.919558739133324,
+ "E2_mean": 8.119941508796613,
+ "E2_std": 10.931097394688486,
+ "scored_samples": 26336,
+ "invalid": 515,
+ "true_speakers": 26918,
+ "samples_with_speaker": 26844,
+ "invalid_rate": 0.01913217921093692,
+ "false_alarm_rate": 0.49740181423934104,
+ "samples_without_speaker": 77939,
+ "face_AP": 0.7191937270609365,
+ "E1_px": 89.33556508842564,
+ "E2_px": 61.3506691775744,
+ "ckpt": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_runs/zhao_repro/ckpt/best_ep08.pt"
+}

@@ -1,0 +1,22 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+{"model": "zhao", "params_M_total_trainable": [6.77, 6.77], "train_samples": 45663, "device": "npu:0"}
+step 0 loss 2.894 map=0.924 wearer=1.229 off=0.741 data 0.32s compute 19.07s
+step 1 loss 2.226 map=0.881 wearer=0.686 off=0.660 data 0.35s compute 0.06s
+step 2 loss 1.639 map=0.909 wearer=0.381 off=0.349 data 0.03s compute 0.06s
+step 3 loss 2.022 map=0.852 wearer=0.620 off=0.550 data 0.02s compute 0.06s
+step 4 loss 1.602 map=0.912 wearer=0.489 off=0.201 data 0.02s compute 0.06s
+step 5 loss 1.453 map=0.847 wearer=0.324 off=0.282 data 0.02s compute 0.06s
+step 6 loss 1.866 map=0.833 wearer=0.731 off=0.302 data 0.02s compute 0.06s
+step 7 loss 1.868 map=0.803 wearer=0.507 off=0.558 data 0.02s compute 0.06s
+step 8 loss 1.623 map=0.845 wearer=0.557 off=0.221 data 0.04s compute 0.06s
+step 9 loss 1.741 map=0.796 wearer=0.468 off=0.478 data 0.04s compute 0.06s
+step 10 loss 1.385 map=0.830 wearer=0.522 off=0.033 data 0.03s compute 0.06s
+step 11 loss 1.270 map=0.864 wearer=0.358 off=0.049 data 0.04s compute 0.06s
+SMOKE {"model": "zhao", "bs": 16, "sec_per_step_compute": 0.059, "sec_per_step_data": 0.028, "train_split_samples": 545625, "est_hours_per_epoch": 0.6, "peak_mem_GB": 0.7, "device": "npu:0", "params_M_total_trainable": [6.77, 6.77], "eval_smoke": {"face_AP": 0.3285028956638422, "wearer_AP": 0.9774171055492894, "offscreen_AP": 0.3847578347578348, "dist_pred_to_true_cells": 26.247835299412888, "dist_true_to_pred_cells": 5.954925601722126, "missed_speakers": 0, "samples": 80}}

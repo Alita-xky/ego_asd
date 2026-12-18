@@ -1,0 +1,254 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+Loading DOLPHIN...
+Loading WavLM...
+Models loaded
+EC_S01_R0 ...
+./home/ma-user/modelarts/user-job-dir/ego_asd/third_party/dolphin/look2hear/models/dolphin.py:155: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  x_downup = torch.nn.functional.upsample(input=x_down, size=x.shape[1])
+./home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch/nn/functional.py:5962: UserWarning: Support for mismatched key_padding_mask and attn_mask is deprecated. Use same type for both instead.
+  warnings.warn(
+  100/3903 windows, 223 faces done
+  200/3903 windows, 432 faces done
+  300/3903 windows, 633 faces done
+  400/3903 windows, 856 faces done
+  500/3903 windows, 1087 faces done
+  600/3903 windows, 1287 faces done
+  700/3903 windows, 1498 faces done
+  800/3903 windows, 1735 faces done
+  900/3903 windows, 1947 faces done
+  1000/3903 windows, 2147 faces done
+  1100/3903 windows, 2348 faces done
+  1200/3903 windows, 2597 faces done
+  1300/3903 windows, 2864 faces done
+  1400/3903 windows, 3164 faces done
+  1500/3903 windows, 3375 faces done
+  1600/3903 windows, 3599 faces done
+  1700/3903 windows, 3866 faces done
+  1800/3903 windows, 4111 faces done
+  1900/3903 windows, 4311 faces done
+  2000/3903 windows, 4511 faces done
+  2100/3903 windows, 4711 faces done
+  2200/3903 windows, 4911 faces done
+  2300/3903 windows, 5111 faces done
+  2400/3903 windows, 5311 faces done
+  2500/3903 windows, 5511 faces done
+  2600/3903 windows, 5711 faces done
+  2700/3903 windows, 5911 faces done
+  2800/3903 windows, 6111 faces done
+  2900/3903 windows, 6311 faces done
+  3000/3903 windows, 6511 faces done
+  3100/3903 windows, 6711 faces done
+  3200/3903 windows, 6911 faces done
+  3300/3903 windows, 7111 faces done
+  3400/3903 windows, 7304 faces done
+  3500/3903 windows, 7504 faces done
+  3600/3903 windows, 7704 faces done
+  3700/3903 windows, 7904 faces done
+  3800/3903 windows, 8111 faces done
+  3900/3903 windows, 8311 faces done
+EC_S01_R0 done: (3903, 8, 512), 8317 valid, 2404s
+EC_S01_R1 ...
+  100/3043 windows, 200 faces done
+  200/3043 windows, 400 faces done
+  300/3043 windows, 602 faces done
+  400/3043 windows, 802 faces done
+  500/3043 windows, 1002 faces done
+  600/3043 windows, 1202 faces done
+  700/3043 windows, 1394 faces done
+  800/3043 windows, 1583 faces done
+  900/3043 windows, 1777 faces done
+  1000/3043 windows, 1980 faces done
+  1100/3043 windows, 2150 faces done
+  1200/3043 windows, 2348 faces done
+  1300/3043 windows, 2516 faces done
+  1400/3043 windows, 2699 faces done
+  1500/3043 windows, 2878 faces done
+  1600/3043 windows, 3049 faces done
+  1700/3043 windows, 3238 faces done
+  1800/3043 windows, 3438 faces done
+  1900/3043 windows, 3638 faces done
+  2000/3043 windows, 3906 faces done
+  2100/3043 windows, 4106 faces done
+  2200/3043 windows, 4306 faces done
+  2300/3043 windows, 4506 faces done
+  2400/3043 windows, 4737 faces done
+  2500/3043 windows, 4937 faces done
+  2600/3043 windows, 5137 faces done
+  2700/3043 windows, 5337 faces done
+  2800/3043 windows, 5537 faces done
+  2900/3043 windows, 5737 faces done
+  3000/3043 windows, 5937 faces done
+EC_S01_R1 done: (3043, 8, 512), 6014 valid, 1700s
+EC_S02_R0 ...
+  100/2102 windows, 214 faces done
+  200/2102 windows, 415 faces done
+  300/2102 windows, 623 faces done
+  400/2102 windows, 821 faces done
+  500/2102 windows, 1022 faces done
+  600/2102 windows, 1222 faces done
+  700/2102 windows, 1425 faces done
+  800/2102 windows, 1634 faces done
+  900/2102 windows, 1876 faces done
+  1000/2102 windows, 2140 faces done
+  1100/2102 windows, 2411 faces done
+  1200/2102 windows, 2708 faces done
+  1300/2102 windows, 3015 faces done
+  1400/2102 windows, 3232 faces done
+  1500/2102 windows, 3496 faces done
+  1600/2102 windows, 3770 faces done
+  1700/2102 windows, 3979 faces done
+  1800/2102 windows, 4233 faces done
+  1900/2102 windows, 4442 faces done
+  2000/2102 windows, 4644 faces done
+  2100/2102 windows, 4847 faces done
+EC_S02_R0 done: (2102, 8, 512), 4851 valid, 1333s
+EC_S02_R1 ...
+  100/5608 windows, 201 faces done
+  200/5608 windows, 402 faces done
+  300/5608 windows, 602 faces done
+  400/5608 windows, 857 faces done
+  500/5608 windows, 1076 faces done
+  600/5608 windows, 1291 faces done
+  700/5608 windows, 1498 faces done
+  800/5608 windows, 1702 faces done
+  900/5608 windows, 1950 faces done
+  1000/5608 windows, 2179 faces done
+  1100/5608 windows, 2419 faces done
+  1200/5608 windows, 2633 faces done
+  1300/5608 windows, 2843 faces done
+  1400/5608 windows, 3046 faces done
+  1500/5608 windows, 3250 faces done
+  1600/5608 windows, 3454 faces done
+  1700/5608 windows, 3656 faces done
+  1800/5608 windows, 3874 faces done
+  1900/5608 windows, 4110 faces done
+  2000/5608 windows, 4315 faces done
+  2100/5608 windows, 4520 faces done
+  2200/5608 windows, 4735 faces done
+  2300/5608 windows, 4937 faces done
+  2400/5608 windows, 5163 faces done
+  2500/5608 windows, 5374 faces done
+  2600/5608 windows, 5589 faces done
+  2700/5608 windows, 5782 faces done
+  2800/5608 windows, 5950 faces done
+  3000/5608 windows, 6312 faces done
+  3100/5608 windows, 6525 faces done
+  3200/5608 windows, 6718 faces done
+  3300/5608 windows, 6907 faces done
+  3400/5608 windows, 7072 faces done
+  3500/5608 windows, 7264 faces done
+  3600/5608 windows, 7457 faces done
+  3700/5608 windows, 7656 faces done
+  3800/5608 windows, 7851 faces done
+  3900/5608 windows, 8063 faces done
+  4000/5608 windows, 8310 faces done
+  4100/5608 windows, 8598 faces done
+  4200/5608 windows, 8863 faces done
+  4300/5608 windows, 9063 faces done
+  4400/5608 windows, 9263 faces done
+  4500/5608 windows, 9469 faces done
+  4600/5608 windows, 9779 faces done
+  4700/5608 windows, 10067 faces done
+  4800/5608 windows, 10382 faces done
+  4900/5608 windows, 10741 faces done
+  5000/5608 windows, 10979 faces done
+  5100/5608 windows, 11175 faces done
+  5200/5608 windows, 11385 faces done
+  5300/5608 windows, 11585 faces done
+  5400/5608 windows, 11785 faces done
+  5500/5608 windows, 12001 faces done
+  5600/5608 windows, 12203 faces done
+EC_S02_R1 done: (5608, 8, 512), 12219 valid, 3326s
+EC_S03_R0 ...
+  100/8404 windows, 200 faces done
+  200/8404 windows, 400 faces done
+  300/8404 windows, 600 faces done
+  400/8404 windows, 796 faces done
+  500/8404 windows, 996 faces done
+  600/8404 windows, 1196 faces done
+  700/8404 windows, 1396 faces done
+  800/8404 windows, 1596 faces done
+  900/8404 windows, 1796 faces done
+  1000/8404 windows, 2005 faces done
+  1100/8404 windows, 2211 faces done
+  1200/8404 windows, 2412 faces done
+  1300/8404 windows, 2617 faces done
+  1400/8404 windows, 2823 faces done
+  1500/8404 windows, 3032 faces done
+  1600/8404 windows, 3250 faces done
+  1700/8404 windows, 3492 faces done
+  1800/8404 windows, 3710 faces done
+  1900/8404 windows, 3918 faces done
+  2000/8404 windows, 4118 faces done
+  2100/8404 windows, 4318 faces done
+  2200/8404 windows, 4518 faces done
+  2300/8404 windows, 4718 faces done
+  2400/8404 windows, 4918 faces done
+  2500/8404 windows, 5118 faces done
+  2600/8404 windows, 5318 faces done
+  2700/8404 windows, 5518 faces done
+  2800/8404 windows, 5718 faces done
+  2900/8404 windows, 5918 faces done
+  3000/8404 windows, 6118 faces done
+  3100/8404 windows, 6318 faces done
+  3200/8404 windows, 6518 faces done
+  3300/8404 windows, 6718 faces done
+  3400/8404 windows, 6918 faces done
+  3500/8404 windows, 7118 faces done
+  3600/8404 windows, 7317 faces done
+  3700/8404 windows, 7513 faces done
+  3800/8404 windows, 7713 faces done
+  3900/8404 windows, 7916 faces done
+  4000/8404 windows, 8116 faces done
+  4100/8404 windows, 8316 faces done
+  4200/8404 windows, 8516 faces done
+  4300/8404 windows, 8723 faces done
+  4400/8404 windows, 8923 faces done
+  4500/8404 windows, 9123 faces done
+  4600/8404 windows, 9323 faces done
+  4700/8404 windows, 9523 faces done
+  4800/8404 windows, 9729 faces done
+  4900/8404 windows, 9929 faces done
+  5000/8404 windows, 10129 faces done
+  5100/8404 windows, 10329 faces done
+  5200/8404 windows, 10533 faces done
+  5300/8404 windows, 10733 faces done
+  5400/8404 windows, 10933 faces done
+  5500/8404 windows, 11132 faces done
+  5600/8404 windows, 11337 faces done
+  5700/8404 windows, 11515 faces done
+  5800/8404 windows, 11695 faces done
+  5900/8404 windows, 11869 faces done
+  6000/8404 windows, 11977 faces done
+  6100/8404 windows, 12136 faces done
+  6200/8404 windows, 12251 faces done
+  6300/8404 windows, 12412 faces done
+  6400/8404 windows, 12534 faces done
+  6500/8404 windows, 12659 faces done
+  6600/8404 windows, 12762 faces done
+  6700/8404 windows, 12950 faces done
+  6800/8404 windows, 13126 faces done
+  6900/8404 windows, 13241 faces done
+  7000/8404 windows, 13417 faces done
+  7100/8404 windows, 13579 faces done
+  7300/8404 windows, 13921 faces done
+  7400/8404 windows, 14146 faces done
+  7500/8404 windows, 14374 faces done
+  7600/8404 windows, 14574 faces done
+  7700/8404 windows, 14774 faces done
+  7800/8404 windows, 14976 faces done
+  7900/8404 windows, 15181 faces done
+  8000/8404 windows, 15381 faces done
+  8100/8404 windows, 15581 faces done
+  8200/8404 windows, 15779 faces done
+  8300/8404 windows, 15979 faces done
+  8400/8404 windows, 16177 faces done
+EC_S03_R0 done: (8404, 8, 512), 16185 valid, 4412s
+SEP_EMBED_DONE

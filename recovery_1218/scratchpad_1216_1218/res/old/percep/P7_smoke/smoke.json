@@ -1,0 +1,67 @@
+{
+ "sec_per_step": 0.09,
+ "steps_per_epoch": 15687,
+ "est_min_per_epoch": 23.4,
+ "val_smoke": {
+  "egocom": {
+   "face_loss": 0.48359054774045945,
+   "cand_loss": 0.5221427112817765,
+   "samples": 1280,
+   "faces": 810,
+   "sel_loss": 1.0057332590222359,
+   "loss": 1.0057332590222359,
+   "face_AP": 0.3723865077063734,
+   "wearer_AP": 0.47133218669490085,
+   "off_AP": 0.29044707649629153,
+   "direction": {
+    "all": {
+     "n": 163,
+     "bin_acc": 0.184,
+     "bin_pm1": 0.4417,
+     "mae_ms": 0.2295,
+     "lr_acc": 0.3579,
+     "mae_deg": 27.08,
+     "within10_deg": 0.1963,
+     "ref_gcc_mae_ms": 0.0618,
+     "ref_gcc_lr_acc": 0.4842,
+     "ref_gcc_mae_deg": 7.14
+    },
+    "outside": {
+     "n": 78,
+     "bin_acc": 0.0256,
+     "bin_pm1": 0.1667,
+     "mae_ms": 0.3327,
+     "lr_acc": 0.303,
+     "mae_deg": 39.69,
+     "within10_deg": 0.0769,
+     "ref_gcc_mae_ms": 0.0963,
+     "ref_gcc_lr_acc": 0.4848,
+     "ref_gcc_mae_deg": 11.21
+    },
+    "visible": {
+     "n": 85,
+     "bin_acc": 0.3294,
+     "bin_pm1": 0.6941,
+     "mae_ms": 0.1348,
+     "lr_acc": 0.4828,
+     "mae_deg": 15.5,
+     "within10_deg": 0.3059,
+     "ref_gcc_mae_ms": 0.0302,
+     "ref_gcc_lr_acc": 0.4828,
+     "ref_gcc_mae_deg": 3.41
+    }
+   }
+  },
+  "ego4d": {
+   "face_loss": 0.7418353527784347,
+   "cand_loss": 0.3650337979197502,
+   "samples": 1280,
+   "faces": 2693,
+   "sel_loss": 1.106869150698185,
+   "loss": 1.106869150698185,
+   "face_AP": 0.4414481469745045,
+   "wearer_AP": 0.05008796716829425,
+   "off_AP": 0.15641750546934385
+  }
+ }
+}

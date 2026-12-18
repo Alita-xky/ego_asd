@@ -1,0 +1,56 @@
+{
+ "T_T_noctx_both_kps": {
+  "name": "T_T_noctx_both",
+  "subset": "kps",
+  "rows": 443867,
+  "positives": 97725,
+  "chance": 22.0,
+  "tracks": 1437,
+  "mAP": 72.44
+ },
+ "T_T_noctx_both_nokps": {
+  "name": "T_T_noctx_both",
+  "subset": "nokps",
+  "rows": 28469,
+  "positives": 2723,
+  "chance": 9.6,
+  "tracks": 987,
+  "mAP": 46.1
+ },
+ "T_T_noctx_kps": {
+  "name": "T_T_noctx",
+  "subset": "kps",
+  "rows": 443867,
+  "positives": 97725,
+  "chance": 22.0,
+  "tracks": 1437,
+  "mAP": 71.97
+ },
+ "T_T_noctx_nokps": {
+  "name": "T_T_noctx",
+  "subset": "nokps",
+  "rows": 28469,
+  "positives": 2723,
+  "chance": 9.6,
+  "tracks": 987,
+  "mAP": 45.95
+ },
+ "T_T_none_kps": {
+  "name": "T_T_none",
+  "subset": "kps",
+  "rows": 443867,
+  "positives": 97725,
+  "chance": 22.0,
+  "tracks": 1437,
+  "mAP": 69.22
+ },
+ "T_T_none_nokps": {
+  "name": "T_T_none",
+  "subset": "nokps",
+  "rows": 28469,
+  "positives": 2723,
+  "chance": 9.6,
+  "tracks": 987,
+  "mAP": 44.72
+ }
+}

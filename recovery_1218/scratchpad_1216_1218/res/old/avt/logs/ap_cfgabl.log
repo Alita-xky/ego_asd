@@ -1,0 +1,24 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/code/avsl/avt_ap.py", line 46, in <module>
+    main()
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/code/avsl/avt_ap.py", line 26, in main
+    o = ours_scores(run); S[run] = {c: o[c][rows[c][0]] if c in o else np.full(len(rows[c][0]), np.nan) for c in rows}
+        ^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/code/avsl/avt_hota.py", line 40, in ours_scores
+    z = np.load(f'{V}/runs/{run}/per_sample_test.npz'); fs, fy, fi = z['face_score'], z['face_label'], z['face_sample']
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/numpy/lib/npyio.py", line 427, in load
+    fid = stack.enter_context(open(os_fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/ma-user/modelarts/user-job-dir/ego_asd/avt/runs/CA_C3_cfg_drop_cons/per_sample_test.npz'
+[ERROR] 2026-11-30-22:21:31 (PID:3455272, Device:-1, RankID:-1) ERR99999 UNKNOWN applicaiton exception

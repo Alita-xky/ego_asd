@@ -1,0 +1,11 @@
+SPATIAL_TRACKER 238 off-screen dets (134 voice-confirmed)
+IDENT EC_cand_voice easycom9 {"DER": 0.23, "miss": 0.1391, "fa": 0.0621, "conf": 0.0288, "off_recall": 0.4447, "off_recall_known": 0.4518, "off_prec": 0.6873, "off_named": 825}
+TRACKEVAL /home/ma-user/modelarts/user-job-dir/ego_asd/ident/audit1205/EC_cand_voice_easycom9_tracks.json {"20": {"all": 73.75, "visible": 75.54, "offscreen": 34.98}}
+IDENT EG_cand_voice egocom {"DER": 0.3637, "miss": 0.1348, "fa": 0.1316, "conf": 0.0973, "off_recall": 0.5877, "off_recall_known": 0.6026, "off_prec": 0.6723, "off_named": 14749}
+TRACKEVAL /home/ma-user/modelarts/user-job-dir/ego_asd/ident/audit1205/EG_cand_voice_egocom_tracks.json {"20": {"all": 59.62, "visible": 65.04, "offscreen": 0.0}}
+SPATIAL_TRACKER 191 off-screen dets (0 voice-confirmed)
+IDENT EC_cand_none easycom9 {"DER": 0.2563, "miss": 0.1391, "fa": 0.0621, "conf": 0.055, "off_recall": 0.0, "off_recall_known": 0.0, "off_prec": 0.0, "off_named": 0}
+TRACKEVAL /home/ma-user/modelarts/user-job-dir/ego_asd/ident/audit1205/EC_cand_none_easycom9_tracks.json {"20": {"all": 73.53, "visible": 75.43, "offscreen": 29.13}}
+IDENT EG_cand_none egocom {"DER": 0.5089, "miss": 0.1348, "fa": 0.1316, "conf": 0.2424, "off_recall": 0.0074, "off_recall_known": 0.0076, "off_prec": 0.0, "off_named": 0}
+TRACKEVAL /home/ma-user/modelarts/user-job-dir/ego_asd/ident/audit1205/EG_cand_none_egocom_tracks.json {"20": {"all": 59.87, "visible": 65.16, "offscreen": 0.0}}
+AUDIT_DONE

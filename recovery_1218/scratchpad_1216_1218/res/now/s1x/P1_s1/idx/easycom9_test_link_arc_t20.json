@@ -1,0 +1,25 @@
+{
+ "src": "easycom9",
+ "split": "test",
+ "t_link": 0.2,
+ "saved": {
+  "P": 0.8556,
+  "R": 0.6879,
+  "F1": 0.7626,
+  "tracks": 1169,
+  "persons": 17,
+  "slots": 23
+ },
+ "grid": {
+  "0.2": {
+   "P": 0.8556,
+   "R": 0.6879,
+   "F1": 0.7626,
+   "tracks": 1169,
+   "persons": 17,
+   "slots": 23
+  }
+ },
+ "tracks_without_vector": 0,
+ "tracks": 1169
+}

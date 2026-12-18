@@ -1,0 +1,164 @@
+{
+ "gt": "/home/ma-user/modelarts/user-job-dir/ego_asd/ec/trackgt/easycom9_test_gt.json",
+ "pred": "gt",
+ "results": {
+  "20": {
+   "all": {
+    "HOTA": 100.0,
+    "DetA": 100.0,
+    "AssA": 100.0,
+    "LocA_deg": 0.0,
+    "TP": 13108,
+    "FN": 0,
+    "FP": 0,
+    "gt": 13108,
+    "recall": 100.0,
+    "precision": 100.0,
+    "IDF1": 100.0
+   },
+   "visible": {
+    "HOTA": 100.0,
+    "DetA": 100.0,
+    "AssA": 100.0,
+    "LocA_deg": 0.0,
+    "TP": 12375,
+    "FN": 0,
+    "FP": 0,
+    "gt": 12375,
+    "recall": 100.0,
+    "precision": 100.0
+   },
+   "offscreen": {
+    "HOTA": 100.0,
+    "DetA": 100.0,
+    "AssA": 100.0,
+    "LocA_deg": 0.0,
+    "TP": 733,
+    "FN": 0,
+    "FP": 0,
+    "gt": 733,
+    "recall": 100.0,
+    "precision": 100.0
+   },
+   "on_and_off": {
+    "HOTA": 100.0,
+    "DetA": 100.0,
+    "AssA": 100.0,
+    "LocA_deg": 0.0,
+    "TP": 554,
+    "FN": 0,
+    "FP": 0,
+    "gt": 554,
+    "recall": 100.0,
+    "precision": 100.0
+   },
+   "multi": {
+    "HOTA": 100.0,
+    "DetA": 100.0,
+    "AssA": 100.0,
+    "LocA_deg": 0.0,
+    "TP": 2148,
+    "FN": 0,
+    "FP": 0,
+    "gt": 2148,
+    "recall": 100.0,
+    "precision": 100.0
+   },
+   "reentry": {
+    "HOTA": 100.0,
+    "DetA": 100.0,
+    "AssA": 100.0,
+    "LocA_deg": 0.0,
+    "TP": 12641,
+    "FN": 0,
+    "FP": 0,
+    "gt": 12641,
+    "recall": 100.0,
+    "precision": 100.0,
+    "n_ids": 11
+   },
+   "n_gt_ids": 12,
+   "n_pred_ids": 12,
+   "thr_deg": 20.0
+  },
+  "10": {
+   "all": {
+    "HOTA": 100.0,
+    "DetA": 100.0,
+    "AssA": 100.0,
+    "LocA_deg": 0.0,
+    "TP": 13108,
+    "FN": 0,
+    "FP": 0,
+    "gt": 13108,
+    "recall": 100.0,
+    "precision": 100.0,
+    "IDF1": 100.0
+   },
+   "visible": {
+    "HOTA": 100.0,
+    "DetA": 100.0,
+    "AssA": 100.0,
+    "LocA_deg": 0.0,
+    "TP": 12375,
+    "FN": 0,
+    "FP": 0,
+    "gt": 12375,
+    "recall": 100.0,
+    "precision": 100.0
+   },
+   "offscreen": {
+    "HOTA": 100.0,
+    "DetA": 100.0,
+    "AssA": 100.0,
+    "LocA_deg": 0.0,
+    "TP": 733,
+    "FN": 0,
+    "FP": 0,
+    "gt": 733,
+    "recall": 100.0,
+    "precision": 100.0
+   },
+   "on_and_off": {
+    "HOTA": 100.0,
+    "DetA": 100.0,
+    "AssA": 100.0,
+    "LocA_deg": 0.0,
+    "TP": 554,
+    "FN": 0,
+    "FP": 0,
+    "gt": 554,
+    "recall": 100.0,
+    "precision": 100.0
+   },
+   "multi": {
+    "HOTA": 100.0,
+    "DetA": 100.0,
+    "AssA": 100.0,
+    "LocA_deg": 0.0,
+    "TP": 2148,
+    "FN": 0,
+    "FP": 0,
+    "gt": 2148,
+    "recall": 100.0,
+    "precision": 100.0
+   },
+   "reentry": {
+    "HOTA": 100.0,
+    "DetA": 100.0,
+    "AssA": 100.0,
+    "LocA_deg": 0.0,
+    "TP": 12641,
+    "FN": 0,
+    "FP": 0,
+    "gt": 12641,
+    "recall": 100.0,
+    "precision": 100.0,
+    "n_ids": 11
+   },
+   "n_gt_ids": 12,
+   "n_pred_ids": 12,
+   "thr_deg": 10.0
+  }
+ }
+}

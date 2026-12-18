@@ -1,0 +1,9 @@
+{
+ "name": "J4E9_W3_s1",
+ "run": "/home/ma-user/modelarts/user-job-dir/ego_asd/ego4d/runs/J4E9_W3_s1",
+ "rows": 472336,
+ "positives": 100448,
+ "unscored_rows": 0,
+ "mAP": 68.21,
+ "plain_AP": 68.21
+}

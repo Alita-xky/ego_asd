@@ -1,0 +1,1 @@
+104783 rows 405s ck /home/ma-user/modelarts/user-job-dir/ego_asd/joint4_ec9/W3_s1/ckpt/best_ep06.pt

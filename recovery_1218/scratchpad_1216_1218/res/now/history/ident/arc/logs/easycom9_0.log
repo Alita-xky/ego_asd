@@ -1,0 +1,14 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+ARC easycom9 /home/ma-user/modelarts/user-job-dir/ego_asd/ec/avsl_cache/EC_S03_R0/P2 tracks 267 embedded 267 with_landmarks 216 486s
+ARC easycom9 /home/ma-user/modelarts/user-job-dir/ego_asd/ec/avsl_cache/EC_S05_R1/P2 tracks 162 embedded 162 with_landmarks 84 296s
+ARC easycom9 /home/ma-user/modelarts/user-job-dir/ego_asd/ec/avsl_cache/EC_S08_R0/P2 tracks 53 embedded 53 with_landmarks 39 45s
+ARC easycom9 /home/ma-user/modelarts/user-job-dir/ego_asd/ec/avsl_cache/EC_S10_R0/P2 tracks 36 embedded 36 with_landmarks 26 34s
+ARC easycom9 /home/ma-user/modelarts/user-job-dir/ego_asd/ec/avsl_cache/EC_S11_R1/P2 tracks 211 embedded 211 with_landmarks 138 290s
+ARC_DONE easycom9 shard 0/4 views 6 19.2 min

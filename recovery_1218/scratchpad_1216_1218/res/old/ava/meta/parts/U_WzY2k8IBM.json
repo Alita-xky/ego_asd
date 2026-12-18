@@ -1,0 +1,1 @@
+{"conv": "U_WzY2k8IBM", "split": "train", "duration": 910.0, "W": 656, "H": 480, "rows": 17535, "rows_outside": 0, "tracks": 241, "track_rows": 17535, "samples": 2522, "faces_at_samples": 3508, "max_faces": 5, "over_k8": 0, "labelled_pos": 1662, "labelled_neg": 15873, "det_frames": 6318, "kps_matched": 8706, "kps_fallback_tracks": 0, "seconds": 265}

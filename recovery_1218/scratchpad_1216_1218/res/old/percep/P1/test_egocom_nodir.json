@@ -1,0 +1,41 @@
+{
+ "face_loss": 0.3979792337007362,
+ "cand_loss": 0.3275152086574305,
+ "samples": 104783,
+ "faces": 89648,
+ "sel_loss": 0.7254944423581666,
+ "loss": 0.7254944423581666,
+ "face_AP": 0.7273222561320215,
+ "wearer_AP": 0.8363405619538796,
+ "off_AP": 0.7343586195849282,
+ "direction": {
+  "all": {
+   "n": 24183,
+   "bin_acc": 0.0373,
+   "bin_pm1": 0.0725,
+   "mae_ms": 0.3476,
+   "lr_acc": 0.5671,
+   "ref_gcc_mae_ms": 0.5477,
+   "ref_gcc_lr_acc": 0.4817
+  },
+  "outside": {
+   "n": 8251,
+   "bin_acc": 0.1039,
+   "bin_pm1": 0.2012,
+   "mae_ms": 0.3723,
+   "lr_acc": 0.4643,
+   "ref_gcc_mae_ms": 0.5457,
+   "ref_gcc_lr_acc": 0.5257
+  },
+  "visible": {
+   "n": 15932,
+   "bin_acc": 0.0028,
+   "bin_pm1": 0.0058,
+   "mae_ms": 0.3348,
+   "lr_acc": 0.6579,
+   "ref_gcc_mae_ms": 0.5487,
+   "ref_gcc_lr_acc": 0.443
+  }
+ },
+ "ckpt": "/home/ma-user/modelarts/user-job-dir/ego_asd/percep/P1/ckpt/best_ep02.pt"
+}

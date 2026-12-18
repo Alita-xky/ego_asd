@@ -1,0 +1,33 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+LOC e12 easycom9 ctx {"E1_cells": 2.371, "E2_cells": 2.834, "E1_px": 17.9, "E2_px": 21.4, "invalid_rate": 0.1124, "false_alarm_rate": 0.0538, "scored": 11452, "samples": 23025, "speakers": 14038, "no_speaker_samples": 10041}
+LOC e12 easycom9 win {"E1_cells": 2.972, "E2_cells": 3.396, "E1_px": 22.5, "E2_px": 25.7, "invalid_rate": 0.1186, "false_alarm_rate": 0.0641, "scored": 11378, "samples": 23025, "speakers": 14038, "no_speaker_samples": 10041}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/code/avsl/loc_eval.py", line 100, in <module>
+    main()
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/code/avsl/loc_eval.py", line 95, in main
+    if 'angle' in a.what: res['angle'] = angle(a.src, a.s1)
+                                         ^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/code/avsl/loc_eval.py", line 74, in angle
+    pr = np.exp(dr - dr.max(1, keepdims=True)); pr /= pr.sum(1, keepdims=True); exp_itd = pr @ ctr; arg_itd = ctr[dr.argmax(1)]
+                                                                                          ~~~^~~~~
+ValueError: matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 8 is different from 48)
+[ERROR] 2026-12-04-11:03:31 (PID:522831, Device:-1, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+LOC e12 egocom ctx {"E1_cells": 0.481, "E2_cells": 0.454, "E1_px": 3.6, "E2_px": 3.4, "invalid_rate": 0.1276, "false_alarm_rate": 0.0512, "scored": 23432, "samples": 104783, "speakers": 26918, "no_speaker_samples": 77939}
+LOC e12 egocom win {"E1_cells": 1.233, "E2_cells": 0.977, "E1_px": 9.3, "E2_px": 7.4, "invalid_rate": 0.1101, "false_alarm_rate": 0.0603, "scored": 23897, "samples": 104783, "speakers": 26918, "no_speaker_samples": 77939}

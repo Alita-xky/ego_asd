@@ -1,0 +1,7 @@
+day_1__con_4__part1 {'P3': 102, 'P2': 77, 'unknown': 13, 'P1': 85}
+REVIEW_OK day_1__con_4__part1
+day_3__con_2 {'P3': 288, 'P2': 402, 'unknown': 38, 'P1': 503}
+REVIEW_OK day_3__con_2
+day_5__con_5 {'P2': 333, 'P3': 461, 'unknown': 29, 'P1': 308}
+REVIEW_OK day_5__con_5
+LOOK_END

@@ -1,0 +1,43 @@
+{
+ "loss": 0.0663001149435633,
+ "samples": 43179,
+ "E1_mean": 8.743719212809925,
+ "E1_std": 12.392166194267176,
+ "E2_mean": 5.615651566600367,
+ "E2_std": 8.413521251072689,
+ "scored_samples": 14692,
+ "invalid": 259,
+ "true_speakers": 14973,
+ "samples_with_speaker": 14951,
+ "invalid_rate": 0.01729780271154745,
+ "false_alarm_rate": 0.406334136318549,
+ "samples_without_speaker": 28228,
+ "face_AP": 0.8211236076636782,
+ "E1_px": 66.06365627456387,
+ "E2_px": 42.42936739209166,
+ "breakdown": {
+  "fa_faces": 0.5866,
+  "fa_nofaces": 0.0,
+  "fa_wearer": 0.3659,
+  "fa_outside": 0.5011,
+  "fa_nobody": 0.7338
+ },
+ "breakdown_n": {
+  "fa_faces": 19553,
+  "fa_nofaces": 8675,
+  "fa_wearer": 6991,
+  "fa_outside": 1317,
+  "fa_nobody": 11245
+ },
+ "state_acc": 0.7759,
+ "gated": {
+  "fa_faces": 0.1369,
+  "fa_wearer": 0.0416,
+  "fa_outside": 0.0737,
+  "fa_nobody": 0.2035,
+  "miss": 0.17,
+  "face_AP": 0.8793401362938514
+ },
+ "ckpt": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_runs/E_state_l01/ckpt/best_ep07.pt",
+ "split": "val"
+}

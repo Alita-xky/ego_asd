@@ -1,0 +1,137 @@
+{
+ "J4E9_W3_s2_small": {
+  "name": "J4E9_W3_s2",
+  "subset": "small",
+  "rows": 157363,
+  "positives": 27748,
+  "chance": 17.6,
+  "tracks": 1678,
+  "mAP": 60.28
+ },
+ "J4E9_W3_s2_mid": {
+  "name": "J4E9_W3_s2",
+  "subset": "mid",
+  "rows": 157490,
+  "positives": 38514,
+  "chance": 24.5,
+  "tracks": 1542,
+  "mAP": 72.79
+ },
+ "J4E9_W3_s2_large": {
+  "name": "J4E9_W3_s2",
+  "subset": "large",
+  "rows": 157483,
+  "positives": 34186,
+  "chance": 21.7,
+  "tracks": 1067,
+  "mAP": 74.26
+ },
+ "J4_W3_s2_small": {
+  "name": "J4_W3_s2",
+  "subset": "small",
+  "rows": 157363,
+  "positives": 27748,
+  "chance": 17.6,
+  "tracks": 1678,
+  "mAP": 61.92
+ },
+ "J4_W3_s2_mid": {
+  "name": "J4_W3_s2",
+  "subset": "mid",
+  "rows": 157490,
+  "positives": 38514,
+  "chance": 24.5,
+  "tracks": 1542,
+  "mAP": 72.76
+ },
+ "J4_W3_s2_large": {
+  "name": "J4_W3_s2",
+  "subset": "large",
+  "rows": 157483,
+  "positives": 34186,
+  "chance": 21.7,
+  "tracks": 1067,
+  "mAP": 72.84
+ },
+ "J_W3_s1_small": {
+  "name": "J_W3_s1",
+  "subset": "small",
+  "rows": 157363,
+  "positives": 27748,
+  "chance": 17.6,
+  "tracks": 1678,
+  "mAP": 33.4
+ },
+ "J_W3_s1_mid": {
+  "name": "J_W3_s1",
+  "subset": "mid",
+  "rows": 157490,
+  "positives": 38514,
+  "chance": 24.5,
+  "tracks": 1542,
+  "mAP": 52.4
+ },
+ "J_W3_s1_large": {
+  "name": "J_W3_s1",
+  "subset": "large",
+  "rows": 157483,
+  "positives": 34186,
+  "chance": 21.7,
+  "tracks": 1067,
+  "mAP": 52.72
+ },
+ "lightasd_ava_small": {
+  "name": "lightasd_ava",
+  "subset": "small",
+  "rows": 157363,
+  "positives": 27748,
+  "chance": 17.6,
+  "tracks": 1678,
+  "mAP": 33.58
+ },
+ "lightasd_ava_mid": {
+  "name": "lightasd_ava",
+  "subset": "mid",
+  "rows": 157490,
+  "positives": 38514,
+  "chance": 24.5,
+  "tracks": 1542,
+  "mAP": 47.66
+ },
+ "lightasd_ava_large": {
+  "name": "lightasd_ava",
+  "subset": "large",
+  "rows": 157483,
+  "positives": 34186,
+  "chance": 21.7,
+  "tracks": 1067,
+  "mAP": 51.83
+ },
+ "talknet_ava_small": {
+  "name": "talknet_ava",
+  "subset": "small",
+  "rows": 157363,
+  "positives": 27748,
+  "chance": 17.6,
+  "tracks": 1678,
+  "mAP": 28.27
+ },
+ "talknet_ava_mid": {
+  "name": "talknet_ava",
+  "subset": "mid",
+  "rows": 157490,
+  "positives": 38514,
+  "chance": 24.5,
+  "tracks": 1542,
+  "mAP": 45.17
+ },
+ "talknet_ava_large": {
+  "name": "talknet_ava",
+  "subset": "large",
+  "rows": 157483,
+  "positives": 34186,
+  "chance": 21.7,
+  "tracks": 1067,
+  "mAP": 48.54
+ }
+}

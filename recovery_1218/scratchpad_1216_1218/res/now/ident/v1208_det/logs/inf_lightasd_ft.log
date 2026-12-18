@@ -1,0 +1,59 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+0511dce9-c126-4a11-92ba-8082a4ec89bd P1 rows 7767 33s
+076bdb81-5c75-4282-9f3a-a387624575f3 P1 rows 724 2s
+07f1486c-44a7-4c69-9532-720c81c99eb0 P1 rows 6409 16s
+08742cb7-bb6d-47ae-af5e-3f1f306ccda6 P1 rows 566 2s
+08b0935e-6260-4bd6-86ca-f6fc54e388be P1 rows 7346 17s
+0d4efcc9-a336-46f9-a1db-0623b5be2869 P1 rows 4302 10s
+0fe736da-48f1-4961-bd7a-b75ce13c91b4 P1 rows 7246 18s
+1c5c0b52-1287-4df3-aa75-8ccc916b1c10 P1 rows 5650 14s
+224d8b17-7eaf-4529-9b75-c6ce3078d640 P1 rows 3566 10s
+2360312c-4347-476a-990f-2633b489fa7a P1 rows 5232 13s
+2b90b963-e829-4787-8fcd-1a1a434ffdfd P1 rows 11452 27s
+33365c93-7f1d-4a7d-a9bc-b33010aeafbd P1 rows 7322 18s
+3aea2d62-0340-4c6a-8019-3cce9117a65a P1 rows 7660 17s
+3b79017c-4d42-40fc-a1bb-4a20bc8ebca7 P1 rows 8133 19s
+4ca3d9cf-4972-4e1d-aca3-28b036d6bdc5 P1 rows 6677 16s
+4ea88cb9-bff8-49e0-a855-cc1902db9a99 P1 rows 464 1s
+5682f9aa-bdfb-409c-b4c2-c0105b35ee78 P1 rows 3228 9s
+56c5af79-f9d4-478d-96ef-6d71e0bbbdfe P1 rows 7298 16s
+5a5b8c37-e3f6-48f2-96d3-289a043eaee4 P1 rows 5445 13s
+5e965191-bcd1-491a-a9ce-e014e970020b P1 rows 1443 4s
+65229ac2-9033-4002-af6c-492fe49bc563 P1 rows 7657 19s
+66ddb7ae-90d6-4a58-9f3c-7f1d2604ecb0 P1 rows 12581 29s
+6dbfc053-7899-40d8-9827-0ccd21f3ee0a P1 rows 8016 18s
+6edb7036-3369-4c03-8e3a-439ffbeb4724 P1 rows 1476 4s
+6f3f70b4-8428-4e5f-b1dd-86cd55d8e63f P1 rows 7244 18s
+6f80f9ae-c276-413f-accc-fad74efe8a95 P1 rows 626 2s
+73c1ac5a-80a0-4e55-b143-52df5697c9ea P1 rows 5936 15s
+7a6576d8-007c-4ee9-b7cc-8cc2d020e1bf P1 rows 4360 11s
+7e6dfd31-8544-4fad-9e49-0f05516cf8cf P1 rows 7196 16s
+7f566780-4ed2-41c5-9faa-06759495faab P1 rows 6710 16s
+80ee109f-b097-4755-8a39-9f0b33adb170 P1 rows 5917 15s
+8324c0ba-7a10-42e1-90fd-afb4d3afa789 P1 rows 10588 24s
+88260ff4-be0b-4544-98ef-78b6a0d61ebc P1 rows 6628 17s
+8a409551-657a-48c0-8beb-056c228ebca5 P1 rows 7996 20s
+a22beaf0-377c-4b95-b472-867280a525ae P1 rows 5823 15s
+aabeb7f9-5ada-425a-9545-c98dc443887a P1 rows 7518 18s
+ad1a9ea9-d1ab-474a-b715-1a42d892ef5d P1 rows 6562 16s
+b4f650b4-53d6-4069-a55f-43f2de7ff47b P1 rows 8064 19s
+b87c3e0f-a5af-4663-a87d-d0689d73343b P1 rows 5461 14s
+b95bd349-11bb-4ade-9cc6-3be8dcea06dd P1 rows 7942 19s
+bb050b8a-195a-4b50-b5d0-1ed535226a39 P1 rows 6791 16s
+c2413391-7c1b-4fd6-8b1d-98ee7888b9f8 P1 rows 933 2s
+cd3092e1-6022-4a11-bfc3-a4bb80487ece P1 rows 7633 19s
+d97bedc8-72df-43be-a55b-4da1ae42dfd1 P1 rows 7567 17s
+dab038d7-9e08-4edf-8d03-ee7e2af5a10e P1 rows 1585 4s
+e7086057-b5f7-4286-87c6-ab110072c5b0 P1 rows 10644 25s
+ea9d85e7-6a9a-451a-b019-972a6891c11b P1 rows 6820 17s
+f0445727-2729-4a76-9434-fb081a14cd9d P1 rows 5037 14s
+f0cb79ef-c081-4049-85ef-2623e02c9589 P1 rows 7241 16s
+fe69a78e-7773-45d1-9e0f-bacee52dac83 P1 rows 1820 4s
+INFER_DONE lightasd_ft_joint 50

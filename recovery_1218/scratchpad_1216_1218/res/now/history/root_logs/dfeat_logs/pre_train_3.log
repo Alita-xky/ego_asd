@@ -1,0 +1,24 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+./home/ma-user/modelarts/user-job-dir/ego_asd/third_party/dolphin/look2hear/models/dolphin.py:155: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  x_downup = torch.nn.functional.upsample(input=x_down, size=x.shape[1])
+.train shard 3 32/77815 faces 32 30s
+train shard 3 6432/77815 faces 5175 182s
+train shard 3 12832/77815 faces 10170 327s
+train shard 3 19232/77815 faces 15132 473s
+train shard 3 25632/77815 faces 21556 649s
+train shard 3 32032/77815 faces 26876 801s
+train shard 3 38432/77815 faces 30906 923s
+train shard 3 44832/77815 faces 36317 1075s
+train shard 3 51232/77815 faces 41500 1223s
+train shard 3 57632/77815 faces 46528 1368s
+train shard 3 64032/77815 faces 53248 1548s
+train shard 3 70432/77815 faces 59935 1730s
+train shard 3 76832/77815 faces 65297 1885s
+SHARD_DONE train 3 233446 311261 66115 1909

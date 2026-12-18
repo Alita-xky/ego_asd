@@ -1,0 +1,23 @@
+{
+ "model": "dolphin_sep",
+ "bs": 8,
+ "sec_per_step_compute": 1.285,
+ "sec_per_step_data": 0.014,
+ "train_split_samples": 545625,
+ "est_hours_per_epoch": 24.4,
+ "peak_mem_GB": 49.71,
+ "device": "npu:0",
+ "params_M_total_trainable": [
+  13.18,
+  8.3
+ ],
+ "eval_smoke": {
+  "face_AP": 0.5083333333333333,
+  "wearer_AP": 0.9817282475978129,
+  "offscreen_AP": null,
+  "dist_pred_to_true_cells": 26.898976808461473,
+  "dist_true_to_pred_cells": 8.658436917266332,
+  "missed_speakers": 0,
+  "samples": 40
+ }
+}

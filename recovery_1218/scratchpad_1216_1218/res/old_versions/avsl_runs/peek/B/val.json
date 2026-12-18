@@ -1,0 +1,34 @@
+{
+ "loss": 0.05349257472572446,
+ "samples": 43179,
+ "E1_mean": 8.494306255234136,
+ "E1_std": 14.850731569786147,
+ "E2_mean": 4.168681773391366,
+ "E2_std": 7.758658510858322,
+ "scored_samples": 14750,
+ "invalid": 201,
+ "true_speakers": 14973,
+ "samples_with_speaker": 14951,
+ "invalid_rate": 0.013424163494289721,
+ "false_alarm_rate": 0.4523168485192008,
+ "samples_without_speaker": 28228,
+ "face_AP": 0.8128754295013849,
+ "E1_px": 64.17920281732458,
+ "E2_px": 31.496706732290324,
+ "breakdown": {
+  "fa_faces": 0.653,
+  "fa_nofaces": 0.0,
+  "fa_wearer": 0.4127,
+  "fa_outside": 0.6249,
+  "fa_nobody": 0.8057
+ },
+ "breakdown_n": {
+  "fa_faces": 19553,
+  "fa_nofaces": 8675,
+  "fa_wearer": 6991,
+  "fa_outside": 1317,
+  "fa_nobody": 11245
+ },
+ "ckpt": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_runs/B_dolphin/ckpt/best_ep18.pt",
+ "split": "val"
+}

@@ -1,0 +1,9 @@
+{
+ "name": "lightasd_ava",
+ "subset": "small",
+ "rows": 157363,
+ "positives": 27748,
+ "chance": 17.6,
+ "tracks": 1678,
+ "mAP": 33.58
+}

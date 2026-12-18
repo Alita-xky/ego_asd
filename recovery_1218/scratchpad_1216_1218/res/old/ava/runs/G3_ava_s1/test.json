@@ -1,0 +1,45 @@
+{
+ "loss": 0.08901642485843783,
+ "samples": 489023,
+ "E1_mean": 13.7242531708932,
+ "E1_std": 14.801288927141279,
+ "E2_mean": 5.75484421188056,
+ "E2_std": 7.19970296682482,
+ "scored_samples": 179206,
+ "invalid": 2060,
+ "true_speakers": 184007,
+ "samples_with_speaker": 181239,
+ "face_loss": 0.3362884729630399,
+ "sel_loss": 0.42530489782147773,
+ "face_AP_map": 0.6933266970248835,
+ "invalid_rate": 0.01119522626856587,
+ "false_alarm_rate": 0.7049001897434565,
+ "samples_without_speaker": 307784,
+ "face_AP": 0.8123050621607417,
+ "E1_px": 103.69435729119306,
+ "E2_px": 43.481045156430895,
+ "breakdown": {
+  "fa_faces": 0.7049,
+  "fa_nofaces": null,
+  "fa_wearer": null,
+  "fa_outside": null,
+  "fa_nobody": 0.7049
+ },
+ "breakdown_n": {
+  "fa_faces": 307784,
+  "fa_nofaces": 0,
+  "fa_wearer": 0,
+  "fa_outside": 0,
+  "fa_nobody": 307784
+ },
+ "state_acc": 0.8257,
+ "gated": {
+  "fa_faces": 0.1391,
+  "fa_wearer": null,
+  "fa_outside": null,
+  "fa_nobody": 0.1391,
+  "miss": 0.2339,
+  "face_AP": 0.8058815106035717
+ },
+ "ckpt": "/home/ma-user/modelarts/user-job-dir/ego_asd/ava/runs/G3_ava_s1/ckpt/best_ep24.pt"
+}

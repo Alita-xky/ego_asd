@@ -1,0 +1,166 @@
+{
+ "conv": "day_2__con_2__part4",
+ "persons": [
+  1,
+  2,
+  3
+ ],
+ "cams": [
+  1,
+  2
+ ],
+ "wav_vs_mp4": {
+  "1": {
+   "lag_s": -0.1,
+   "peak": 0.963,
+   "len_wav_s": 206.7040625,
+   "len_mp4_s": 206.6111875
+  },
+  "2": {
+   "lag_s": 0.01,
+   "peak": 0.988,
+   "len_wav_s": 206.6111875,
+   "len_mp4_s": 206.7040625
+  }
+ },
+ "device_lag_s": {
+  "2": {
+   "lag_s": -0.11,
+   "peak": 0.245
+  }
+ },
+ "sync": {
+  "1": {
+   "lag_s": 0.04,
+   "auc_at_0": 0.721,
+   "auc_best": 0.725
+  },
+  "2": {
+   "lag_s": -0.04,
+   "auc_at_0": 0.812,
+   "auc_best": 0.815
+  }
+ },
+ "nearfield": {
+  "1": {
+   "auc_own_vs_other": 0.934,
+   "median_margin_own_db": 7.1,
+   "median_margin_other_db": -16.1,
+   "thr_db": -4.5,
+   "vad_vs_transcript_P_R_F1": [
+    0.676,
+    0.929,
+    0.783
+   ],
+   "transcript_speech_s": 74.4,
+   "vad_speech_s": 102.3,
+   "vad_only_s": 33.1,
+   "transcript_only_s": 5.3
+  },
+  "2": {
+   "auc_own_vs_other": 0.966,
+   "median_margin_own_db": 18.2,
+   "median_margin_other_db": -6.9,
+   "thr_db": 5.6,
+   "vad_vs_transcript_P_R_F1": [
+    0.51,
+    0.928,
+    0.658
+   ],
+   "transcript_speech_s": 32.2,
+   "vad_speech_s": 58.6,
+   "vad_only_s": 28.7,
+   "transcript_only_s": 2.3
+  }
+ }
+}
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+...P1: frames 5175  dets 2418  tracks 48  face-frames 2338  time det 191s crop 23s total 235s
+P2: frames 5175  dets 5267  tracks 77  face-frames 5210  time det 161s crop 28s total 204s
+{
+ "conv": "day_2__con_2__part4",
+ "cams": [
+  1,
+  2
+ ],
+ "persons": [
+  1,
+  2,
+  3
+ ],
+ "tracks": 125,
+ "good_tracks": 101,
+ "good_seconds": 267.6,
+ "seed": {
+  "1": {
+   "cluster_seconds": 102.4,
+   "share_in_own_view": 0.0
+  },
+  "3": {
+   "cluster_seconds": 89.1,
+   "share_in_own_view": 0.25
+  },
+  "2": {
+   "cluster_seconds": 74.5,
+   "share_in_own_view": 0.0
+  }
+ },
+ "lipsync_auc": {
+  "1": {
+   "vs_P1": 0.68,
+   "vs_P2": 0.541,
+   "vs_P3": 0.265
+  },
+  "2": {
+   "vs_P1": 0.331,
+   "vs_P2": 0.75,
+   "vs_P3": null
+  },
+  "3": {
+   "vs_P1": 0.382,
+   "vs_P2": 0.65,
+   "vs_P3": 0.772
+  }
+ },
+ "face_seconds": 301.9,
+ "identity_seconds": {
+  "P1": 111.8,
+  "P2": 77.3,
+  "P3": 112.9,
+  "reflection": 0.0,
+  "unknown": 0.0
+ },
+ "per_view": {
+  "1": {
+   "wearer_speaking_s": 74.4,
+   "others_speaking_s": 38.0,
+   "others_speaking_visible_frac": 0.62,
+   "offscreen_speaking_s": 14.4,
+   "wearer_sound_s": 102.3,
+   "wearer_sound_not_transcript_s": 33.1,
+   "tracks": 48,
+   "face_seconds": 93.5
+  },
+  "2": {
+   "wearer_speaking_s": 32.2,
+   "others_speaking_s": 80.3,
+   "others_speaking_visible_frac": 0.647,
+   "offscreen_speaking_s": 28.4,
+   "wearer_sound_s": 58.6,
+   "wearer_sound_not_transcript_s": 28.7,
+   "tracks": 77,
+   "face_seconds": 208.4
+  }
+ },
+ "lag_s": {
+  "1": 0.04,
+  "2": -0.04
+ }
+}

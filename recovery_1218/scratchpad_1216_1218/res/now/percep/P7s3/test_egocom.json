@@ -1,0 +1,51 @@
+{
+ "face_loss": 0.2439644183245485,
+ "cand_loss": 0.18137967367772564,
+ "samples": 104783,
+ "faces": 89648,
+ "sel_loss": 0.42534409200227413,
+ "loss": 0.42534409200227413,
+ "face_AP": 0.8896632499833615,
+ "wearer_AP": 0.908922944476593,
+ "off_AP": 0.856753822251834,
+ "direction": {
+  "all": {
+   "n": 24183,
+   "bin_acc": 0.3811,
+   "bin_pm1": 0.9128,
+   "mae_ms": 0.0829,
+   "lr_acc": 0.729,
+   "mae_deg": 9.5,
+   "within10_deg": 0.61,
+   "ref_gcc_mae_ms": 0.0574,
+   "ref_gcc_lr_acc": 0.6593,
+   "ref_gcc_mae_deg": 6.65
+  },
+  "outside": {
+   "n": 8251,
+   "bin_acc": 0.5553,
+   "bin_pm1": 0.8861,
+   "mae_ms": 0.0741,
+   "lr_acc": 0.911,
+   "mae_deg": 8.76,
+   "within10_deg": 0.7349,
+   "ref_gcc_mae_ms": 0.1055,
+   "ref_gcc_lr_acc": 0.6002,
+   "ref_gcc_mae_deg": 12.37
+  },
+  "visible": {
+   "n": 15932,
+   "bin_acc": 0.2909,
+   "bin_pm1": 0.9266,
+   "mae_ms": 0.0875,
+   "lr_acc": 0.5682,
+   "mae_deg": 9.89,
+   "within10_deg": 0.5453,
+   "ref_gcc_mae_ms": 0.0325,
+   "ref_gcc_lr_acc": 0.7115,
+   "ref_gcc_mae_deg": 3.69
+  }
+ },
+ "ckpt": "/home/ma-user/modelarts/user-job-dir/ego_asd/percep/P7s3/ckpt/best_ep07.pt",
+ "trained_on": true
+}

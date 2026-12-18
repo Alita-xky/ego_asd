@@ -1,0 +1,14 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+LINK egocom test t_link 0.2 {"P": 0.9896, "R": 0.7806, "F1": 0.8727, "tracks": 6088, "persons": 52, "slots": 75} novec 0 / 6344
+  grid 0.2 {"P": 0.9896, "R": 0.7806, "F1": 0.8727, "tracks": 6088, "persons": 52, "slots": 75}
+LINK easycom9 test t_link 0.2 {"P": 0.8556, "R": 0.6879, "F1": 0.7626, "tracks": 1169, "persons": 17, "slots": 23} novec 0 / 1169
+  grid 0.2 {"P": 0.8556, "R": 0.6879, "F1": 0.7626, "tracks": 1169, "persons": 17, "slots": 23}
+LINK ego4d test t_link 0.2 {"P": 0.7928, "R": 0.5601, "F1": 0.6564, "tracks": 3254, "persons": 120, "slots": 176} novec 1 / 3254
+  grid 0.2 {"P": 0.7928, "R": 0.5601, "F1": 0.6564, "tracks": 3254, "persons": 120, "slots": 176}

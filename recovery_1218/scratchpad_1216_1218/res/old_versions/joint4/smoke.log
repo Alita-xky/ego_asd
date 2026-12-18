@@ -1,0 +1,40 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+{"params_M": 7.37, "train": {"egocom": 544708, "easycom": 54767, "ava": 325910, "ego4d": 386937}, "val": {"egocom": 43179, "easycom": 17539, "ava": 31180, "ego4d": 41241}, "start_epoch": 0}
+step 0 loss 1.8809 {'map': 0.7329220175743103, 'state': 1.9042959213256836, 'face': 0.7733030319213867, 'dir': 1.8428727388381958} 12.48s
+step 1 loss 1.8589 {'map': 0.7293443083763123, 'state': 1.5898940563201904, 'face': 0.7166783809661865, 'dir': 2.5389270782470703} 0.13s
+step 2 loss 1.8212 {'map': 0.7143738865852356, 'state': 1.4296003580093384, 'face': 0.66900634765625, 'dir': 2.948560953140259} 0.34s
+step 3 loss 1.6872 {'map': 0.7111787796020508, 'state': 1.434749722480774, 'face': 0.6184446811676025, 'dir': 2.14131236076355} 0.07s
+step 4 loss 1.5542 {'map': 0.698443591594696, 'state': 1.0538079738616943, 'face': 0.5592643022537231, 'dir': 1.911609172821045} 0.07s
+step 5 loss 1.6927 {'map': 0.694457471370697, 'state': 1.5388892889022827, 'face': 0.6053011417388916, 'dir': 2.390165090560913} 0.07s
+step 6 loss 1.5796 {'map': 0.6864274144172668, 'state': 1.4504448175430298, 'face': 0.5693376064300537, 'dir': 1.7875419855117798} 0.08s
+step 7 loss 1.6207 {'map': 0.6891047358512878, 'state': 1.252487301826477, 'face': 0.6827197074890137, 'dir': 1.236570119857788} 0.07s
+step 8 loss 1.4115 {'map': 0.6721142530441284, 'state': 1.3102959394454956, 'face': 0.5132335424423218, 'dir': 0.9512803554534912} 0.07s
+step 9 loss 1.4483 {'map': 0.6569472551345825, 'state': 1.512914776802063, 'face': 0.47037771344184875, 'dir': 1.6971863508224487} 0.07s
+step 10 loss 1.5497 {'map': 0.6562658548355103, 'state': 1.3269494771957397, 'face': 0.5141568779945374, 'dir': 2.4663047790527344} 0.08s
+step 11 loss 1.5693 {'map': 0.6586755514144897, 'state': 1.1025903224945068, 'face': 0.5738950967788696, 'dir': 2.264904737472534} 0.08s
+step 12 loss 1.5793 {'map': 0.6407994031906128, 'state': 1.345579743385315, 'face': 0.5099061727523804, 'dir': 2.9407384395599365} 0.08s
+step 13 loss 1.4477 {'map': 0.6275667548179626, 'state': 1.3789761066436768, 'face': 0.47923803329467773, 'dir': 2.0301353931427} 0.07s
+step 14 loss 1.5496 {'map': 0.6384851336479187, 'state': 1.1185754537582397, 'face': 0.6068683862686157, 'dir': 1.9240211248397827} 0.08s
+step 15 loss 1.4594 {'map': 0.6294832229614258, 'state': 1.111124038696289, 'face': 0.5279099941253662, 'dir': 1.9093677997589111} 0.07s
+step 16 loss 1.4693 {'map': 0.6206269264221191, 'state': 1.1494892835617065, 'face': 0.5490042567253113, 'dir': 1.847586989402771} 0.10s
+step 17 loss 1.5117 {'map': 0.6154941916465759, 'state': 1.0942645072937012, 'face': 0.5591009855270386, 'dir': 2.277053117752075} 0.08s
+step 18 loss 1.6525 {'map': 0.6137788891792297, 'state': 1.1975017786026, 'face': 0.7447191476821899, 'dir': 1.742531180381775} 0.15s
+step 19 loss 1.5315 {'map': 0.5993921160697937, 'state': 1.2363835573196411, 'face': 0.6311119794845581, 'dir': 1.7740044593811035} 0.08s
+step 20 loss 1.5017 {'map': 0.6037299036979675, 'state': 1.2789039611816406, 'face': 0.5763395428657532, 'dir': 1.937290906906128} 0.08s
+step 21 loss 1.4980 {'map': 0.5842435956001282, 'state': 1.3134217262268066, 'face': 0.49256590008735657, 'dir': 2.8984005451202393} 0.07s
+step 22 loss 1.5349 {'map': 0.5913165211677551, 'state': 1.1743354797363281, 'face': 0.5426781177520752, 'dir': 2.834345579147339} 0.08s
+step 23 loss 1.5136 {'map': 0.5846803784370422, 'state': 1.1752468347549438, 'face': 0.6709094047546387, 'dir': 1.4049878120422363} 0.08s
+step 24 loss 1.4732 {'map': 0.5774210095405579, 'state': 1.1412886381149292, 'face': 0.6090043783187866, 'dir': 1.7265188694000244} 0.08s
+step 25 loss 1.3895 {'map': 0.5708574652671814, 'state': 1.0611428022384644, 'face': 0.5414609909057617, 'dir': 1.710180401802063} 0.09s
+step 26 loss 1.5051 {'map': 0.5730475187301636, 'state': 1.120558738708496, 'face': 0.6564782857894897, 'dir': 1.6348673105239868} 0.08s
+step 27 loss 1.3282 {'map': 0.5450436472892761, 'state': 1.2417492866516113, 'face': 0.4776837229728699, 'dir': 1.8124866485595703} 0.08s
+step 28 loss 1.4241 {'map': 0.5518606901168823, 'state': 1.0370196104049683, 'face': 0.5556215643882751, 'dir': 2.1286959648132324} 0.07s
+step 29 loss 1.2852 {'map': 0.5327643156051636, 'state': 1.1386569738388062, 'face': 0.4793282747268677, 'dir': 1.5922183990478516} 0.08s
+SMOKE {"sec_per_step": 0.076, "steps_per_epoch": 20506, "est_min_per_epoch": 25.9, "val_smoke": {"egocom": 1.0931763708591462, "easycom": 1.245809543132782, "ava": 0.993790066242218, "ego4d": 1.1969093143939973}}

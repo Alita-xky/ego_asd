@@ -1,0 +1,176 @@
+{
+ "conv": "day_1__con_5__part4",
+ "persons": [
+  1,
+  2,
+  3
+ ],
+ "cams": [
+  1,
+  2
+ ],
+ "wav_vs_mp4": {
+  "1": {
+   "lag_s": 0.0,
+   "peak": 1.0,
+   "len_wav_s": 299.792875,
+   "len_mp4_s": 299.792875
+  },
+  "2": {
+   "lag_s": -0.01,
+   "peak": 0.999,
+   "len_wav_s": 299.769625,
+   "len_mp4_s": 299.769625
+  }
+ },
+ "device_lag_s": {
+  "2": {
+   "lag_s": 0.01,
+   "peak": 0.316
+  }
+ },
+ "sync": {
+  "1": {
+   "lag_s": 0.0,
+   "auc_at_0": 0.757,
+   "auc_best": 0.757
+  },
+  "2": {
+   "lag_s": -0.04,
+   "auc_at_0": 0.836,
+   "auc_best": 0.841
+  }
+ },
+ "nearfield": {
+  "1": {
+   "auc_own_vs_other": 0.9,
+   "median_margin_own_db": 8.8,
+   "median_margin_other_db": -8.3,
+   "thr_db": 0.3,
+   "vad_vs_transcript_P_R_F1": [
+    0.739,
+    0.825,
+    0.78
+   ],
+   "transcript_speech_s": 119.8,
+   "vad_speech_s": 133.8,
+   "vad_only_s": 34.9,
+   "transcript_only_s": 20.9
+  },
+  "2": {
+   "auc_own_vs_other": 0.923,
+   "median_margin_own_db": 14.9,
+   "median_margin_other_db": -6.7,
+   "thr_db": 4.1,
+   "vad_vs_transcript_P_R_F1": [
+    0.544,
+    0.854,
+    0.664
+   ],
+   "transcript_speech_s": 46.4,
+   "vad_speech_s": 72.9,
+   "vad_only_s": 33.2,
+   "transcript_only_s": 6.8
+  }
+ }
+}
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+...P1: frames 7500  dets 6175  tracks 82  face-frames 6069  time det 282s crop 40s total 356s
+P2: frames 7500  dets 7060  tracks 75  face-frames 6962  time det 250s crop 41s total 312s
+{
+ "conv": "day_1__con_5__part4",
+ "cams": [
+  1,
+  2
+ ],
+ "persons": [
+  1,
+  2,
+  3
+ ],
+ "tracks": 157,
+ "good_tracks": 137,
+ "good_seconds": 509.9,
+ "seed": {
+  "3": {
+   "cluster_seconds": 213.4,
+   "share_in_own_view": 0.25
+  },
+  "1": {
+   "cluster_seconds": 164.6,
+   "share_in_own_view": 0.0
+  },
+  "2": {
+   "cluster_seconds": 122.0,
+   "share_in_own_view": 0.0
+  }
+ },
+ "lipsync_auc": {
+  "1": {
+   "vs_P1": 0.802,
+   "vs_P2": 0.229,
+   "vs_P3": 0.181
+  },
+  "2": {
+   "vs_P1": 0.192,
+   "vs_P2": 0.836,
+   "vs_P3": null
+  },
+  "3": {
+   "vs_P1": 0.324,
+   "vs_P2": 0.329,
+   "vs_P3": 0.868
+  }
+ },
+ "face_seconds": 521.2,
+ "identity_seconds": {
+  "P1": 169.2,
+  "P2": 126.4,
+  "P3": 223.7,
+  "reflection": 0.4,
+  "unknown": 1.6
+ },
+ "per_view": {
+  "1": {
+   "wearer_speaking_s": 119.8,
+   "others_speaking_s": 71.0,
+   "others_speaking_visible_frac": 0.824,
+   "offscreen_speaking_s": 12.5,
+   "wearer_sound_s": 133.8,
+   "wearer_sound_not_transcript_s": 34.9,
+   "tracks": 82,
+   "face_seconds": 242.8
+  },
+  "2": {
+   "wearer_speaking_s": 46.4,
+   "others_speaking_s": 144.4,
+   "others_speaking_visible_frac": 0.678,
+   "offscreen_speaking_s": 46.5,
+   "wearer_sound_s": 72.9,
+   "wearer_sound_not_transcript_s": 33.2,
+   "tracks": 75,
+   "face_seconds": 278.5
+  }
+ },
+ "lag_s": {
+  "1": 0.0,
+  "2": -0.04
+ }
+}
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+P1: clips 6 -> /home/ma-user/modelarts/user-job-dir/ego_asd/out/day_1__con_5__part4/review
+P2: clips 8 -> /home/ma-user/modelarts/user-job-dir/ego_asd/out/day_1__con_5__part4/review

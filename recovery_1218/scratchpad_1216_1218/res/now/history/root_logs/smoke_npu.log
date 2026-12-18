@@ -1,0 +1,11 @@
+SMOKE_OK zhao bs16 {"model": "zhao", "bs": 16, "sec_per_step_compute": 0.059, "sec_per_step_data": 0.028, "train_split_samples": 545625, "est_hours_per_epoch": 0.6, "peak_mem_GB": 0.7, "device": "npu:0", "params_M_total_trainable": [6.77, 6.77], "eval_smoke": {"face_AP": 0.3285028956638422, "wearer_AP": 0.9774171055492894, "offscreen_AP": 0.3847578347578348, "dist_pred_to_true_cells": 26.247835299412888, "dist
+SMOKE_OK dolphin bs16 {"model": "dolphin", "bs": 16, "sec_per_step_compute": 0.637, "sec_per_step_data": 0.047, "train_split_samples": 545625, "est_hours_per_epoch": 6.0, "peak_mem_GB": 15.85, "device": "npu:0", "params_M_total_trainable": [7.93, 3.05], "eval_smoke": {"face_AP": 0.31472056035112456, "wearer_AP": 0.943760289932375, "offscreen_AP": 0.12987152943674685, "dist_pred_to_true_cells": 26.199649641395805,
+SMOKE_FAIL dolphin_sep bs16
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/third_party/dolphin/look2hear/models/dolphin.py", line 68, in forward
+    y = y.permute(0, 2, 1).contiguous()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: NPU out of memory. Tried to allocate 242.00 MiB (NPU 0; 60.96 GiB total capacity; 57.80 GiB already allocated; 57.80 GiB current active; 19.46 MiB free; 59.24 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.
+[ERROR] 2026-11-22-13:31:24 (PID:611395, Device:0, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+SMOKE_OK dolphin_sep bs8 {"model": "dolphin_sep", "bs": 8, "sec_per_step_compute": 1.285, "sec_per_step_data": 0.014, "train_split_samples": 545625, "est_hours_per_epoch": 24.4, "peak_mem_GB": 49.71, "device": "npu:0", "params_M_total_trainable": [13.18, 8.3], "eval_smoke": {"face_AP": 0.5083333333333333, "wearer_AP": 0.9817282475978129, "offscreen_AP": null, "dist_pred_to_true_cells": 26.898976808461473, "dist_true
+SMOKE_END

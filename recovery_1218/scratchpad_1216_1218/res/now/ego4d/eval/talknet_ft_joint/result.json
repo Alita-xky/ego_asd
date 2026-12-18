@@ -1,0 +1,9 @@
+{
+ "name": "talknet_ft_joint",
+ "run": "",
+ "rows": 472336,
+ "positives": 100448,
+ "unscored_rows": 0,
+ "mAP": 66.21,
+ "plain_AP": 66.21
+}

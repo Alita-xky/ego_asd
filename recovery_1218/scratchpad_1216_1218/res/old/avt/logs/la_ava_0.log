@@ -1,0 +1,78 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+BulletsFly_A_1 P1 rows 1970 36s
+BulletsFly_A_11 P1 rows 426 7s
+BulletsFly_A_3 P1 rows 1403 17s
+BulletsFly_A_5 P1 rows 4403 65s
+BulletsFly_A_7 P1 rows 1979 27s
+BulletsFly_A_9 P1 rows 2414 27s
+ChineseOpera_A_10 P1 rows 2034 24s
+ChineseOpera_A_12 P1 rows 2649 31s
+ChineseOpera_A_14 P1 rows 3123 39s
+ChineseOpera_A_16 P1 rows 3692 41s
+ChineseOpera_A_18 P1 rows 3903 39s
+ChineseOpera_A_2 P1 rows 4289 34s
+ChineseOpera_A_21 P1 rows 4694 39s
+ChineseOpera_A_24 P1 rows 3515 30s
+ChineseOpera_A_26 P1 rows 4911 43s
+ChineseOpera_A_28 P1 rows 4052 36s
+ChineseOpera_A_3 P1 rows 4038 35s
+ChineseOpera_A_31 P1 rows 1969 15s
+ChineseOpera_A_33 P1 rows 3735 27s
+ChineseOpera_A_35 P1 rows 2658 21s
+ChineseOpera_A_37 P1 rows 2534 19s
+ChineseOpera_A_39 P1 rows 1563 12s
+ChineseOpera_A_40 P1 rows 2910 24s
+ChineseOpera_A_42 P1 rows 3206 24s
+ChineseOpera_A_44 P1 rows 1797 15s
+ChineseOpera_A_46 P1 rows 2614 21s
+ChineseOpera_A_48 P1 rows 6391 56s
+ChineseOpera_A_5 P1 rows 4562 13s
+ChineseOpera_A_51 P1 rows 4830 12s
+ChineseOpera_A_53 P1 rows 5390 13s
+ChineseOpera_A_55 P1 rows 3138 8s
+ChineseOpera_A_57 P1 rows 3498 10s
+ChineseOpera_A_59 P1 rows 4158 11s
+ChineseOpera_A_7 P1 rows 8190 20s
+ChineseOpera_A_9 P1 rows 4245 10s
+DoubleAct_A_10 P1 rows 2375 6s
+DoubleAct_A_12 P1 rows 1743 5s
+DoubleAct_A_14 P1 rows 1862 5s
+DoubleAct_A_16 P1 rows 2053 5s
+DoubleAct_A_18 P1 rows 1678 4s
+DoubleAct_A_2 P1 rows 1570 4s
+DoubleAct_A_21 P1 rows 1962 5s
+DoubleAct_A_23 P1 rows 2316 5s
+DoubleAct_A_25 P1 rows 2907 7s
+DoubleAct_A_27 P1 rows 1492 4s
+DoubleAct_A_29 P1 rows 1443 3s
+DoubleAct_A_30 P1 rows 2173 5s
+DoubleAct_A_4 P1 rows 4468 10s
+DoubleAct_A_6 P1 rows 980 2s
+DoubleAct_A_8 P1 rows 2594 6s
+Putin_A_1 P1 rows 4772 11s
+Putin_A_3 P1 rows 7795 18s
+Putin_A_5 P1 rows 9036 21s
+Putin_A_7 P1 rows 3184 7s
+Sing_A_1 P1 rows 2022 5s
+Sing_A_2 P1 rows 1542 4s
+Sing_A_4 P1 rows 3937 10s
+Sing_A_6 P1 rows 1153 3s
+Sing_A_8 P1 rows 1217 3s
+Xiangsheng_A_1-1 P1 rows 5262 12s
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 30 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

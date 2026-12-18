@@ -1,0 +1,35 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+day_1__con_4__part1 P1 rows 4822 25s
+day_1__con_4__part1 P2 rows 4940 13s
+day_1__con_4__part1 P3 rows 3700 10s
+day_1__con_4__part2 P1 rows 5761 16s
+day_1__con_4__part2 P2 rows 5510 15s
+day_1__con_4__part2 P3 rows 4349 12s
+day_1__con_4__part3 P1 rows 6945 18s
+day_1__con_4__part3 P2 rows 6868 18s
+day_1__con_4__part3 P3 rows 4962 14s
+day_1__con_4__part4 P1 rows 5646 15s
+day_1__con_4__part4 P2 rows 6419 16s
+day_1__con_4__part4 P3 rows 6040 16s
+day_4__con_5 P1 rows 8076 24s
+day_4__con_5 P2 rows 10295 29s
+day_4__con_5 P3 rows 6821 19s
+day_5__con_1 P1 rows 76622 189s
+day_5__con_1 P2 rows 48513 122s
+day_5__con_4 P1 rows 13959 38s
+day_5__con_4 P2 rows 17988 47s
+day_5__con_4 P3 rows 22425 61s
+day_5__con_7 P1 rows 37867 95s
+day_5__con_7 P2 rows 34858 90s
+day_5__con_7 P3 rows 24524 64s
+day_6__con_4 P1 rows 20784 52s
+day_6__con_4 P2 rows 21248 55s
+day_6__con_4 P3 rows 43738 106s
+INFER_DONE lightasd_ft_joint 26

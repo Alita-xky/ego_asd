@@ -1,0 +1,1 @@
+{"conv": "32HR3MnDZ8g", "split": "train", "duration": 910.0, "W": 640, "H": 480, "rows": 19337, "rows_outside": 0, "tracks": 204, "track_rows": 19337, "samples": 3094, "faces_at_samples": 3882, "max_faces": 4, "over_k8": 0, "labelled_pos": 4917, "labelled_neg": 14420, "det_frames": 7721, "kps_matched": 9452, "kps_fallback_tracks": 2, "seconds": 306}

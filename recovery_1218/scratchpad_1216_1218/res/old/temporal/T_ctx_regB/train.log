@@ -1,0 +1,81 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+{"train_targets": {"egocom": 462629, "easycom9": 161152, "ava": 468156, "ego4d": 764165}, "val_targets": {"egocom": 45186, "ava": 48108, "ego4d": 77493}, "index_seconds": 3}
+ep 0 step 0/7250 loss 0.6694 4s
+ep 0 step 500/7250 loss 0.2339 24s
+ep 0 step 1000/7250 loss 0.2131 44s
+ep 0 step 1500/7250 loss 0.2044 63s
+ep 0 step 2000/7250 loss 0.1994 84s
+ep 0 step 2500/7250 loss 0.1963 106s
+ep 0 step 3000/7250 loss 0.1935 129s
+ep 0 step 3500/7250 loss 0.1916 151s
+ep 0 step 4000/7250 loss 0.1898 174s
+ep 0 step 4500/7250 loss 0.1884 196s
+ep 0 step 5000/7250 loss 0.1874 218s
+ep 0 step 5500/7250 loss 0.1864 241s
+ep 0 step 6000/7250 loss 0.1852 263s
+ep 0 step 6500/7250 loss 0.1844 285s
+ep 0 step 7000/7250 loss 0.1836 307s
+[W1130 08:33:59.533792152 compiler_depend.ts:250] Warning: CAUTION: The operator 'aten::_transformer_encoder_layer_fwd' is not currently supported on the NPU backend and will fall back to run on the CPU. This may have performance implications. (function npu_cpu_fallback)
+EPOCH {"epoch": 0, "train_loss": 0.18323, "loss": 0.25619, "val": {"egocom": {"bce": 0.20739, "AP": 0.9409}, "ava": {"bce": 0.19397, "AP": 0.9293}, "ego4d": {"bce": 0.36721, "AP": 0.6996}}, "minutes": 7.7}
+ep 1 step 0/7250 loss 0.2367 2s
+ep 1 step 500/7250 loss 0.1716 22s
+ep 1 step 1000/7250 loss 0.1719 42s
+ep 1 step 1500/7250 loss 0.1707 62s
+ep 1 step 2000/7250 loss 0.1701 82s
+ep 1 step 2500/7250 loss 0.1697 103s
+ep 1 step 3000/7250 loss 0.1692 123s
+ep 1 step 3500/7250 loss 0.1686 144s
+ep 1 step 4000/7250 loss 0.1681 165s
+ep 1 step 4500/7250 loss 0.1676 186s
+ep 1 step 5000/7250 loss 0.1672 207s
+ep 1 step 5500/7250 loss 0.1667 228s
+ep 1 step 6000/7250 loss 0.1663 251s
+ep 1 step 6500/7250 loss 0.1660 273s
+ep 1 step 7000/7250 loss 0.1658 295s
+EPOCH {"epoch": 1, "train_loss": 0.16557, "loss": 0.27856333333333333, "val": {"egocom": {"bce": 0.21614, "AP": 0.9437}, "ava": {"bce": 0.21488, "AP": 0.927}, "ego4d": {"bce": 0.40467, "AP": 0.6814}}, "minutes": 7.3}
+ep 2 step 0/7250 loss 0.1627 1s
+ep 2 step 500/7250 loss 0.1584 22s
+ep 2 step 1000/7250 loss 0.1580 43s
+ep 2 step 1500/7250 loss 0.1573 63s
+ep 2 step 2000/7250 loss 0.1571 84s
+ep 2 step 2500/7250 loss 0.1564 106s
+ep 2 step 3000/7250 loss 0.1563 127s
+ep 2 step 3500/7250 loss 0.1561 149s
+ep 2 step 4000/7250 loss 0.1561 171s
+ep 2 step 4500/7250 loss 0.1560 192s
+ep 2 step 5000/7250 loss 0.1557 214s
+ep 2 step 5500/7250 loss 0.1553 236s
+ep 2 step 6000/7250 loss 0.1551 257s
+ep 2 step 6500/7250 loss 0.1549 278s
+ep 2 step 7000/7250 loss 0.1546 300s
+EPOCH {"epoch": 2, "train_loss": 0.15446, "loss": 0.2776133333333333, "val": {"egocom": {"bce": 0.20171, "AP": 0.9421}, "ava": {"bce": 0.22026, "AP": 0.9205}, "ego4d": {"bce": 0.41087, "AP": 0.6684}}, "minutes": 7.4}
+ep 3 step 0/7250 loss 0.1791 2s
+ep 3 step 500/7250 loss 0.1459 21s
+ep 3 step 1000/7250 loss 0.1461 41s
+ep 3 step 1500/7250 loss 0.1454 61s
+ep 3 step 2000/7250 loss 0.1459 82s
+ep 3 step 2500/7250 loss 0.1464 102s
+ep 3 step 3000/7250 loss 0.1463 123s
+ep 3 step 3500/7250 loss 0.1462 144s
+ep 3 step 4000/7250 loss 0.1460 164s
+ep 3 step 4500/7250 loss 0.1459 185s
+ep 3 step 5000/7250 loss 0.1459 206s
+ep 3 step 5500/7250 loss 0.1458 226s
+ep 3 step 6000/7250 loss 0.1457 247s
+ep 3 step 6500/7250 loss 0.1454 270s
+ep 3 step 7000/7250 loss 0.1453 292s
+EPOCH {"epoch": 3, "train_loss": 0.14521, "loss": 0.30501333333333336, "val": {"egocom": {"bce": 0.21283, "AP": 0.941}, "ava": {"bce": 0.25919, "AP": 0.914}, "ego4d": {"bce": 0.44302, "AP": 0.6524}}, "minutes": 7.2}
+EARLY_STOP 3
+Warning: The current version of the file storing weights is old, and it is relanded due to internal bug of torch and compatibility issue. We will deprecate the loading support for this type of file in the future, please use newer torch to re-store the weight file.
+TEST egocom {"face_AP": 0.9025, "face_AP_stage1": 0.8949, "targets": 89648, "trained_on": true}
+TEST easycom9 {"face_AP": 0.9513, "face_AP_stage1": 0.9409, "targets": 47518, "trained_on": true}
+TEST ava {"face_AP": 0.9133, "face_AP_stage1": 0.8917, "targets": 727292, "trained_on": true}
+TEST ego4d {"face_AP": 0.7149, "face_AP_stage1": 0.6822, "targets": 394126, "trained_on": true}
+TEST avtrack {"face_AP": 0.6823, "face_AP_stage1": 0.6657, "targets": 91722, "trained_on": false}

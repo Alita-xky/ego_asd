@@ -1,0 +1,29 @@
+12-08_00:09 DET8 ctx TEST ego4d_det {"face_AP": 0.7173, "wearer_AP": 0.9195, "off_AP": 0.285, "bce": 0.24124, "trained_on": false, "face_AP_stage1": 0.7068, "targets": 59486, "wearer_AP_stage1": 0.9062, "off_AP_stage1": 0 LINK LINK ego4d_det test t_link 0.25 {"P": 0.9996, "R": 0.9287, "F1": 0.9629, "tracks": 3497, "persons": 98, "slots": 137} novec 0 / 3741
+DET8 IDENT FULL ego4d_det {"DER": 0.5626, "miss": 0.3934, "fa": 0.0501, "conf": 0.1191, "off_recall": 0.1995, "off_recall_known": 0.2228, "off_prec": 0.4345, "off_named": 4016}
+DET8 FULL EGO4D_DER {"clips": 50, "DER_mean": 0.5516, "DER_pooled": 0.5612, "miss": 0.4332, "fa": 0.0436, "conf": 0.0844}
+DET8 IDENT noS2 ego4d_det {"DER": 0.5874, "miss": 0.4283, "fa": 0.0408, "conf": 0.1182, "off_recall": 0.265, "off_recall_known": 0.2944, "off_prec": 0.4954, "off_named": 4935}
+DET8 noS2 EGO4D_DER {"clips": 50, "DER_mean": 0.5824, "DER_pooled": 0.588, "miss": 0.4729, "fa": 0.0357, "conf": 0.0794}
+DET8 IDENT noLink ego4d_det {"DER": 0.6583, "miss": 0.3958, "fa": 0.0494, "conf": 0.2131, "off_recall": 0.0811, "off_recall_known": 0.0869, "off_prec": 0.1248, "off_named": 5473}
+DET8 noLink EGO4D_DER {"clips": 50, "DER_mean": 0.6493, "DER_pooled": 0.6684, "miss": 0.4044, "fa": 0.0517, "conf": 0.2123}
+DET8 IDENT noVoice ego4d_det {"DER": 0.58, "miss": 0.3923, "fa": 0.0504, "conf": 0.1373, "off_recall": 0.1468, "off_recall_known": 0.1629, "off_prec": 0.55, "off_named": 2280}
+DET8 noVoice EGO4D_DER {"clips": 50, "DER_mean": 0.5583, "DER_pooled": 0.5693, "miss": 0.4689, "fa": 0.0352, "conf": 0.0651}
+12-08_00:11 DET8_OURS_DONE
+12-08_00:11 DET8 crops ALL_DONE / ALL_DONE
+DET8 ASD_TO_S1 talknet_ava missing views: 0
+DET8 IDENT ASD_talknet_ava ego4d_det {"DER": 0.9983, "miss": 0.9983, "fa": 0.0, "conf": 0.0001, "off_recall": 0.0, "off_recall_known": 0.0, "off_prec": 0.0, "off_named": 0}
+DET8 ASD_talknet_ava EGO4D_DER {"clips": 50, "DER_mean": 0.9982, "DER_pooled": 0.9984, "miss": 0.9983, "fa": 0.0, "conf": 0.0001}
+DET8 ASD_TO_S1 lightasd_ava missing views: 0
+DET8 IDENT ASD_lightasd_ava ego4d_det {"DER": 0.9909, "miss": 0.9897, "fa": 0.0001, "conf": 0.0012, "off_recall": 0.0, "off_recall_known": 0.0, "off_prec": 0.0, "off_named": 0}
+DET8 ASD_lightasd_ava EGO4D_DER {"clips": 50, "DER_mean": 0.9914, "DER_pooled": 0.991, "miss": 0.9897, "fa": 0.0001, "conf": 0.0011}
+DET8 ASD_TO_S1 loconet_ava missing views: 0
+DET8 IDENT ASD_loconet_ava ego4d_det {"DER": 0.8736, "miss": 0.8257, "fa": 0.006, "conf": 0.042, "off_recall": 0.0058, "off_recall_known": 0.0058, "off_prec": 0.0, "off_named": 0}
+DET8 ASD_loconet_ava EGO4D_DER {"clips": 50, "DER_mean": 0.8816, "DER_pooled": 0.8755, "miss": 0.8272, "fa": 0.0068, "conf": 0.0415}
+DET8 ASD_TO_S1 talknet_ft_joint missing views: 0
+DET8 IDENT ASD_talknet_ft_joint ego4d_det {"DER": 0.9093, "miss": 0.8917, "fa": 0.0081, "conf": 0.0095, "off_recall": 0.0073, "off_recall_known": 0.0068, "off_prec": 0.0, "off_named": 0}
+DET8 ASD_talknet_ft_joint EGO4D_DER {"clips": 50, "DER_mean": 0.9185, "DER_pooled": 0.9105, "miss": 0.8925, "fa": 0.0084, "conf": 0.0097}
+DET8 ASD_TO_S1 lightasd_ft_joint missing views: 0
+DET8 IDENT ASD_lightasd_ft_joint ego4d_det {"DER": 0.9143, "miss": 0.8874, "fa": 0.008, "conf": 0.0189, "off_recall": 0.0115, "off_recall_known": 0.013, "off_prec": 0.0, "off_named": 0}
+DET8 ASD_lightasd_ft_joint EGO4D_DER {"clips": 50, "DER_mean": 0.9216, "DER_pooled": 0.9152, "miss": 0.8881, "fa": 0.0082, "conf": 0.0189}
+DET8 IDENT ASD_talknet_ft_joint_W ego4d_det {"DER": 0.6855, "miss": 0.4758, "fa": 0.0487, "conf": 0.1611, "off_recall": 0.0073, "off_recall_known": 0.0068, "off_prec": 0.0, "off_named": 0}
+DET8 ASD_talknet_ft_joint_W EGO4D_DER {"clips": 50, "DER_mean": 0.6533, "DER_pooled": 0.6638, "miss": 0.6269, "fa": 0.0234, "conf": 0.0135}
+12-08_01:14 DET8_DONE

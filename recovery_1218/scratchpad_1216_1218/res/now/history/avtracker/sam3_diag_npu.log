@@ -1,0 +1,21 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+Loading weights:   0%|          | 0/1797 [00:00<?, ?it/s]Loading weights:  11%|█         | 198/1797 [00:00<00:00, 1978.86it/s]Loading weights:  22%|██▏       | 396/1797 [00:00<00:00, 1727.78it/s]Loading weights:  72%|███████▏  | 1285/1797 [00:00<00:00, 4756.36it/s]Loading weights: 100%|██████████| 1797/1797 [00:00<00:00, 4762.13it/s]
+NPU image path torch.float32 20.3 s  logits top5 [-3.0959999561309814, -3.0999999046325684, -3.1549999713897705, -3.188999891281128, -3.1989998817443848] nan False
+  video torch.float32 frame 0 ids [] scores []
+  video torch.float32 frame 1 ids [] scores []
+  video torch.float32 frame 2 ids [] scores []
+  video time 2.2 s
+Loading weights:   0%|          | 0/1797 [00:00<?, ?it/s]Loading weights:   9%|▊         | 156/1797 [00:00<00:01, 1559.22it/s]Loading weights:  34%|███▍      | 612/1797 [00:00<00:00, 3322.66it/s]Loading weights:  85%|████████▌ | 1531/1797 [00:00<00:00, 5998.65it/s]Loading weights: 100%|██████████| 1797/1797 [00:00<00:00, 5498.05it/s]
+.NPU image path torch.bfloat16 4.6 s  logits top5 [-1.9529999494552612, -2.296999931335449, -2.296999931335449, -2.296999931335449, -2.3910000324249268] nan False
+  video torch.bfloat16 frame 0 ids [] scores []
+  video torch.bfloat16 frame 1 ids [] scores []
+  video torch.bfloat16 frame 2 ids [] scores []
+  video time 2.0 s
+SAM3_DIAG_NPU_DONE

@@ -1,0 +1,28 @@
+{
+ "e12": {
+  "ctx": {
+   "E1_cells": 0.344,
+   "E2_cells": 0.306,
+   "E1_px": 2.6,
+   "E2_px": 2.3,
+   "invalid_rate": 0.1657,
+   "false_alarm_rate": 0.043,
+   "scored": 22419,
+   "samples": 104783,
+   "speakers": 26918,
+   "no_speaker_samples": 77939
+  },
+  "win": {
+   "E1_cells": 1.292,
+   "E2_cells": 0.989,
+   "E1_px": 9.8,
+   "E2_px": 7.5,
+   "invalid_rate": 0.1458,
+   "false_alarm_rate": 0.0502,
+   "scored": 22949,
+   "samples": 104783,
+   "speakers": 26918,
+   "no_speaker_samples": 77939
+  }
+ }
+}

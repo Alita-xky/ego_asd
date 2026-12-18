@@ -1,0 +1,16 @@
+{
+ "views": 5,
+ "windows": 23025,
+ "speech": 18025,
+ "wearer": 6283,
+ "visible_spk": 12984,
+ "offscreen": 1261,
+ "off_seen_before": 16,
+ "off_seen_speaking_before": 1255,
+ "off_never_seen": 4,
+ "multi": 3191,
+ "wearer_flag_mismatch": 0,
+ "off_flag_mismatch": 0,
+ "talk_overflow": 0,
+ "off_total_person_windows": 1275
+}

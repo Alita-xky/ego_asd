@@ -1,0 +1,1 @@
+{"conv": "HKjR70GCRPE", "split": "test", "duration": 910.0, "W": 640, "H": 480, "rows": 30547, "rows_outside": 0, "tracks": 285, "track_rows": 30547, "samples": 18404, "faces_at_samples": 30547, "max_faces": 8, "over_k8": 0, "labelled_pos": 8237, "labelled_neg": 22310, "det_frames": 9202, "kps_matched": 15181, "kps_fallback_tracks": 2, "seconds": 316}

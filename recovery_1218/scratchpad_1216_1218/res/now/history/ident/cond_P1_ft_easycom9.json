@@ -1,0 +1,341 @@
+{
+ "easycom9": {
+  "faces": 47518,
+  "speaking": 14038,
+  "overall": {
+   "ours": 0.9462,
+   "ours_s1": 0.937,
+   "talknet_ft_talkset": 0.7528,
+   "lightasd_ft_talkset": 0.6899
+  },
+  "thr_at_fpr": {
+   "ours": 0.12507347464561475,
+   "ours_s1": 0.28966927826404576,
+   "talknet_ft_talkset": -1.0432949304580683,
+   "lightasd_ft_talkset": -1.0180969238281243
+  },
+  "by": {
+   "face_height": {
+    "h<8%": {
+     "n": 637,
+     "pos": 34,
+     "ours": 0.7812,
+     "ours_s1": 0.6018,
+     "talknet_ft_talkset": 0.1294,
+     "lightasd_ft_talkset": 0.0497
+    },
+    "h8-16%": {
+     "n": 16122,
+     "pos": 4695,
+     "ours": 0.9357,
+     "ours_s1": 0.9265,
+     "talknet_ft_talkset": 0.7615,
+     "lightasd_ft_talkset": 0.7093
+    },
+    "h>=16%": {
+     "n": 30759,
+     "pos": 9309,
+     "ours": 0.9524,
+     "ours_s1": 0.9431,
+     "talknet_ft_talkset": 0.7764,
+     "lightasd_ft_talkset": 0.7216
+    }
+   },
+   "faces_in_window": {
+    "1": {
+     "n": 736,
+     "pos": 142,
+     "ours": 0.7379,
+     "ours_s1": 0.7213,
+     "talknet_ft_talkset": 0.3224,
+     "lightasd_ft_talkset": 0.2533
+    },
+    "2": {
+     "n": 38618,
+     "pos": 11676,
+     "ours": 0.9531,
+     "ours_s1": 0.9455,
+     "talknet_ft_talkset": 0.7842,
+     "lightasd_ft_talkset": 0.7485
+    },
+    "3+": {
+     "n": 8164,
+     "pos": 2220,
+     "ours": 0.9162,
+     "ours_s1": 0.8942,
+     "talknet_ft_talkset": 0.6392,
+     "lightasd_ft_talkset": 0.474
+    }
+   },
+   "speakers_at_once": {
+    "1": {
+     "n": 31114,
+     "pos": 9908,
+     "ours": 0.9796,
+     "ours_s1": 0.9718,
+     "talknet_ft_talkset": 0.8129,
+     "lightasd_ft_talkset": 0.7202
+    },
+    "2+": {
+     "n": 6669,
+     "pos": 4130,
+     "ours": 0.9077,
+     "ours_s1": 0.8954,
+     "talknet_ft_talkset": 0.7878,
+     "lightasd_ft_talkset": 0.7712
+    }
+   },
+   "outside_voice": {
+    "no": {
+     "n": 45301,
+     "pos": 13512,
+     "ours": 0.9521,
+     "ours_s1": 0.9441,
+     "talknet_ft_talkset": 0.7604,
+     "lightasd_ft_talkset": 0.696
+    },
+    "yes": {
+     "n": 2217,
+     "pos": 526,
+     "ours": 0.7383,
+     "ours_s1": 0.7151,
+     "talknet_ft_talkset": 0.5221,
+     "lightasd_ft_talkset": 0.5171
+    }
+   },
+   "wearer_voice": {
+    "no": {
+     "n": 34792,
+     "pos": 11871,
+     "ours": 0.9636,
+     "ours_s1": 0.9551,
+     "talknet_ft_talkset": 0.809,
+     "lightasd_ft_talkset": 0.7738
+    },
+    "yes": {
+     "n": 12726,
+     "pos": 2167,
+     "ours": 0.8136,
+     "ours_s1": 0.7937,
+     "talknet_ft_talkset": 0.4045,
+     "lightasd_ft_talkset": 0.3894
+    }
+   },
+   "silent_face_while_other_speaks": {
+    "other_face": {
+     "n": 27915,
+     "pos": 14038,
+     "ours": 0.9683,
+     "ours_s1": 0.9629,
+     "talknet_ft_talkset": 0.8463,
+     "lightasd_ft_talkset": 0.8272
+    },
+    "wearer_or_outside_only": {
+     "n": 23906,
+     "pos": 14038,
+     "ours": 0.9853,
+     "ours_s1": 0.981,
+     "talknet_ft_talkset": 0.9107,
+     "lightasd_ft_talkset": 0.8362
+    },
+    "nobody": {
+     "n": 23773,
+     "pos": 14038,
+     "ours": 0.9791,
+     "ours_s1": 0.9775,
+     "talknet_ft_talkset": 0.9104,
+     "lightasd_ft_talkset": 0.9097
+    }
+   },
+   "recall_by_run_length@fpr0.10": {
+    "run<=0.6s": {
+     "pos": 14,
+     "ours": 0.5,
+     "ours_s1": 0.5714,
+     "talknet_ft_talkset": 0.4286,
+     "lightasd_ft_talkset": 0.7857
+    },
+    "run0.6-2s": {
+     "pos": 109,
+     "ours": 0.6055,
+     "ours_s1": 0.6147,
+     "talknet_ft_talkset": 0.3945,
+     "lightasd_ft_talkset": 0.3578
+    },
+    "run>2s": {
+     "pos": 13915,
+     "ours": 0.9147,
+     "ours_s1": 0.9004,
+     "talknet_ft_talkset": 0.6073,
+     "lightasd_ft_talkset": 0.5342
+    }
+   }
+  },
+  "window": {
+   "outside": {
+    "all": {
+     "n": 23025,
+     "pos": 1261,
+     "ours": 0.752
+    },
+    "faces0": {
+     "n": 319,
+     "pos": 80,
+     "ours": 0.9661
+    },
+    "faces1": {
+     "n": 736,
+     "pos": 173,
+     "ours": 0.7186
+    },
+    "faces2+": {
+     "n": 21970,
+     "pos": 1008,
+     "ours": 0.7389
+    },
+    "other_voice_no": {
+     "n": 16742,
+     "pos": 1088,
+     "ours": 0.7865
+    },
+    "other_voice_yes": {
+     "n": 6283,
+     "pos": 173,
+     "ours": 0.4925
+    },
+    "face_speaking_no": {
+     "n": 10041,
+     "pos": 790,
+     "ours": 0.9023
+    },
+    "face_speaking_yes": {
+     "n": 12984,
+     "pos": 471,
+     "ours": 0.4605
+    }
+   },
+   "wearer": {
+    "all": {
+     "n": 23025,
+     "pos": 6283,
+     "ours": 0.9668
+    },
+    "faces0": {
+     "n": 319,
+     "pos": 34,
+     "ours": 0.9491
+    },
+    "faces1": {
+     "n": 736,
+     "pos": 150,
+     "ours": 0.9703
+    },
+    "faces2+": {
+     "n": 21970,
+     "pos": 6099,
+     "ours": 0.967
+    },
+    "other_voice_no": {
+     "n": 21764,
+     "pos": 6110,
+     "ours": 0.9693
+    },
+    "other_voice_yes": {
+     "n": 1261,
+     "pos": 173,
+     "ours": 0.8413
+    },
+    "face_speaking_no": {
+     "n": 10041,
+     "pos": 4357,
+     "ours": 0.9866
+    },
+    "face_speaking_yes": {
+     "n": 12984,
+     "pos": 1926,
+     "ours": 0.8971
+    }
+   }
+  },
+  "angle": {
+   "visible/all": {
+    "n": 8614,
+    "mae": 6.5,
+    "median": 3.5,
+    "within20": 0.927
+   },
+   "visible/spk1": {
+    "n": 8140,
+    "mae": 6.1,
+    "median": 3.4,
+    "within20": 0.935
+   },
+   "visible/spk2+": {
+    "n": 179,
+    "mae": 12.9,
+    "median": 6.6,
+    "within20": 0.799
+   },
+   "visible/wearer_no": {
+    "n": 8512,
+    "mae": 6.4,
+    "median": 3.5,
+    "within20": 0.928
+   },
+   "visible/wearer_yes": {
+    "n": 102,
+    "mae": 11.8,
+    "median": 6.6,
+    "within20": 0.824
+   },
+   "visible/faces1": {
+    "n": 102,
+    "mae": 14.2,
+    "median": 9.9,
+    "within20": 0.794
+   },
+   "visible/faces2+": {
+    "n": 8507,
+    "mae": 6.4,
+    "median": 3.5,
+    "within20": 0.929
+   },
+   "outside/all": {
+    "n": 355,
+    "mae": 55.5,
+    "median": 58.2,
+    "within20": 0.093
+   },
+   "outside/spk1": {
+    "n": 320,
+    "mae": 55.4,
+    "median": 58.0,
+    "within20": 0.091
+   },
+   "outside/wearer_no": {
+    "n": 348,
+    "mae": 55.4,
+    "median": 58.1,
+    "within20": 0.092
+   },
+   "outside/faces0": {
+    "n": 70,
+    "mae": 49.1,
+    "median": 54.6,
+    "within20": 0.243
+   },
+   "outside/faces1": {
+    "n": 93,
+    "mae": 44.5,
+    "median": 47.2,
+    "within20": 0.14
+   },
+   "outside/faces2+": {
+    "n": 192,
+    "mae": 63.2,
+    "median": 63.4,
+    "within20": 0.016
+   }
+  }
+ }
+}

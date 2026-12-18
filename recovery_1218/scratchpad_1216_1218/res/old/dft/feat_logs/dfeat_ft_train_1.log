@@ -1,0 +1,71 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+WEIGHTS /home/ma-user/modelarts/user-job-dir/ego_asd/dft/F1/best_dm.pt <All keys matched successfully>
+.train shard 1 16/193469 faces 16 25s
+train shard 1 3216/193469 faces 3642 73s
+train shard 1 6416/193469 faces 8293 132s
+train shard 1 9616/193469 faces 13538 196s
+train shard 1 12816/193469 faces 22454 299s
+train shard 1 16016/193469 faces 29421 381s
+train shard 1 19216/193469 faces 37444 473s
+train shard 1 22416/193469 faces 42448 535s
+train shard 1 25616/193469 faces 49318 616s
+train shard 1 28816/193469 faces 56367 698s
+train shard 1 32016/193469 faces 63235 779s
+train shard 1 35216/193469 faces 69335 853s
+train shard 1 38416/193469 faces 74642 918s
+train shard 1 41616/193469 faces 80167 985s
+train shard 1 44816/193469 faces 84773 1042s
+train shard 1 48016/193469 faces 91216 1119s
+train shard 1 51216/193469 faces 98132 1201s
+train shard 1 54416/193469 faces 104569 1278s
+train shard 1 57616/193469 faces 110058 1344s
+train shard 1 60816/193469 faces 117812 1433s
+train shard 1 64016/193469 faces 123478 1502s
+train shard 1 67216/193469 faces 131096 1590s
+train shard 1 70416/193469 faces 138443 1675s
+train shard 1 73616/193469 faces 146237 1765s
+train shard 1 76816/193469 faces 150602 1820s
+train shard 1 80016/193469 faces 157072 1897s
+train shard 1 83216/193469 faces 165127 1990s
+train shard 1 86416/193469 faces 171904 2070s
+train shard 1 89616/193469 faces 178660 2150s
+train shard 1 92816/193469 faces 183808 2213s
+train shard 1 96016/193469 faces 187047 2257s
+train shard 1 99216/193469 faces 194420 2342s
+train shard 1 102416/193469 faces 198877 2399s
+train shard 1 105616/193469 faces 207557 2497s
+train shard 1 108816/193469 faces 213756 2571s
+train shard 1 112016/193469 faces 220434 2649s
+train shard 1 115216/193469 faces 227585 2733s
+train shard 1 118416/193469 faces 234711 2816s
+train shard 1 121616/193469 faces 240960 2890s
+train shard 1 124816/193469 faces 248576 2979s
+train shard 1 128016/193469 faces 253297 3038s
+train shard 1 131216/193469 faces 259336 3110s
+train shard 1 134416/193469 faces 263539 3163s
+train shard 1 137616/193469 faces 269051 3230s
+train shard 1 140816/193469 faces 274588 3298s
+train shard 1 144016/193469 faces 280118 3366s
+train shard 1 147216/193469 faces 283822 3414s
+train shard 1 150416/193469 faces 288893 3477s
+train shard 1 153616/193469 faces 298107 3581s
+train shard 1 156816/193469 faces 303708 3649s
+train shard 1 160016/193469 faces 308763 3710s
+train shard 1 163216/193469 faces 317244 3807s
+train shard 1 166416/193469 faces 324675 3894s
+train shard 1 169616/193469 faces 330682 3965s
+train shard 1 172816/193469 faces 334068 4011s
+train shard 1 176016/193469 faces 341232 4095s
+train shard 1 179216/193469 faces 347932 4174s
+train shard 1 182416/193469 faces 354453 4251s
+train shard 1 185616/193469 faces 362773 4346s
+train shard 1 188816/193469 faces 367942 4410s
+train shard 1 192016/193469 faces 372466 4468s
+SHARD_DONE train 1 193468 386937 377020 4520

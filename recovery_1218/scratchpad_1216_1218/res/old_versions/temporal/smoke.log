@@ -1,0 +1,18 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+{"train_targets": {"egocom": 462629, "easycom9": 161152, "ava": 468156, "ego4d": 764165}, "val_targets": {"egocom": 45186, "ava": 48108, "ego4d": 77493}, "index_seconds": 2}
+ep 0 step 0/7250 loss 0.8187 4s
+[W1129 18:34:21.883016552 compiler_depend.ts:250] Warning: CAUTION: The operator 'aten::_transformer_encoder_layer_fwd' is not currently supported on the NPU backend and will fall back to run on the CPU. This may have performance implications. (function npu_cpu_fallback)
+EPOCH {"epoch": 0, "train_loss": 0.51349, "loss": 0.3574, "val": {"egocom": {"bce": 0.35748, "AP": 0.9382}, "ava": {"bce": 0.31327, "AP": 0.8884}, "ego4d": {"bce": 0.40145, "AP": 0.6437}}, "minutes": 0.4}
+Warning: The current version of the file storing weights is old, and it is relanded due to internal bug of torch and compatibility issue. We will deprecate the loading support for this type of file in the future, please use newer torch to re-store the weight file.
+TEST egocom {"face_AP": 0.8816, "face_AP_stage1": 0.8926, "targets": 3092, "trained_on": true}
+TEST easycom9 {"face_AP": 0.9114, "face_AP_stage1": 0.9323, "targets": 3168, "trained_on": true}
+TEST ava {"face_AP": 0.8724, "face_AP_stage1": 0.8943, "targets": 3006, "trained_on": true}
+TEST ego4d {"face_AP": 0.713, "face_AP_stage1": 0.6821, "targets": 3009, "trained_on": true}
+TEST avtrack {"face_AP": 0.6641, "face_AP_stage1": 0.692, "targets": 3058, "trained_on": false}

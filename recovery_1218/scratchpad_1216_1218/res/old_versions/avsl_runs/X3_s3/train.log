@@ -1,0 +1,239 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+{"params_M": 7.49, "train_samples": 544708, "val_samples": 43179, "device": "npu:7", "start_epoch": 0}
+ep 0 step 0/8512 loss 0.7299 19s
+ep 0 step 500/8512 loss 0.3515 100s
+ep 0 step 1000/8512 loss 0.3077 180s
+ep 0 step 1500/8512 loss 0.2867 259s
+ep 0 step 2000/8512 loss 0.2722 340s
+ep 0 step 2500/8512 loss 0.2589 418s
+ep 0 step 3000/8512 loss 0.2469 499s
+ep 0 step 3500/8512 loss 0.2364 579s
+ep 0 step 4000/8512 loss 0.2276 659s
+ep 0 step 4500/8512 loss 0.2195 740s
+ep 0 step 5000/8512 loss 0.2123 820s
+ep 0 step 5500/8512 loss 0.2058 897s
+ep 0 step 6000/8512 loss 0.1997 975s
+ep 0 step 6500/8512 loss 0.1939 1054s
+ep 0 step 7000/8512 loss 0.1887 1132s
+ep 0 step 7500/8512 loss 0.1839 1209s
+ep 0 step 8000/8512 loss 0.1796 1288s
+ep 0 step 8500/8512 loss 0.1754 1367s
+EPOCH {"loss": 0.12554485681541278, "samples": 43179, "E1_mean": 17.088517952130896, "E1_std": 10.244487360996763, "E2_mean": 8.101813327383255, "E2_std": 8.259525284492103, "scored_samples": 14428, "invalid": 524, "true_speakers": 14973, "samples_with_speaker": 14951, "face_loss": 0.2286619947574312, "sel_loss": 0.354206851572844, "epoch": 0, "train_loss": 0.17536034018305297, "minutes": 24.8, "train_parts": {"map": 0.17536034018305297, "state": 0.6397383825866694, "face": 0.274550694177472, "dir": 0.8213274961205002}, "wait": 0}
+ep 1 step 0/8512 loss 0.1244 3s
+ep 1 step 500/8512 loss 0.1071 88s
+ep 1 step 1000/8512 loss 0.1068 171s
+ep 1 step 1500/8512 loss 0.1062 257s
+ep 1 step 2000/8512 loss 0.1048 340s
+ep 1 step 2500/8512 loss 0.1039 423s
+ep 1 step 3000/8512 loss 0.1031 505s
+ep 1 step 3500/8512 loss 0.1024 587s
+ep 1 step 4000/8512 loss 0.1017 667s
+ep 1 step 4500/8512 loss 0.1010 741s
+ep 1 step 5000/8512 loss 0.1006 823s
+ep 1 step 5500/8512 loss 0.1001 904s
+ep 1 step 6000/8512 loss 0.0995 986s
+ep 1 step 6500/8512 loss 0.0990 1069s
+ep 1 step 7000/8512 loss 0.0984 1149s
+ep 1 step 7500/8512 loss 0.0979 1232s
+ep 1 step 8000/8512 loss 0.0974 1313s
+ep 1 step 8500/8512 loss 0.0969 1395s
+EPOCH {"loss": 0.09701849901544211, "samples": 43179, "E1_mean": 12.764774618894618, "E1_std": 9.350019531627819, "E2_mean": 7.174850440744062, "E2_std": 7.9637919525650345, "scored_samples": 14554, "invalid": 398, "true_speakers": 14973, "samples_with_speaker": 14951, "face_loss": 0.22292552243242383, "sel_loss": 0.31994402144786593, "epoch": 1, "train_loss": 0.0968367539608455, "minutes": 25.2, "train_parts": {"map": 0.0968367539608455, "state": 0.5743891310621626, "face": 0.23255528922313046, "dir": 0.5076118386000036}, "wait": 0}
+ep 2 step 0/8512 loss 0.0778 3s
+ep 2 step 500/8512 loss 0.0856 87s
+ep 2 step 1000/8512 loss 0.0859 171s
+ep 2 step 1500/8512 loss 0.0860 253s
+ep 2 step 2000/8512 loss 0.0853 329s
+ep 2 step 2500/8512 loss 0.0851 409s
+ep 2 step 3000/8512 loss 0.0849 496s
+ep 2 step 3500/8512 loss 0.0847 577s
+ep 2 step 4000/8512 loss 0.0842 660s
+ep 2 step 4500/8512 loss 0.0841 744s
+ep 2 step 5000/8512 loss 0.0838 825s
+ep 2 step 5500/8512 loss 0.0835 902s
+ep 2 step 6000/8512 loss 0.0832 983s
+ep 2 step 6500/8512 loss 0.0831 1063s
+ep 2 step 7000/8512 loss 0.0829 1144s
+ep 2 step 7500/8512 loss 0.0828 1223s
+ep 2 step 8000/8512 loss 0.0827 1304s
+ep 2 step 8500/8512 loss 0.0824 1383s
+EPOCH {"loss": 0.09083189126277962, "samples": 43179, "E1_mean": 11.671883539332205, "E1_std": 9.241239639514145, "E2_mean": 7.179887659155728, "E2_std": 7.939224356235341, "scored_samples": 14531, "invalid": 421, "true_speakers": 14973, "samples_with_speaker": 14951, "face_loss": 0.23014524518068624, "sel_loss": 0.32097713644346587, "epoch": 2, "train_loss": 0.08240217540810327, "minutes": 24.9, "train_parts": {"map": 0.08240217540810327, "state": 0.5483011476978347, "face": 0.20783643839351879, "dir": 0.44553742600313945}, "wait": 1}
+ep 3 step 0/8512 loss 0.1018 3s
+ep 3 step 500/8512 loss 0.0767 85s
+ep 3 step 1000/8512 loss 0.0758 167s
+ep 3 step 1500/8512 loss 0.0761 247s
+ep 3 step 2000/8512 loss 0.0761 328s
+ep 3 step 2500/8512 loss 0.0757 408s
+ep 3 step 3000/8512 loss 0.0756 491s
+ep 3 step 3500/8512 loss 0.0754 574s
+ep 3 step 4000/8512 loss 0.0752 656s
+ep 3 step 4500/8512 loss 0.0751 737s
+ep 3 step 5000/8512 loss 0.0751 822s
+ep 3 step 5500/8512 loss 0.0750 909s
+ep 3 step 6000/8512 loss 0.0750 999s
+ep 3 step 6500/8512 loss 0.0749 1091s
+ep 3 step 7000/8512 loss 0.0749 1185s
+ep 3 step 7500/8512 loss 0.0748 1282s
+ep 3 step 8000/8512 loss 0.0747 1379s
+ep 3 step 8500/8512 loss 0.0745 1472s
+EPOCH {"loss": 0.08806042463631636, "samples": 43179, "E1_mean": 10.54329483064432, "E1_std": 9.39373807359153, "E2_mean": 6.604394501219199, "E2_std": 7.890115981978841, "scored_samples": 14323, "invalid": 628, "true_speakers": 14973, "samples_with_speaker": 14951, "face_loss": 0.25076657561590265, "sel_loss": 0.338827000252219, "epoch": 3, "train_loss": 0.07450220144392386, "minutes": 26.6, "train_parts": {"map": 0.07450220144392386, "state": 0.5245649127211318, "face": 0.1828022550798095, "dir": 0.41064401874030865}, "wait": 2}
+ep 4 step 0/8512 loss 0.0889 3s
+ep 4 step 500/8512 loss 0.0697 88s
+ep 4 step 1000/8512 loss 0.0698 171s
+ep 4 step 1500/8512 loss 0.0698 255s
+ep 4 step 2000/8512 loss 0.0697 338s
+ep 4 step 2500/8512 loss 0.0699 421s
+ep 4 step 3000/8512 loss 0.0699 501s
+ep 4 step 3500/8512 loss 0.0698 584s
+ep 4 step 4000/8512 loss 0.0698 664s
+ep 4 step 4500/8512 loss 0.0698 739s
+ep 4 step 5000/8512 loss 0.0697 822s
+ep 4 step 5500/8512 loss 0.0697 904s
+ep 4 step 6000/8512 loss 0.0697 991s
+ep 4 step 6500/8512 loss 0.0696 1074s
+ep 4 step 7000/8512 loss 0.0696 1157s
+ep 4 step 7500/8512 loss 0.0694 1237s
+ep 4 step 8000/8512 loss 0.0694 1321s
+ep 4 step 8500/8512 loss 0.0694 1401s
+EPOCH {"loss": 0.08444054693860359, "samples": 43179, "E1_mean": 10.225114493883181, "E1_std": 10.006876980948643, "E2_mean": 6.629006325377165, "E2_std": 8.251768556535177, "scored_samples": 14445, "invalid": 506, "true_speakers": 14973, "samples_with_speaker": 14951, "face_loss": 0.2763655269199491, "sel_loss": 0.3608060738585527, "epoch": 4, "train_loss": 0.06937861810485423, "minutes": 25.5, "train_parts": {"map": 0.06937861810485423, "state": 0.5018456052673542, "face": 0.1581523147924485, "dir": 0.38907012963233356}, "wait": 3}
+ep 5 step 0/8512 loss 0.0368 5s
+ep 5 step 500/8512 loss 0.0663 88s
+ep 5 step 1000/8512 loss 0.0663 168s
+ep 5 step 1500/8512 loss 0.0662 247s
+ep 5 step 2000/8512 loss 0.0660 325s
+ep 5 step 2500/8512 loss 0.0658 409s
+ep 5 step 3000/8512 loss 0.0659 492s
+ep 5 step 3500/8512 loss 0.0659 577s
+ep 5 step 4000/8512 loss 0.0659 664s
+ep 5 step 4500/8512 loss 0.0661 749s
+ep 5 step 5000/8512 loss 0.0660 833s
+ep 5 step 5500/8512 loss 0.0659 918s
+ep 5 step 6000/8512 loss 0.0657 1004s
+ep 5 step 6500/8512 loss 0.0657 1089s
+ep 5 step 7000/8512 loss 0.0656 1172s
+ep 5 step 7500/8512 loss 0.0656 1257s
+ep 5 step 8000/8512 loss 0.0655 1340s
+ep 5 step 8500/8512 loss 0.0655 1423s
+EPOCH {"loss": 0.08360070004742956, "samples": 43179, "E1_mean": 9.902171274366452, "E1_std": 9.978952402273599, "E2_mean": 6.656357898876187, "E2_std": 8.110341024098192, "scored_samples": 14420, "invalid": 531, "true_speakers": 14973, "samples_with_speaker": 14951, "face_loss": 0.3152597683046979, "sel_loss": 0.3988604683521274, "epoch": 5, "train_loss": 0.0655374095494177, "minutes": 25.7, "train_parts": {"map": 0.0655374095494177, "state": 0.48156474944356004, "face": 0.1343386161861531, "dir": 0.37230302037860064}, "wait": 4}
+ep 6 step 0/8512 loss 0.0509 5s
+ep 6 step 500/8512 loss 0.0630 87s
+ep 6 step 1000/8512 loss 0.0627 173s
+ep 6 step 1500/8512 loss 0.0623 262s
+ep 6 step 2000/8512 loss 0.0621 347s
+ep 6 step 2500/8512 loss 0.0623 432s
+ep 6 step 3000/8512 loss 0.0624 516s
+ep 6 step 3500/8512 loss 0.0624 600s
+ep 6 step 4000/8512 loss 0.0624 684s
+ep 6 step 4500/8512 loss 0.0624 767s
+ep 6 step 5000/8512 loss 0.0623 849s
+ep 6 step 5500/8512 loss 0.0623 933s
+ep 6 step 6000/8512 loss 0.0622 1017s
+ep 6 step 6500/8512 loss 0.0623 1096s
+ep 6 step 7000/8512 loss 0.0623 1182s
+ep 6 step 7500/8512 loss 0.0622 1267s
+ep 6 step 8000/8512 loss 0.0621 1352s
+ep 6 step 8500/8512 loss 0.0621 1435s
+EPOCH {"loss": 0.09026803932672477, "samples": 43179, "E1_mean": 9.642804077848412, "E1_std": 9.457955719307115, "E2_mean": 6.746377821555317, "E2_std": 7.9366026093928825, "scored_samples": 14123, "invalid": 828, "true_speakers": 14973, "samples_with_speaker": 14951, "face_loss": 0.39097290017269737, "sel_loss": 0.48124093949942215, "epoch": 6, "train_loss": 0.062060179625986533, "minutes": 26.0, "train_parts": {"map": 0.062060179625986533, "state": 0.4636356550661644, "face": 0.11359219067976373, "dir": 0.3573862002678284}, "wait": 5}
+ep 7 step 0/8512 loss 0.0613 3s
+ep 7 step 500/8512 loss 0.0588 87s
+ep 7 step 1000/8512 loss 0.0590 170s
+ep 7 step 1500/8512 loss 0.0588 254s
+ep 7 step 2000/8512 loss 0.0589 336s
+ep 7 step 2500/8512 loss 0.0589 417s
+ep 7 step 3000/8512 loss 0.0590 498s
+ep 7 step 3500/8512 loss 0.0589 582s
+ep 7 step 4000/8512 loss 0.0590 660s
+ep 7 step 4500/8512 loss 0.0591 740s
+ep 7 step 5000/8512 loss 0.0591 824s
+ep 7 step 5500/8512 loss 0.0591 908s
+ep 7 step 6000/8512 loss 0.0592 991s
+ep 7 step 6500/8512 loss 0.0591 1073s
+ep 7 step 7000/8512 loss 0.0591 1156s
+ep 7 step 7500/8512 loss 0.0590 1239s
+ep 7 step 8000/8512 loss 0.0590 1322s
+ep 7 step 8500/8512 loss 0.0590 1403s
+EPOCH {"loss": 0.08846592484122932, "samples": 43179, "E1_mean": 9.10411310134057, "E1_std": 9.44795595295433, "E2_mean": 6.465512338518987, "E2_std": 7.944160778501371, "scored_samples": 14062, "invalid": 889, "true_speakers": 14973, "samples_with_speaker": 14951, "face_loss": 0.38906820725654817, "sel_loss": 0.4775341320977775, "epoch": 7, "train_loss": 0.05899224740443893, "minutes": 25.4, "train_parts": {"map": 0.05899224740443893, "state": 0.44917917245108957, "face": 0.09554436467167482, "dir": 0.34636449211338066}, "wait": 6}
+ep 8 step 0/8512 loss 0.0393 3s
+ep 8 step 500/8512 loss 0.0561 89s
+ep 8 step 1000/8512 loss 0.0560 171s
+ep 8 step 1500/8512 loss 0.0562 251s
+ep 8 step 2000/8512 loss 0.0561 329s
+ep 8 step 2500/8512 loss 0.0560 413s
+ep 8 step 3000/8512 loss 0.0560 498s
+ep 8 step 3500/8512 loss 0.0562 580s
+ep 8 step 4000/8512 loss 0.0562 662s
+ep 8 step 4500/8512 loss 0.0563 745s
+ep 8 step 5000/8512 loss 0.0564 829s
+ep 8 step 5500/8512 loss 0.0563 912s
+ep 8 step 6000/8512 loss 0.0563 996s
+ep 8 step 6500/8512 loss 0.0563 1076s
+ep 8 step 7000/8512 loss 0.0563 1157s
+ep 8 step 7500/8512 loss 0.0563 1236s
+ep 8 step 8000/8512 loss 0.0563 1318s
+ep 8 step 8500/8512 loss 0.0563 1398s
+EPOCH {"loss": 0.08889106058170787, "samples": 43179, "E1_mean": 9.41809210233425, "E1_std": 10.183198463892197, "E2_mean": 6.870085746048624, "E2_std": 8.637819735420253, "scored_samples": 14216, "invalid": 735, "true_speakers": 14973, "samples_with_speaker": 14951, "face_loss": 0.4587722117212725, "sel_loss": 0.5476632723029804, "epoch": 8, "train_loss": 0.0562488529928696, "minutes": 25.2, "train_parts": {"map": 0.0562488529928696, "state": 0.43606279997947756, "face": 0.08067142409306063, "dir": 0.3369224985333409}, "wait": 7}
+ep 9 step 0/8512 loss 0.0599 6s
+ep 9 step 500/8512 loss 0.0536 89s
+ep 9 step 1000/8512 loss 0.0536 173s
+ep 9 step 1500/8512 loss 0.0535 260s
+ep 9 step 2000/8512 loss 0.0537 344s
+ep 9 step 2500/8512 loss 0.0536 428s
+ep 9 step 3000/8512 loss 0.0536 514s
+ep 9 step 3500/8512 loss 0.0536 600s
+ep 9 step 4000/8512 loss 0.0537 685s
+ep 9 step 4500/8512 loss 0.0536 769s
+ep 9 step 5000/8512 loss 0.0536 856s
+ep 9 step 5500/8512 loss 0.0537 939s
+ep 9 step 6000/8512 loss 0.0537 1022s
+ep 9 step 6500/8512 loss 0.0537 1099s
+ep 9 step 7000/8512 loss 0.0537 1169s
+ep 9 step 7500/8512 loss 0.0538 1240s
+ep 9 step 8000/8512 loss 0.0538 1312s
+ep 9 step 8500/8512 loss 0.0538 1382s
+EPOCH {"loss": 0.0891406170982606, "samples": 43179, "E1_mean": 9.01657735744684, "E1_std": 10.923361746746503, "E2_mean": 6.573957643041916, "E2_std": 8.977080786392756, "scored_samples": 14093, "invalid": 858, "true_speakers": 14973, "samples_with_speaker": 14951, "face_loss": 0.4592082169839652, "sel_loss": 0.5483488340822258, "epoch": 9, "train_loss": 0.05383861984095159, "minutes": 24.8, "train_parts": {"map": 0.05383861984095159, "state": 0.4250618316306418, "face": 0.06850997388480079, "dir": 0.32500721714582087}, "wait": 8}
+ep 10 step 0/8512 loss 0.0315 2s
+ep 10 step 500/8512 loss 0.0502 77s
+ep 10 step 1000/8512 loss 0.0514 151s
+ep 10 step 1500/8512 loss 0.0514 225s
+ep 10 step 2000/8512 loss 0.0517 294s
+ep 10 step 2500/8512 loss 0.0516 355s
+ep 10 step 3000/8512 loss 0.0518 408s
+ep 10 step 3500/8512 loss 0.0519 461s
+ep 10 step 4000/8512 loss 0.0519 517s
+ep 10 step 4500/8512 loss 0.0521 572s
+ep 10 step 5000/8512 loss 0.0520 627s
+ep 10 step 5500/8512 loss 0.0521 681s
+ep 10 step 6000/8512 loss 0.0521 738s
+ep 10 step 6500/8512 loss 0.0520 796s
+ep 10 step 7000/8512 loss 0.0520 853s
+ep 10 step 7500/8512 loss 0.0521 910s
+ep 10 step 8000/8512 loss 0.0521 967s
+ep 10 step 8500/8512 loss 0.0521 1023s
+EPOCH {"loss": 0.08980832882222925, "samples": 43179, "E1_mean": 9.065967192907923, "E1_std": 10.516606697157552, "E2_mean": 6.489279244738361, "E2_std": 8.51129354695444, "scored_samples": 14117, "invalid": 834, "true_speakers": 14973, "samples_with_speaker": 14951, "face_loss": 0.48070923114902486, "sel_loss": 0.5705175599712541, "epoch": 10, "train_loss": 0.05206961567478444, "minutes": 18.5, "train_parts": {"map": 0.05206961567478444, "state": 0.41591323935462166, "face": 0.05833725038319315, "dir": 0.316713868737536}, "wait": 9}
+ep 11 step 0/8512 loss 0.0471 2s
+ep 11 step 500/8512 loss 0.0494 61s
+ep 11 step 1000/8512 loss 0.0500 118s
+ep 11 step 1500/8512 loss 0.0501 173s
+ep 11 step 2000/8512 loss 0.0502 229s
+ep 11 step 2500/8512 loss 0.0503 286s
+ep 11 step 3000/8512 loss 0.0504 342s
+ep 11 step 3500/8512 loss 0.0505 397s
+ep 11 step 4000/8512 loss 0.0506 451s
+ep 11 step 4500/8512 loss 0.0507 505s
+ep 11 step 5000/8512 loss 0.0506 559s
+ep 11 step 5500/8512 loss 0.0507 616s
+ep 11 step 6000/8512 loss 0.0507 671s
+ep 11 step 6500/8512 loss 0.0507 725s
+ep 11 step 7000/8512 loss 0.0507 779s
+ep 11 step 7500/8512 loss 0.0506 832s
+ep 11 step 8000/8512 loss 0.0507 886s
+ep 11 step 8500/8512 loss 0.0506 941s
+EPOCH {"loss": 0.09238202204449103, "samples": 43179, "E1_mean": 8.567381187004257, "E1_std": 10.093344226960165, "E2_mean": 6.448400809717384, "E2_std": 8.214027399314784, "scored_samples": 13922, "invalid": 1029, "true_speakers": 14973, "samples_with_speaker": 14951, "face_loss": 0.5336143678523574, "sel_loss": 0.6259963898968484, "epoch": 11, "train_loss": 0.05064294895092069, "minutes": 17.1, "train_parts": {"map": 0.05064294895092069, "state": 0.4091323540005872, "face": 0.05080794829736288, "dir": 0.30966287456635094}, "wait": 10}
+EARLY_STOP 11
+TEST {"loss": 0.08849872138567041, "samples": 104783, "E1_mean": 15.566527413607515, "E1_std": 10.34455174984615, "E2_mean": 8.60045816549417, "E2_std": 8.18579573271891, "scored_samples": 26318, "invalid": 532, "true_speakers": 26918, "samples_with_speaker": 26844, "face_loss": 0.2604034868037822, "sel_loss": 0.3489022081894526, "face_AP_map": 0.8117858841148039, "invalid_rate": 0.019763726874210564, "false_alarm_rate": 0.23093701484494283, "samples_without_speaker": 77939, "face_AP": 0.8782960957186274, "E1_px": 117.61376268059011, "E2_px": 64.9812394726226, "breakdown": {"fa_faces": 0.4191, "fa_nofaces": 0.0, "fa_wearer": 0.1839, "fa_outside": 0.4263, "fa_nobody": 0.5713}, "breakdown_n": {"fa_faces": 42946, "fa_nofaces": 34993, "fa_wearer": 15423, "fa_outside": 3875, "fa_nobody": 23648}, "state_acc": 0.73, "gated": {"fa_faces": 0.1521, "fa_wearer": 0.0369, "fa_outside": 0.1786, "fa_nobody": 0.223, "miss": 0.1159, "face_AP": 0.8770593426314909}, "direction": {"all": {"n": 24183, "bin_acc": 0.8199, "bin_pm1": 0.9621, "mae_ms": 0.0452, "lr_acc": 0.9655, "ref_gcc_mae_ms": 0.0576, "ref_gcc_lr_acc": 0.6584}, "outside": {"n": 8251, "bin_acc": 0.7245, "bin_pm1": 0.9141, "mae_ms": 0.0658, "lr_acc": 0.9517, "ref_gcc_mae_ms": 0.1056, "ref_gcc_lr_acc": 0.5997}, "visible": {"n": 15932, "bin_acc": 0.8693, "bin_pm1": 0.9869, "mae_ms": 0.0345, "lr_acc": 0.9777, "ref_gcc_mae_ms": 0.0328, "ref_gcc_lr_acc": 0.7101}}, "ckpt": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_runs/X3_s3/ckpt/best_ep01.pt"}

@@ -1,0 +1,46 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+{"params_M": 7.37, "train_samples": 72306, "val_samples": 17539, "device": "npu:6", "start_epoch": 0}
+ep 0 step 0/1130 loss 0.7326 15s
+ep 0 step 500/1130 loss 0.3913 77s
+ep 0 step 1000/1130 loss 0.3569 140s
+EPOCH {"loss": 0.36468196152260995, "samples": 17539, "E1_mean": 39.95738935571981, "E1_std": 17.205993745959145, "E2_mean": 10.868369959750593, "E2_std": 9.435854960040377, "scored_samples": 11551, "invalid": 162, "true_speakers": 13328, "samples_with_speaker": 11712, "face_loss": 0.38402688605982205, "sel_loss": 0.748708847582432, "epoch": 0, "train_loss": 0.3517929808571108, "minutes": 3.2, "train_parts": {"map": 0.3517929808571108, "state": 0.4794929190966063, "face": 0.3844018594059902, "dir": 1.6970036341943335}, "wait": 0}
+ep 1 step 0/1130 loss 0.2994 2s
+ep 1 step 500/1130 loss 0.2989 66s
+ep 1 step 1000/1130 loss 0.2937 129s
+EPOCH {"loss": 0.33922431368574707, "samples": 17539, "E1_mean": 38.018290711719246, "E1_std": 19.178394822515024, "E2_mean": 11.20449714144727, "E2_std": 12.709530992004016, "scored_samples": 11389, "invalid": 327, "true_speakers": 13328, "samples_with_speaker": 11712, "face_loss": 0.35664162986382797, "sel_loss": 0.6958659435495751, "epoch": 1, "train_loss": 0.29272323200865097, "minutes": 3.0, "train_parts": {"map": 0.29272323200865097, "state": 0.3602349712150086, "face": 0.3175614512779833, "dir": 1.4709678614673398}, "wait": 0}
+ep 2 step 0/1130 loss 0.2788 2s
+ep 2 step 500/1130 loss 0.2736 64s
+ep 2 step 1000/1130 loss 0.2699 126s
+EPOCH {"loss": 0.30241320134602573, "samples": 17539, "E1_mean": 40.29459456567703, "E1_std": 18.692763122587, "E2_mean": 8.227698335478186, "E2_std": 8.603668552266177, "scored_samples": 11626, "invalid": 88, "true_speakers": 13328, "samples_with_speaker": 11712, "face_loss": 0.3338470586747453, "sel_loss": 0.636260260020771, "epoch": 2, "train_loss": 0.26935357439230445, "minutes": 3.0, "train_parts": {"map": 0.26935357439230445, "state": 0.3366892018009181, "face": 0.29570112490896017, "dir": 1.3195875697593202}, "wait": 0}
+ep 3 step 0/1130 loss 0.2381 2s
+ep 3 step 500/1130 loss 0.2514 65s
+ep 3 step 1000/1130 loss 0.2455 126s
+EPOCH {"loss": 0.2711937659903762, "samples": 17539, "E1_mean": 33.39071066537616, "E1_std": 19.399549020522922, "E2_mean": 7.9162755789808505, "E2_std": 8.8133041010541, "scored_samples": 11555, "invalid": 160, "true_speakers": 13328, "samples_with_speaker": 11712, "face_loss": 0.30763244815308827, "sel_loss": 0.5788262141434645, "epoch": 3, "train_loss": 0.24420195019245478, "minutes": 2.9, "train_parts": {"map": 0.24420195019245478, "state": 0.3220376875719859, "face": 0.27359548179195803, "dir": 1.1465959136302655}, "wait": 0}
+ep 4 step 0/1130 loss 0.1993 2s
+ep 4 step 500/1130 loss 0.2237 63s
+ep 4 step 1000/1130 loss 0.2208 123s
+EPOCH {"loss": 0.24503188444975538, "samples": 17539, "E1_mean": 30.161720422591692, "E1_std": 17.46694068917529, "E2_mean": 7.372286841499872, "E2_std": 7.915497555371693, "scored_samples": 11625, "invalid": 88, "true_speakers": 13328, "samples_with_speaker": 11712, "face_loss": 0.2547449983124981, "sel_loss": 0.49977688276225346, "epoch": 4, "train_loss": 0.2196881186252207, "minutes": 2.9, "train_parts": {"map": 0.2196881186252207, "state": 0.3086418943670852, "face": 0.2451074263528416, "dir": 0.9971183120497094}, "wait": 0}
+ep 5 step 0/1130 loss 0.1965 2s
+ep 5 step 500/1130 loss 0.2036 62s
+ep 5 step 1000/1130 loss 0.2008 122s
+EPOCH {"loss": 0.2258163757583585, "samples": 17539, "E1_mean": 29.195928709622088, "E1_std": 17.69364542886881, "E2_mean": 6.731974618719374, "E2_std": 7.163133143199631, "scored_samples": 11632, "invalid": 80, "true_speakers": 13328, "samples_with_speaker": 11712, "face_loss": 0.23689693884289084, "sel_loss": 0.4627133146012493, "epoch": 5, "train_loss": 0.1996358865628588, "minutes": 2.9, "train_parts": {"map": 0.1996358865628588, "state": 0.29819447853336184, "face": 0.2199617595529898, "dir": 0.8970219808551637}, "wait": 0}
+ep 6 step 0/1130 loss 0.1539 2s
+ep 6 step 500/1130 loss 0.1862 61s
+ep 6 step 1000/1130 loss 0.1839 120s
+EPOCH {"loss": 0.20871893693772897, "samples": 17539, "E1_mean": 24.757238231199022, "E1_std": 16.721230855474133, "E2_mean": 7.259712261478847, "E2_std": 8.957759384659978, "scored_samples": 11641, "invalid": 71, "true_speakers": 13328, "samples_with_speaker": 11712, "face_loss": 0.20924914620365995, "sel_loss": 0.4179680831413889, "epoch": 6, "train_loss": 0.18321026996158515, "minutes": 2.8, "train_parts": {"map": 0.18321026996158515, "state": 0.2881088652955484, "face": 0.20072207676438783, "dir": 0.820118771108345}, "wait": 0}
+ep 7 step 0/1130 loss 0.1529 2s
+ep 7 step 500/1130 loss 0.1717 59s
+ep 7 step 1000/1130 loss 0.1706 117s
+EPOCH {"loss": 0.19384656412461865, "samples": 17539, "E1_mean": 24.496138343165335, "E1_std": 16.615124823268395, "E2_mean": 6.650874029217253, "E2_std": 7.137558242739519, "scored_samples": 11654, "invalid": 58, "true_speakers": 13328, "samples_with_speaker": 11712, "face_loss": 0.19659511828321954, "sel_loss": 0.39044168240783816, "epoch": 7, "train_loss": 0.1699977189094711, "minutes": 2.8, "train_parts": {"map": 0.1699977189094711, "state": 0.2772079815307689, "face": 0.1844563663254779, "dir": 0.7577210674327963}, "wait": 0}
+ep 8 step 0/1130 loss 0.1789 2s
+ep 8 step 500/1130 loss 0.1619 59s
+ep 8 step 1000/1130 loss 0.1606 116s
+EPOCH {"loss": 0.18442976855553367, "samples": 17539, "E1_mean": 26.016550296008454, "E1_std": 17.135590910226938, "E2_mean": 6.005305158404822, "E2_std": 5.637673761324529, "scored_samples": 11668, "invalid": 44, "true_speakers": 13328, "samples_with_speaker": 11712, "face_loss": 0.17781149949877392, "sel_loss": 0.36224126805430756, "epoch": 8, "train_loss": 0.1601664803154923, "minutes": 2.7, "train_parts": {"map": 0.1601664803154923, "state": 0.2663416055798039, "face": 0.1719225793813131, "dir": 0.7069307444544249}, "wait": 0}
+TEST {"loss": 0.22082010294093338, "samples": 23025, "E1_mean": 26.323145094738596, "E1_std": 15.564216940426485, "E2_mean": 8.485925268252855, "E2_std": 7.893189480935753, "scored_samples": 12755, "invalid": 230, "true_speakers": 14038, "samples_with_speaker": 12984, "face_loss": 0.2335225925005944, "sel_loss": 0.4543426954415278, "face_AP_map": 0.8329202205268146, "invalid_rate": 0.01638410029918792, "false_alarm_rate": 0.389104670849517, "samples_without_speaker": 10041, "face_AP": 0.9256898064839922, "E1_px": 198.88598516024717, "E2_px": 64.11587980457712, "breakdown": {"fa_faces": 0.3999, "fa_nofaces": 0.0596, "fa_wearer": 0.2859, "fa_outside": 0.8095, "fa_nobody": 0.4507}, "breakdown_n": {"fa_faces": 9722, "fa_nofaces": 319, "fa_wearer": 4323, "fa_outside": 609, "fa_nobody": 4790}, "state_acc": 0.8796, "gated": {"fa_faces": 0.1407, "fa_wearer": 0.1117, "fa_outside": 0.3432, "fa_nobody": 0.1411, "miss": 0.0663, "face_AP": 0.9224358943453}, "direction": {"all": {"n": 8969, "bin_acc": 0.5122, "bin_pm1": 0.8611, "mae_ms": 0.0932, "lr_acc": 0.8719, "ref_gcc_mae_ms": 0.247, "ref_gcc_lr_acc": 0.1347}, "outside": {"n": 355, "bin_acc": 0.5408, "bin_pm1": 0.6423, "mae_ms": 0.4238, "lr_acc": 0.7029, "ref_gcc_mae_ms": 0.6828, "ref_gcc_lr_acc": 0.2657}, "visible": {"n": 8614, "bin_acc": 0.511, "bin_pm1": 0.8701, "mae_ms": 0.0795, "lr_acc": 0.8804, "ref_gcc_mae_ms": 0.2291, "ref_gcc_lr_acc": 0.1281}}, "ckpt": "/home/ma-user/modelarts/user-job-dir/ego_asd/ec/runs9/EC9_W3_s2/ckpt/best_ep08.pt"}

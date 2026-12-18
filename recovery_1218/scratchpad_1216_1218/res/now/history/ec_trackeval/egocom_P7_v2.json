@@ -1,0 +1,164 @@
+{
+ "gt": "/home/ma-user/modelarts/user-job-dir/ego_asd/ec/trackgt/egocom_test_gt.json",
+ "pred": "/home/ma-user/modelarts/user-job-dir/ego_asd/ident/tracks/P7_egocom_v2_egocom_tracks.json",
+ "results": {
+  "20": {
+   "all": {
+    "HOTA": 31.32,
+    "DetA": 31.21,
+    "AssA": 31.44,
+    "LocA_deg": 0.05,
+    "TP": 19965,
+    "FN": 25716,
+    "FP": 18295,
+    "gt": 45681,
+    "recall": 43.71,
+    "precision": 52.18,
+    "IDF1": 42.16
+   },
+   "visible": {
+    "HOTA": 34.2,
+    "DetA": 37.2,
+    "AssA": 31.44,
+    "LocA_deg": 0.05,
+    "TP": 19965,
+    "FN": 25716,
+    "FP": 7986,
+    "gt": 45681,
+    "recall": 43.71,
+    "precision": 71.43
+   },
+   "offscreen": {
+    "HOTA": 0.0,
+    "DetA": 0.0,
+    "AssA": 0.0,
+    "LocA_deg": NaN,
+    "TP": 0,
+    "FN": 0,
+    "FP": 10309,
+    "gt": 0,
+    "recall": 0.0,
+    "precision": 0.0
+   },
+   "on_and_off": {
+    "HOTA": 0.0,
+    "DetA": 0.0,
+    "AssA": 0.0,
+    "LocA_deg": NaN,
+    "TP": 0,
+    "FN": 0,
+    "FP": 0,
+    "gt": 0,
+    "recall": 0.0,
+    "precision": 0.0
+   },
+   "multi": {
+    "HOTA": 19.77,
+    "DetA": 16.23,
+    "AssA": 24.09,
+    "LocA_deg": 0.11,
+    "TP": 25,
+    "FN": 129,
+    "FP": 0,
+    "gt": 154,
+    "recall": 16.23,
+    "precision": 100.0
+   },
+   "reentry": {
+    "HOTA": 0.0,
+    "DetA": 0.0,
+    "AssA": 0.0,
+    "LocA_deg": NaN,
+    "TP": 0,
+    "FN": 0,
+    "FP": 0,
+    "gt": 0,
+    "recall": 0.0,
+    "precision": 0.0,
+    "n_ids": 0
+   },
+   "n_gt_ids": 52,
+   "n_pred_ids": 74,
+   "thr_deg": 20.0
+  },
+  "10": {
+   "all": {
+    "HOTA": 31.31,
+    "DetA": 31.13,
+    "AssA": 31.5,
+    "LocA_deg": 0.02,
+    "TP": 19926,
+    "FN": 25755,
+    "FP": 18334,
+    "gt": 45681,
+    "recall": 43.62,
+    "precision": 52.08,
+    "IDF1": 42.16
+   },
+   "visible": {
+    "HOTA": 34.2,
+    "DetA": 37.12,
+    "AssA": 31.5,
+    "LocA_deg": 0.02,
+    "TP": 19926,
+    "FN": 25755,
+    "FP": 7992,
+    "gt": 45681,
+    "recall": 43.62,
+    "precision": 71.37
+   },
+   "offscreen": {
+    "HOTA": 0.0,
+    "DetA": 0.0,
+    "AssA": 0.0,
+    "LocA_deg": NaN,
+    "TP": 0,
+    "FN": 0,
+    "FP": 10342,
+    "gt": 0,
+    "recall": 0.0,
+    "precision": 0.0
+   },
+   "on_and_off": {
+    "HOTA": 0.0,
+    "DetA": 0.0,
+    "AssA": 0.0,
+    "LocA_deg": NaN,
+    "TP": 0,
+    "FN": 0,
+    "FP": 0,
+    "gt": 0,
+    "recall": 0.0,
+    "precision": 0.0
+   },
+   "multi": {
+    "HOTA": 19.77,
+    "DetA": 16.23,
+    "AssA": 24.09,
+    "LocA_deg": 0.11,
+    "TP": 25,
+    "FN": 129,
+    "FP": 0,
+    "gt": 154,
+    "recall": 16.23,
+    "precision": 100.0
+   },
+   "reentry": {
+    "HOTA": 0.0,
+    "DetA": 0.0,
+    "AssA": 0.0,
+    "LocA_deg": NaN,
+    "TP": 0,
+    "FN": 0,
+    "FP": 0,
+    "gt": 0,
+    "recall": 0.0,
+    "precision": 0.0,
+    "n_ids": 0
+   },
+   "n_gt_ids": 52,
+   "n_pred_ids": 74,
+   "thr_deg": 10.0
+  }
+ }
+}

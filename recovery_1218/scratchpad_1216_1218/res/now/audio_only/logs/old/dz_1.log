@@ -1,0 +1,45 @@
+/home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/DiariZen/pyannote-audio/pyannote/audio/pipelines/speaker_verification.py:43: UserWarning: Module 'speechbrain.pretrained' was deprecated, redirecting to 'speechbrain.inference'. Please update your script. This is a change from SpeechBrain 1.0. See: https://github.com/speechbrain/speechbrain/releases/tag/v1.0.0
+  from speechbrain.pretrained import (
+Loaded configuration: {'model': {'path': 'diarizen.models.eend.model_wavlm_conformer.Model', 'args': {'wavlm_src': 'wavlm_large_s80_md', 'wavlm_layer_num': 25, 'wavlm_feat_dim': 1024, 'attention_in': 256, 'ffn_hidden': 1024, 'num_head': 4, 'num_layer': 4, 'dropout': 0.1, 'max_speakers_per_chunk': 4, 'max_speakers_per_frame': 4, 'chunk_size': 16, 'use_posi': False, 'output_activate_function': False, 'selected_channel': 0}}, 'inference': {'args': {'seg_duration': 16, 'segmentation_step': 0.1, 'batch_size': 32, 'apply_median_filtering': True}}, 'clustering': {'args': {'method': 'VBxClustering', 'min_speakers': 1, 'max_speakers': 20, 'ahc_criterion': 'distance', 'ahc_threshold': 0.6, 'Fa': 0.07, 'Fb': 0.8, 'lda_dim': 128, 'max_iters': 20}}}
+self.embedding: /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/hf/hub/models--pyannote--wespeaker-voxceleb-resnet34-LM/snapshots/837717ddb9ff5507820346191109dc79c958d614/pytorch_model.bin
+Extracting segmentations.
+Traceback (most recent call last):
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/diarize.py", line 16, in <module>
+    res = pipe(f)
+          ^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/DiariZen/diarizen/pipelines/inference.py", line 129, in __call__
+    segmentations = self.get_segmentations({"waveform": waveform, "sample_rate": sample_rate}, soft=False)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/DiariZen/pyannote-audio/pyannote/audio/pipelines/speaker_diarization.py", line 225, in get_segmentations
+    segmentations: SlidingWindowFeature = self._segmentation(file, hook=hook, soft=soft)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/DiariZen/pyannote-audio/pyannote/audio/core/inference.py", line 442, in __call__
+    return self.slide(waveform, sample_rate, hook=hook, soft=soft)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/DiariZen/pyannote-audio/pyannote/audio/core/inference.py", line 319, in slide
+    batch_outputs: Union[np.ndarray, Tuple[np.ndarray]] = self.infer(batch, soft=soft)
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/DiariZen/pyannote-audio/pyannote/audio/core/inference.py", line 223, in infer
+    raise exception
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/DiariZen/pyannote-audio/pyannote/audio/core/inference.py", line 215, in infer
+    outputs = self.model(chunks.to(self.device))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1518, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1527, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/DiariZen/diarizen/models/eend/model_wavlm_conformer.py", line 253, in forward
+    wavlm_feat = self.weight_sum(wavlm_feat)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1518, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1527, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages/torch/nn/modules/linear.py", line 114, in forward
+    return F.linear(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: could not create a primitive descriptor for a matmul primitive

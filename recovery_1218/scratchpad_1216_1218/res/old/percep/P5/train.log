@@ -1,0 +1,159 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+{"params_M": 4.25, "train": {"egocom": 544708, "easycom9": 72306, "ego4d": 386937}, "val": {"egocom": 43179, "ego4d": 41241}, "start_epoch": 0, "args": {"mode": "train", "device": "npu:0", "out": "/home/ma-user/modelarts/user-job-dir/ego_asd/percep/P5", "srcs": "egocom,easycom9,ego4d", "test_srcs": "", "speech": 1, "cfg": 0, "chdrop": 0.0, "lam_cand": 1.0, "lam_dir": 0.1, "dir_mode": "bins", "bs": 64, "lr": 5e-05, "wd": 1e-05, "epochs": 50, "patience": 10, "min_delta": 0.001, "seed": 1234, "workers": 16, "smoke": 0, "resume": false, "test_degraded": 1, "ck": "", "splits": "train,val,test", "src_w": "", "lags": 48}}
+ep 0 step 0/15687 loss 1.7534 14s
+ep 0 step 2000/15687 loss 0.8338 182s
+ep 0 step 4000/15687 loss 0.7791 350s
+ep 0 step 6000/15687 loss 0.7399 521s
+ep 0 step 8000/15687 loss 0.7133 688s
+ep 0 step 10000/15687 loss 0.6924 863s
+ep 0 step 12000/15687 loss 0.6759 1036s
+ep 0 step 14000/15687 loss 0.6628 1215s
+EPOCH {"loss": 0.47430010556318536, "epoch": 0, "train_loss": 0.653027027717173, "train_parts": {"face": 0.327805729191644, "cand": 0.23163350481678374, "dir": 0.9358779260019022}, "minutes": 25.9, "val": {"egocom": {"face_loss": 0.19474525332385986, "cand_loss": 0.12064745199242324, "samples": 43179, "faces": 45186, "sel_loss": 0.3153927053162831, "loss": 0.3153927053162831, "face_AP": 0.9413663146775314, "wearer_AP": 0.9457615055908821, "off_AP": 0.8489999656317838}, "ego4d": {"face_loss": 0.3573589305909655, "cand_loss": 0.27584857521912215, "samples": 41241, "faces": 77493, "sel_loss": 0.6332075058100877, "loss": 0.6332075058100877, "face_AP": 0.6237583552014384, "wearer_AP": 0.9292202654880446, "off_AP": 0.6314745770101289}}, "wait": 0}
+ep 1 step 0/15687 loss 0.6464 1s
+ep 1 step 2000/15687 loss 0.5550 181s
+ep 1 step 4000/15687 loss 0.5516 352s
+ep 1 step 6000/15687 loss 0.5480 531s
+ep 1 step 8000/15687 loss 0.5451 705s
+ep 1 step 10000/15687 loss 0.5426 884s
+ep 1 step 12000/15687 loss 0.5403 1064s
+ep 1 step 14000/15687 loss 0.5378 1240s
+EPOCH {"loss": 0.45422721852670456, "epoch": 1, "train_loss": 0.5355642145082489, "train_parts": {"face": 0.28000383202234486, "cand": 0.1986794515843782, "dir": 0.5688093067513582}, "minutes": 26.5, "val": {"egocom": {"face_loss": 0.18267750447723954, "cand_loss": 0.115240095908097, "samples": 43179, "faces": 45186, "sel_loss": 0.29791760038533655, "loss": 0.29791760038533655, "face_AP": 0.9477290818372975, "wearer_AP": 0.9491314356239383, "off_AP": 0.8611539246100722}, "ego4d": {"face_loss": 0.3465006958696608, "cand_loss": 0.2640361407984117, "samples": 41241, "faces": 77493, "sel_loss": 0.6105368366680726, "loss": 0.6105368366680726, "face_AP": 0.6449995716053138, "wearer_AP": 0.9383932321922431, "off_AP": 0.6647209192685308}}, "wait": 0}
+ep 2 step 0/15687 loss 0.4338 1s
+ep 2 step 2000/15687 loss 0.5097 177s
+ep 2 step 4000/15687 loss 0.5075 348s
+ep 2 step 6000/15687 loss 0.5071 524s
+ep 2 step 8000/15687 loss 0.5062 703s
+ep 2 step 10000/15687 loss 0.5052 880s
+ep 2 step 12000/15687 loss 0.5035 1059s
+ep 2 step 14000/15687 loss 0.5018 1235s
+EPOCH {"loss": 0.45051840084633693, "epoch": 2, "train_loss": 0.5009043444961883, "train_parts": {"face": 0.2625439479940693, "cand": 0.18838546642746667, "dir": 0.49974929766402065}, "minutes": 26.4, "val": {"egocom": {"face_loss": 0.1845711861222029, "cand_loss": 0.1134421857555191, "samples": 43179, "faces": 45186, "sel_loss": 0.29801337187772203, "loss": 0.29801337187772203, "face_AP": 0.9474464999138447, "wearer_AP": 0.9502035858804591, "off_AP": 0.8745687410649782}, "ego4d": {"face_loss": 0.34624074839630214, "cand_loss": 0.2567826814186497, "samples": 41241, "faces": 77493, "sel_loss": 0.6030234298149518, "loss": 0.6030234298149518, "face_AP": 0.6565575642619041, "wearer_AP": 0.9411467686687496, "off_AP": 0.6733890282227902}}, "wait": 0}
+ep 3 step 0/15687 loss 0.3846 2s
+ep 3 step 2000/15687 loss 0.4819 175s
+ep 3 step 4000/15687 loss 0.4803 358s
+ep 3 step 6000/15687 loss 0.4808 531s
+ep 3 step 8000/15687 loss 0.4797 708s
+ep 3 step 10000/15687 loss 0.4798 885s
+ep 3 step 12000/15687 loss 0.4791 1062s
+ep 3 step 14000/15687 loss 0.4781 1242s
+EPOCH {"loss": 0.44954653654015564, "epoch": 3, "train_loss": 0.477581156649729, "train_parts": {"face": 0.2501722875414533, "cand": 0.18146540631119903, "dir": 0.45943462443282984}, "minutes": 26.3, "val": {"egocom": {"face_loss": 0.18418773741081143, "cand_loss": 0.11521605735237435, "samples": 43179, "faces": 45186, "sel_loss": 0.2994037947631858, "loss": 0.2994037947631858, "face_AP": 0.948920228948729, "wearer_AP": 0.9490507115060739, "off_AP": 0.8721046082693473}, "ego4d": {"face_loss": 0.3409225451561381, "cand_loss": 0.25876673316098736, "samples": 41241, "faces": 77493, "sel_loss": 0.5996892783171255, "loss": 0.5996892783171255, "face_AP": 0.6675189782511698, "wearer_AP": 0.943485290358931, "off_AP": 0.6831557535921098}}, "wait": 1}
+ep 4 step 0/15687 loss 0.4067 1s
+ep 4 step 2000/15687 loss 0.4624 178s
+ep 4 step 4000/15687 loss 0.4618 356s
+ep 4 step 6000/15687 loss 0.4613 535s
+ep 4 step 8000/15687 loss 0.4614 710s
+ep 4 step 10000/15687 loss 0.4607 887s
+ep 4 step 12000/15687 loss 0.4599 1061s
+ep 4 step 14000/15687 loss 0.4594 1238s
+EPOCH {"loss": 0.4489856190716801, "epoch": 4, "train_loss": 0.45913351945473424, "train_parts": {"face": 0.23928056937281303, "cand": 0.17652675451141017, "dir": 0.4332619515796027}, "minutes": 26.3, "val": {"egocom": {"face_loss": 0.18514027725520177, "cand_loss": 0.11290884932145535, "samples": 43179, "faces": 45186, "sel_loss": 0.2980491265766571, "loss": 0.2980491265766571, "face_AP": 0.9497751551865602, "wearer_AP": 0.9505233128645785, "off_AP": 0.8761947421521327}, "ego4d": {"face_loss": 0.342130809678288, "cand_loss": 0.25779130188841504, "samples": 41241, "faces": 77493, "sel_loss": 0.599922111566703, "loss": 0.599922111566703, "face_AP": 0.6798453729121506, "wearer_AP": 0.9429640657979523, "off_AP": 0.6975025260170292}}, "wait": 2}
+ep 5 step 0/15687 loss 0.3134 2s
+ep 5 step 2000/15687 loss 0.4444 182s
+ep 5 step 4000/15687 loss 0.4447 352s
+ep 5 step 6000/15687 loss 0.4456 530s
+ep 5 step 8000/15687 loss 0.4451 705s
+ep 5 step 10000/15687 loss 0.4449 883s
+ep 5 step 12000/15687 loss 0.4441 1061s
+ep 5 step 14000/15687 loss 0.4437 1236s
+EPOCH {"loss": 0.4452929427798027, "epoch": 5, "train_loss": 0.4432194604748135, "train_parts": {"face": 0.22954886681018838, "cand": 0.17225334119703767, "dir": 0.4141725231223374}, "minutes": 26.3, "val": {"egocom": {"face_loss": 0.1869960518110785, "cand_loss": 0.11341928172181981, "samples": 43179, "faces": 45186, "sel_loss": 0.3004153335328983, "loss": 0.3004153335328983, "face_AP": 0.9481960160297206, "wearer_AP": 0.9493240851636011, "off_AP": 0.876737697909788}, "ego4d": {"face_loss": 0.3403760641397761, "cand_loss": 0.24979448788693095, "samples": 41241, "faces": 77493, "sel_loss": 0.5901705520267071, "loss": 0.5901705520267071, "face_AP": 0.6837290232416792, "wearer_AP": 0.9426821442261418, "off_AP": 0.6968591081927091}}, "wait": 0}
+ep 6 step 0/15687 loss 0.3579 1s
+ep 6 step 2000/15687 loss 0.4292 178s
+ep 6 step 4000/15687 loss 0.4302 354s
+ep 6 step 6000/15687 loss 0.4297 532s
+ep 6 step 8000/15687 loss 0.4306 710s
+ep 6 step 10000/15687 loss 0.4303 885s
+ep 6 step 12000/15687 loss 0.4300 1062s
+ep 6 step 14000/15687 loss 0.4299 1237s
+EPOCH {"loss": 0.4506220822159353, "epoch": 6, "train_loss": 0.42954185881681023, "train_parts": {"face": 0.22102340822633978, "cand": 0.1685539657542884, "dir": 0.3996448443518171}, "minutes": 26.3, "val": {"egocom": {"face_loss": 0.18651280656283362, "cand_loss": 0.1114748322303914, "samples": 43179, "faces": 45186, "sel_loss": 0.297987638793225, "loss": 0.297987638793225, "face_AP": 0.9469942656085898, "wearer_AP": 0.951002641303798, "off_AP": 0.8788448684060046}, "ego4d": {"face_loss": 0.34197562246353447, "cand_loss": 0.26128090317511116, "samples": 41241, "faces": 77493, "sel_loss": 0.6032565256386456, "loss": 0.6032565256386456, "face_AP": 0.6802157421183043, "wearer_AP": 0.9397302529688967, "off_AP": 0.696270892126958}}, "wait": 1}
+ep 7 step 0/15687 loss 0.3879 1s
+ep 7 step 2000/15687 loss 0.4144 172s
+ep 7 step 4000/15687 loss 0.4172 347s
+ep 7 step 6000/15687 loss 0.4177 520s
+ep 7 step 8000/15687 loss 0.4171 698s
+ep 7 step 10000/15687 loss 0.4169 874s
+ep 7 step 12000/15687 loss 0.4168 1051s
+ep 7 step 14000/15687 loss 0.4166 1232s
+EPOCH {"loss": 0.4561638409757852, "epoch": 7, "train_loss": 0.4167137051199007, "train_parts": {"face": 0.21298233108733453, "cand": 0.16520581401974715, "dir": 0.3852555974482841}, "minutes": 26.1, "val": {"egocom": {"face_loss": 0.19920894318290902, "cand_loss": 0.11466415393833995, "samples": 43179, "faces": 45186, "sel_loss": 0.313873097121249, "loss": 0.313873097121249, "face_AP": 0.9457115801877783, "wearer_AP": 0.9486801303577705, "off_AP": 0.8754515241763651}, "ego4d": {"face_loss": 0.34613222247784736, "cand_loss": 0.25232236235247407, "samples": 41241, "faces": 77493, "sel_loss": 0.5984545848303214, "loss": 0.5984545848303214, "face_AP": 0.693928770188274, "wearer_AP": 0.9422080484853586, "off_AP": 0.7031921998428775}}, "wait": 2}
+ep 8 step 0/15687 loss 0.3121 1s
+ep 8 step 2000/15687 loss 0.4023 180s
+ep 8 step 4000/15687 loss 0.4046 355s
+ep 8 step 6000/15687 loss 0.4052 531s
+ep 8 step 8000/15687 loss 0.4046 704s
+ep 8 step 10000/15687 loss 0.4045 882s
+ep 8 step 12000/15687 loss 0.4046 1055s
+ep 8 step 14000/15687 loss 0.4047 1233s
+EPOCH {"loss": 0.46879864779027525, "epoch": 8, "train_loss": 0.40480990877573264, "train_parts": {"face": 0.20543109223735295, "cand": 0.1619528867722921, "dir": 0.3742592943116318}, "minutes": 26.5, "val": {"egocom": {"face_loss": 0.19872988762114893, "cand_loss": 0.11378514079400824, "samples": 43179, "faces": 45186, "sel_loss": 0.31251502841515716, "loss": 0.31251502841515716, "face_AP": 0.9474614378453537, "wearer_AP": 0.9475701748881052, "off_AP": 0.8731944725783664}, "ego4d": {"face_loss": 0.3639579744974448, "cand_loss": 0.2611242926679484, "samples": 41241, "faces": 77493, "sel_loss": 0.6250822671653933, "loss": 0.6250822671653933, "face_AP": 0.6804009333651099, "wearer_AP": 0.9430540231810219, "off_AP": 0.6823910440832024}}, "wait": 3}
+ep 9 step 0/15687 loss 0.3510 1s
+ep 9 step 2000/15687 loss 0.3907 179s
+ep 9 step 4000/15687 loss 0.3909 349s
+ep 9 step 6000/15687 loss 0.3928 529s
+ep 9 step 8000/15687 loss 0.3933 699s
+ep 9 step 10000/15687 loss 0.3935 876s
+ep 9 step 12000/15687 loss 0.3940 1050s
+ep 9 step 14000/15687 loss 0.3942 1216s
+EPOCH {"loss": 0.4635419277838129, "epoch": 9, "train_loss": 0.39407131510290677, "train_parts": {"face": 0.19860004549081284, "cand": 0.15904825106518528, "dir": 0.3642301835196631}, "minutes": 25.9, "val": {"egocom": {"face_loss": 0.20744502244272142, "cand_loss": 0.11491578546048326, "samples": 43179, "faces": 45186, "sel_loss": 0.32236080790320465, "loss": 0.32236080790320465, "face_AP": 0.9424772760483187, "wearer_AP": 0.9453555585506033, "off_AP": 0.8680248062343277}, "ego4d": {"face_loss": 0.35385846235544993, "cand_loss": 0.25086458530897127, "samples": 41241, "faces": 77493, "sel_loss": 0.6047230476644212, "loss": 0.6047230476644212, "face_AP": 0.6845593905045089, "wearer_AP": 0.943392153488068, "off_AP": 0.7079279576180099}}, "wait": 4}
+ep 10 step 0/15687 loss 0.5243 2s
+ep 10 step 2000/15687 loss 0.3853 174s
+ep 10 step 4000/15687 loss 0.3835 341s
+ep 10 step 6000/15687 loss 0.3841 512s
+ep 10 step 8000/15687 loss 0.3835 681s
+ep 10 step 10000/15687 loss 0.3837 848s
+ep 10 step 12000/15687 loss 0.3835 1022s
+ep 10 step 14000/15687 loss 0.3838 1189s
+EPOCH {"loss": 0.4809803499974644, "epoch": 10, "train_loss": 0.3834888063603519, "train_parts": {"face": 0.19199061432169526, "cand": 0.156275346926531, "dir": 0.352228447462158}, "minutes": 25.4, "val": {"egocom": {"face_loss": 0.21124723249910574, "cand_loss": 0.11626970936237983, "samples": 43179, "faces": 45186, "sel_loss": 0.32751694186148556, "loss": 0.32751694186148556, "face_AP": 0.9436287143188552, "wearer_AP": 0.9453534573333494, "off_AP": 0.8766037443172618}, "ego4d": {"face_loss": 0.3666013435414717, "cand_loss": 0.2678424145919716, "samples": 41241, "faces": 77493, "sel_loss": 0.6344437581334433, "loss": 0.6344437581334433, "face_AP": 0.6800284116618713, "wearer_AP": 0.9410124572368297, "off_AP": 0.6779415236913592}}, "wait": 5}
+ep 11 step 0/15687 loss 0.2461 2s
+ep 11 step 2000/15687 loss 0.3695 176s
+ep 11 step 4000/15687 loss 0.3708 349s
+ep 11 step 6000/15687 loss 0.3720 519s
+ep 11 step 8000/15687 loss 0.3724 695s
+ep 11 step 10000/15687 loss 0.3728 865s
+ep 11 step 12000/15687 loss 0.3733 1040s
+ep 11 step 14000/15687 loss 0.3736 1211s
+EPOCH {"loss": 0.47157748937475863, "epoch": 11, "train_loss": 0.3738945536192953, "train_parts": {"face": 0.18547016052962853, "cand": 0.15393181730819083, "dir": 0.34492575483643767}, "minutes": 26.0, "val": {"egocom": {"face_loss": 0.20910472286827025, "cand_loss": 0.11592429059235873, "samples": 43179, "faces": 45186, "sel_loss": 0.32502901346062896, "loss": 0.32502901346062896, "face_AP": 0.9423033785652618, "wearer_AP": 0.9438278462135908, "off_AP": 0.8715091704899763}, "ego4d": {"face_loss": 0.3619020274396076, "cand_loss": 0.2562239378492807, "samples": 41241, "faces": 77493, "sel_loss": 0.6181259652888883, "loss": 0.6181259652888883, "face_AP": 0.6858535683553448, "wearer_AP": 0.9413467486312419, "off_AP": 0.7028227384306065}}, "wait": 6}
+ep 12 step 0/15687 loss 0.3830 2s
+ep 12 step 2000/15687 loss 0.3614 182s
+ep 12 step 4000/15687 loss 0.3612 364s
+ep 12 step 6000/15687 loss 0.3617 552s
+ep 12 step 8000/15687 loss 0.3622 733s
+ep 12 step 10000/15687 loss 0.3633 917s
+ep 12 step 12000/15687 loss 0.3640 1095s
+ep 12 step 14000/15687 loss 0.3640 1278s
+EPOCH {"loss": 0.4927355450338534, "epoch": 12, "train_loss": 0.3642259565101863, "train_parts": {"face": 0.1794105006612446, "cand": 0.1513283373446445, "dir": 0.33487118248443354}, "minutes": 27.0, "val": {"egocom": {"face_loss": 0.2185619226544588, "cand_loss": 0.11796823210020205, "samples": 43179, "faces": 45186, "sel_loss": 0.33653015475466086, "loss": 0.33653015475466086, "face_AP": 0.9387963838864113, "wearer_AP": 0.9409835584861082, "off_AP": 0.8695675528796989}, "ego4d": {"face_loss": 0.37993058316373995, "cand_loss": 0.269010352149306, "samples": 41241, "faces": 77493, "sel_loss": 0.648940935313046, "loss": 0.648940935313046, "face_AP": 0.6736589455721621, "wearer_AP": 0.9390569990428645, "off_AP": 0.676368533661392}}, "wait": 7}
+ep 13 step 0/15687 loss 0.2550 1s
+ep 13 step 2000/15687 loss 0.3528 191s
+ep 13 step 4000/15687 loss 0.3528 374s
+ep 13 step 6000/15687 loss 0.3530 561s
+ep 13 step 8000/15687 loss 0.3540 742s
+ep 13 step 10000/15687 loss 0.3543 927s
+ep 13 step 12000/15687 loss 0.3550 1115s
+ep 13 step 14000/15687 loss 0.3556 1300s
+EPOCH {"loss": 0.5001579324213619, "epoch": 13, "train_loss": 0.3561200829310727, "train_parts": {"face": 0.1737991414739565, "cand": 0.14926873067775895, "dir": 0.330522102822177}, "minutes": 27.4, "val": {"egocom": {"face_loss": 0.2260486422256182, "cand_loss": 0.11763518939474626, "samples": 43179, "faces": 45186, "sel_loss": 0.3436838316203645, "loss": 0.3436838316203645, "face_AP": 0.9396301633834216, "wearer_AP": 0.9431600614851715, "off_AP": 0.8734193533070118}, "ego4d": {"face_loss": 0.39427148415055435, "cand_loss": 0.2623605490718049, "samples": 41241, "faces": 77493, "sel_loss": 0.6566320332223592, "loss": 0.6566320332223592, "face_AP": 0.6691175847577228, "wearer_AP": 0.9397593359940197, "off_AP": 0.6879941085602533}}, "wait": 8}
+ep 14 step 0/15687 loss 0.3286 2s
+ep 14 step 2000/15687 loss 0.3436 186s
+ep 14 step 4000/15687 loss 0.3459 369s
+ep 14 step 6000/15687 loss 0.3456 550s
+ep 14 step 8000/15687 loss 0.3457 734s
+ep 14 step 10000/15687 loss 0.3462 921s
+ep 14 step 12000/15687 loss 0.3467 1104s
+ep 14 step 14000/15687 loss 0.3470 1289s
+EPOCH {"loss": 0.5117135469106348, "epoch": 14, "train_loss": 0.3473807595892319, "train_parts": {"face": 0.1683813383905413, "cand": 0.14704062686600994, "dir": 0.31958794132984236}, "minutes": 27.1, "val": {"egocom": {"face_loss": 0.24122809641126927, "cand_loss": 0.130418602990854, "samples": 43179, "faces": 45186, "sel_loss": 0.37164669940212325, "loss": 0.37164669940212325, "face_AP": 0.9376478845889451, "wearer_AP": 0.940567447942357, "off_AP": 0.8496336376763335}, "ego4d": {"face_loss": 0.38451617044905684, "cand_loss": 0.2672642239700895, "samples": 41241, "faces": 77493, "sel_loss": 0.6517803944191463, "loss": 0.6517803944191463, "face_AP": 0.6797181373655281, "wearer_AP": 0.9404682284559022, "off_AP": 0.6896239501218616}}, "wait": 9}
+ep 15 step 0/15687 loss 0.2801 1s
+ep 15 step 2000/15687 loss 0.3328 185s
+ep 15 step 4000/15687 loss 0.3359 366s
+ep 15 step 6000/15687 loss 0.3371 548s
+ep 15 step 8000/15687 loss 0.3380 728s
+ep 15 step 10000/15687 loss 0.3379 910s
+ep 15 step 12000/15687 loss 0.3384 1088s
+ep 15 step 14000/15687 loss 0.3388 1267s
+EPOCH {"loss": 0.5038075490378802, "epoch": 15, "train_loss": 0.33942607417085596, "train_parts": {"face": 0.16333742041528024, "cand": 0.1449928423048999, "dir": 0.31095811096479536}, "minutes": 26.8, "val": {"egocom": {"face_loss": 0.23172508753863352, "cand_loss": 0.12147322680379524, "samples": 43179, "faces": 45186, "sel_loss": 0.35319831434242877, "loss": 0.35319831434242877, "face_AP": 0.9371529619178586, "wearer_AP": 0.9400979469893379, "off_AP": 0.8615845760122539}, "ego4d": {"face_loss": 0.3861827932477759, "cand_loss": 0.26823399048555585, "samples": 41241, "faces": 77493, "sel_loss": 0.6544167837333317, "loss": 0.6544167837333317, "face_AP": 0.6676240098008176, "wearer_AP": 0.9393794366463211, "off_AP": 0.6908098151239186}}, "wait": 10}
+EARLY_STOP 15
+TEST egocom {"face_AP": 0.8940495431363, "wearer_AP": 0.907913282672741, "off_AP": 0.8597349689298935}
+TEST egocom nodir {"face_AP": 0.8104707216136875, "wearer_AP": 0.8385875625610433, "off_AP": 0.6767720921634994}
+TEST easycom9 {"face_AP": 0.9385925854800514, "wearer_AP": 0.9630572896313181, "off_AP": 0.7092136661937656}
+TEST easycom9 nodir {"face_AP": 0.8711012595507767, "wearer_AP": 0.9628548978640985, "off_AP": 0.2996095111970657}
+TEST ego4d {"face_AP": 0.6941646049572479, "wearer_AP": 0.9173545913526913, "off_AP": 0.3750855194077579}

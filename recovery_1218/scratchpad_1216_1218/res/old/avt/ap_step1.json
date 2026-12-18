@@ -1,0 +1,1106 @@
+{
+ "faces": 118238,
+ "pos": 28964,
+ "k8_faces": 91722,
+ "k8_pos": 28586,
+ "methods": {
+  "W3_s1": {
+   "unscored": 26516,
+   "AP_all": 0.3716,
+   "AP_k8": 0.3728,
+   "by_category_k8": {
+    "BulletsFly_A": [
+     926,
+     0.468
+    ],
+    "ChineseOpera_A": [
+     8738,
+     0.303
+    ],
+    "DoubleAct_A": [
+     2952,
+     0.339
+    ],
+    "Putin_A": [
+     1831,
+     0.143
+    ],
+    "Sing_A": [
+     695,
+     0.545
+    ],
+    "Xiangsheng_A": [
+     7171,
+     0.299
+    ],
+    "Xiaopin_A": [
+     645,
+     0.349
+    ],
+    "anime_Conan": [
+     2924,
+     0.354
+    ],
+    "anime_Shin": [
+     26,
+     0.553
+    ],
+    "chouxiang_A": [
+     7457,
+     0.402
+    ],
+    "documentary_A": [
+     5885,
+     0.457
+    ],
+    "explore_A": [
+     155,
+     0.791
+    ],
+    "friends": [
+     6157,
+     0.478
+    ],
+    "group_A": [
+     353,
+     0.454
+    ],
+    "group_B": [
+     260,
+     0.727
+    ],
+    "interview_B": [
+     88,
+     0.72
+    ],
+    "interview_Z": [
+     1805,
+     0.442
+    ],
+    "interview_korea": [
+     328,
+     0.578
+    ],
+    "narration_A": [
+     456,
+     0.501
+    ],
+    "narration_B": [
+     1228,
+     0.107
+    ],
+    "narration_C": [
+     376,
+     0.368
+    ],
+    "narration_D": [
+     1024,
+     0.306
+    ],
+    "office_A": [
+     541,
+     0.259
+    ],
+    "opera_A": [
+     4740,
+     0.451
+    ],
+    "outdoor_A": [
+     1383,
+     0.334
+    ],
+    "outdoor_C": [
+     1495,
+     0.509
+    ],
+    "outdoor_D": [
+     1905,
+     0.304
+    ],
+    "party_B": [
+     272,
+     0.578
+    ],
+    "peakyblinders": [
+     2793,
+     0.414
+    ],
+    "rap_replica": [
+     1509,
+     0.615
+    ],
+    "sherlock": [
+     2512,
+     0.482
+    ],
+    "shipindao": [
+     691,
+     0.585
+    ],
+    "small_A": [
+     3538,
+     0.161
+    ],
+    "special_test": [
+     810,
+     0.646
+    ],
+    "stage_A": [
+     466,
+     0.697
+    ],
+    "stage_B": [
+     598,
+     0.437
+    ],
+    "stage_C": [
+     399,
+     0.34
+    ],
+    "stage_D": [
+     495,
+     0.6
+    ],
+    "stage_E": [
+     424,
+     0.748
+    ],
+    "tokusatsu_Ace": [
+     2691,
+     0.28
+    ],
+    "tokusatsu_Jinjia": [
+     4315,
+     0.311
+    ],
+    "tokusatsu_Seven": [
+     2275,
+     0.326
+    ],
+    "tokusatsu_Taro": [
+     401,
+     0.465
+    ],
+    "tokusatsu_Tiga": [
+     5989,
+     0.274
+    ]
+   }
+  },
+  "G3": {
+   "unscored": 26516,
+   "AP_all": 0.495,
+   "AP_k8": 0.4979,
+   "by_category_k8": {
+    "BulletsFly_A": [
+     926,
+     0.686
+    ],
+    "ChineseOpera_A": [
+     8738,
+     0.529
+    ],
+    "DoubleAct_A": [
+     2952,
+     0.363
+    ],
+    "Putin_A": [
+     1831,
+     0.384
+    ],
+    "Sing_A": [
+     695,
+     0.783
+    ],
+    "Xiangsheng_A": [
+     7171,
+     0.426
+    ],
+    "Xiaopin_A": [
+     645,
+     0.451
+    ],
+    "anime_Conan": [
+     2924,
+     0.537
+    ],
+    "anime_Shin": [
+     26,
+     0.086
+    ],
+    "chouxiang_A": [
+     7457,
+     0.428
+    ],
+    "documentary_A": [
+     5885,
+     0.571
+    ],
+    "explore_A": [
+     155,
+     0.842
+    ],
+    "friends": [
+     6157,
+     0.64
+    ],
+    "group_A": [
+     353,
+     0.654
+    ],
+    "group_B": [
+     260,
+     0.8
+    ],
+    "interview_B": [
+     88,
+     0.938
+    ],
+    "interview_Z": [
+     1805,
+     0.647
+    ],
+    "interview_korea": [
+     328,
+     0.818
+    ],
+    "narration_A": [
+     456,
+     0.507
+    ],
+    "narration_B": [
+     1228,
+     0.119
+    ],
+    "narration_C": [
+     376,
+     0.258
+    ],
+    "narration_D": [
+     1024,
+     0.42
+    ],
+    "office_A": [
+     541,
+     0.391
+    ],
+    "opera_A": [
+     4740,
+     0.488
+    ],
+    "outdoor_A": [
+     1383,
+     0.447
+    ],
+    "outdoor_C": [
+     1495,
+     0.743
+    ],
+    "outdoor_D": [
+     1905,
+     0.532
+    ],
+    "party_B": [
+     272,
+     0.683
+    ],
+    "peakyblinders": [
+     2793,
+     0.559
+    ],
+    "rap_replica": [
+     1509,
+     0.713
+    ],
+    "sherlock": [
+     2512,
+     0.593
+    ],
+    "shipindao": [
+     691,
+     0.642
+    ],
+    "small_A": [
+     3538,
+     0.856
+    ],
+    "special_test": [
+     810,
+     0.797
+    ],
+    "stage_A": [
+     466,
+     0.827
+    ],
+    "stage_B": [
+     598,
+     0.554
+    ],
+    "stage_C": [
+     399,
+     0.578
+    ],
+    "stage_D": [
+     495,
+     0.8
+    ],
+    "stage_E": [
+     424,
+     0.855
+    ],
+    "tokusatsu_Ace": [
+     2691,
+     0.386
+    ],
+    "tokusatsu_Jinjia": [
+     4315,
+     0.41
+    ],
+    "tokusatsu_Seven": [
+     2275,
+     0.366
+    ],
+    "tokusatsu_Taro": [
+     401,
+     0.501
+    ],
+    "tokusatsu_Tiga": [
+     5989,
+     0.4
+    ]
+   }
+  },
+  "W3_s1_nogcc": {
+   "unscored": 26516,
+   "AP_all": 0.3309,
+   "AP_k8": 0.3316,
+   "by_category_k8": {
+    "BulletsFly_A": [
+     926,
+     0.399
+    ],
+    "ChineseOpera_A": [
+     8738,
+     0.257
+    ],
+    "DoubleAct_A": [
+     2952,
+     0.326
+    ],
+    "Putin_A": [
+     1831,
+     0.13
+    ],
+    "Sing_A": [
+     695,
+     0.459
+    ],
+    "Xiangsheng_A": [
+     7171,
+     0.308
+    ],
+    "Xiaopin_A": [
+     645,
+     0.322
+    ],
+    "anime_Conan": [
+     2924,
+     0.338
+    ],
+    "anime_Shin": [
+     26,
+     0.217
+    ],
+    "chouxiang_A": [
+     7457,
+     0.394
+    ],
+    "documentary_A": [
+     5885,
+     0.38
+    ],
+    "explore_A": [
+     155,
+     0.788
+    ],
+    "friends": [
+     6157,
+     0.432
+    ],
+    "group_A": [
+     353,
+     0.35
+    ],
+    "group_B": [
+     260,
+     0.667
+    ],
+    "interview_B": [
+     88,
+     0.728
+    ],
+    "interview_Z": [
+     1805,
+     0.333
+    ],
+    "interview_korea": [
+     328,
+     0.446
+    ],
+    "narration_A": [
+     456,
+     0.453
+    ],
+    "narration_B": [
+     1228,
+     0.045
+    ],
+    "narration_C": [
+     376,
+     0.112
+    ],
+    "narration_D": [
+     1024,
+     0.227
+    ],
+    "office_A": [
+     541,
+     0.235
+    ],
+    "opera_A": [
+     4740,
+     0.415
+    ],
+    "outdoor_A": [
+     1383,
+     0.332
+    ],
+    "outdoor_C": [
+     1495,
+     0.503
+    ],
+    "outdoor_D": [
+     1905,
+     0.242
+    ],
+    "party_B": [
+     272,
+     0.666
+    ],
+    "peakyblinders": [
+     2793,
+     0.402
+    ],
+    "rap_replica": [
+     1509,
+     0.511
+    ],
+    "sherlock": [
+     2512,
+     0.489
+    ],
+    "shipindao": [
+     691,
+     0.589
+    ],
+    "small_A": [
+     3538,
+     0.118
+    ],
+    "special_test": [
+     810,
+     0.566
+    ],
+    "stage_A": [
+     466,
+     0.64
+    ],
+    "stage_B": [
+     598,
+     0.303
+    ],
+    "stage_C": [
+     399,
+     0.315
+    ],
+    "stage_D": [
+     495,
+     0.548
+    ],
+    "stage_E": [
+     424,
+     0.714
+    ],
+    "tokusatsu_Ace": [
+     2691,
+     0.261
+    ],
+    "tokusatsu_Jinjia": [
+     4315,
+     0.295
+    ],
+    "tokusatsu_Seven": [
+     2275,
+     0.288
+    ],
+    "tokusatsu_Taro": [
+     401,
+     0.464
+    ],
+    "tokusatsu_Tiga": [
+     5989,
+     0.256
+    ]
+   }
+  },
+  "G3_nogcc": {
+   "unscored": 26516,
+   "AP_all": 0.4297,
+   "AP_k8": 0.4317,
+   "by_category_k8": {
+    "BulletsFly_A": [
+     926,
+     0.567
+    ],
+    "ChineseOpera_A": [
+     8738,
+     0.4
+    ],
+    "DoubleAct_A": [
+     2952,
+     0.345
+    ],
+    "Putin_A": [
+     1831,
+     0.208
+    ],
+    "Sing_A": [
+     695,
+     0.642
+    ],
+    "Xiangsheng_A": [
+     7171,
+     0.484
+    ],
+    "Xiaopin_A": [
+     645,
+     0.337
+    ],
+    "anime_Conan": [
+     2924,
+     0.55
+    ],
+    "anime_Shin": [
+     26,
+     0.139
+    ],
+    "chouxiang_A": [
+     7457,
+     0.431
+    ],
+    "documentary_A": [
+     5885,
+     0.461
+    ],
+    "explore_A": [
+     155,
+     0.837
+    ],
+    "friends": [
+     6157,
+     0.513
+    ],
+    "group_A": [
+     353,
+     0.409
+    ],
+    "group_B": [
+     260,
+     0.775
+    ],
+    "interview_B": [
+     88,
+     0.816
+    ],
+    "interview_Z": [
+     1805,
+     0.581
+    ],
+    "interview_korea": [
+     328,
+     0.714
+    ],
+    "narration_A": [
+     456,
+     0.481
+    ],
+    "narration_B": [
+     1228,
+     0.069
+    ],
+    "narration_C": [
+     376,
+     0.18
+    ],
+    "narration_D": [
+     1024,
+     0.38
+    ],
+    "office_A": [
+     541,
+     0.408
+    ],
+    "opera_A": [
+     4740,
+     0.427
+    ],
+    "outdoor_A": [
+     1383,
+     0.439
+    ],
+    "outdoor_C": [
+     1495,
+     0.725
+    ],
+    "outdoor_D": [
+     1905,
+     0.413
+    ],
+    "party_B": [
+     272,
+     0.715
+    ],
+    "peakyblinders": [
+     2793,
+     0.489
+    ],
+    "rap_replica": [
+     1509,
+     0.572
+    ],
+    "sherlock": [
+     2512,
+     0.555
+    ],
+    "shipindao": [
+     691,
+     0.591
+    ],
+    "small_A": [
+     3538,
+     0.373
+    ],
+    "special_test": [
+     810,
+     0.665
+    ],
+    "stage_A": [
+     466,
+     0.752
+    ],
+    "stage_B": [
+     598,
+     0.469
+    ],
+    "stage_C": [
+     399,
+     0.436
+    ],
+    "stage_D": [
+     495,
+     0.648
+    ],
+    "stage_E": [
+     424,
+     0.831
+    ],
+    "tokusatsu_Ace": [
+     2691,
+     0.342
+    ],
+    "tokusatsu_Jinjia": [
+     4315,
+     0.382
+    ],
+    "tokusatsu_Seven": [
+     2275,
+     0.311
+    ],
+    "tokusatsu_Taro": [
+     401,
+     0.466
+    ],
+    "tokusatsu_Tiga": [
+     5989,
+     0.342
+    ]
+   }
+  },
+  "talknet_ava": {
+   "unscored": 0,
+   "AP_all": 0.4765,
+   "AP_k8": 0.5411,
+   "by_category_k8": {
+    "BulletsFly_A": [
+     926,
+     0.742
+    ],
+    "ChineseOpera_A": [
+     8738,
+     0.489
+    ],
+    "DoubleAct_A": [
+     2952,
+     0.485
+    ],
+    "Putin_A": [
+     1831,
+     0.775
+    ],
+    "Sing_A": [
+     695,
+     0.715
+    ],
+    "Xiangsheng_A": [
+     7171,
+     0.463
+    ],
+    "Xiaopin_A": [
+     645,
+     0.634
+    ],
+    "anime_Conan": [
+     2924,
+     0.763
+    ],
+    "anime_Shin": [
+     26,
+     0.207
+    ],
+    "chouxiang_A": [
+     7457,
+     0.521
+    ],
+    "documentary_A": [
+     5885,
+     0.57
+    ],
+    "explore_A": [
+     155,
+     0.897
+    ],
+    "friends": [
+     6157,
+     0.713
+    ],
+    "group_A": [
+     353,
+     0.415
+    ],
+    "group_B": [
+     260,
+     0.68
+    ],
+    "interview_B": [
+     88,
+     0.991
+    ],
+    "interview_Z": [
+     1805,
+     0.524
+    ],
+    "interview_korea": [
+     328,
+     0.864
+    ],
+    "narration_A": [
+     456,
+     0.658
+    ],
+    "narration_B": [
+     1228,
+     0.181
+    ],
+    "narration_C": [
+     376,
+     0.091
+    ],
+    "narration_D": [
+     1024,
+     0.27
+    ],
+    "office_A": [
+     541,
+     0.595
+    ],
+    "opera_A": [
+     4740,
+     0.474
+    ],
+    "outdoor_A": [
+     1383,
+     0.516
+    ],
+    "outdoor_C": [
+     1495,
+     0.776
+    ],
+    "outdoor_D": [
+     1905,
+     0.525
+    ],
+    "party_B": [
+     272,
+     0.434
+    ],
+    "peakyblinders": [
+     2793,
+     0.661
+    ],
+    "rap_replica": [
+     1509,
+     0.634
+    ],
+    "sherlock": [
+     2512,
+     0.684
+    ],
+    "shipindao": [
+     691,
+     0.67
+    ],
+    "small_A": [
+     3538,
+     0.867
+    ],
+    "special_test": [
+     810,
+     0.769
+    ],
+    "stage_A": [
+     466,
+     0.67
+    ],
+    "stage_B": [
+     598,
+     0.481
+    ],
+    "stage_C": [
+     399,
+     0.438
+    ],
+    "stage_D": [
+     495,
+     0.76
+    ],
+    "stage_E": [
+     424,
+     0.836
+    ],
+    "tokusatsu_Ace": [
+     2691,
+     0.495
+    ],
+    "tokusatsu_Jinjia": [
+     4315,
+     0.504
+    ],
+    "tokusatsu_Seven": [
+     2275,
+     0.512
+    ],
+    "tokusatsu_Taro": [
+     401,
+     0.596
+    ],
+    "tokusatsu_Tiga": [
+     5989,
+     0.463
+    ]
+   }
+  },
+  "lightasd_ava": {
+   "unscored": 0,
+   "AP_all": 0.5453,
+   "AP_k8": 0.5972,
+   "by_category_k8": {
+    "BulletsFly_A": [
+     926,
+     0.784
+    ],
+    "ChineseOpera_A": [
+     8738,
+     0.523
+    ],
+    "DoubleAct_A": [
+     2952,
+     0.516
+    ],
+    "Putin_A": [
+     1831,
+     0.784
+    ],
+    "Sing_A": [
+     695,
+     0.692
+    ],
+    "Xiangsheng_A": [
+     7171,
+     0.516
+    ],
+    "Xiaopin_A": [
+     645,
+     0.707
+    ],
+    "anime_Conan": [
+     2924,
+     0.791
+    ],
+    "anime_Shin": [
+     26,
+     0.208
+    ],
+    "chouxiang_A": [
+     7457,
+     0.549
+    ],
+    "documentary_A": [
+     5885,
+     0.689
+    ],
+    "explore_A": [
+     155,
+     0.868
+    ],
+    "friends": [
+     6157,
+     0.754
+    ],
+    "group_A": [
+     353,
+     0.386
+    ],
+    "group_B": [
+     260,
+     0.654
+    ],
+    "interview_B": [
+     88,
+     0.996
+    ],
+    "interview_Z": [
+     1805,
+     0.6
+    ],
+    "interview_korea": [
+     328,
+     0.869
+    ],
+    "narration_A": [
+     456,
+     0.643
+    ],
+    "narration_B": [
+     1228,
+     0.184
+    ],
+    "narration_C": [
+     376,
+     0.107
+    ],
+    "narration_D": [
+     1024,
+     0.331
+    ],
+    "office_A": [
+     541,
+     0.633
+    ],
+    "opera_A": [
+     4740,
+     0.441
+    ],
+    "outdoor_A": [
+     1383,
+     0.558
+    ],
+    "outdoor_C": [
+     1495,
+     0.843
+    ],
+    "outdoor_D": [
+     1905,
+     0.573
+    ],
+    "party_B": [
+     272,
+     0.487
+    ],
+    "peakyblinders": [
+     2793,
+     0.737
+    ],
+    "rap_replica": [
+     1509,
+     0.705
+    ],
+    "sherlock": [
+     2512,
+     0.766
+    ],
+    "shipindao": [
+     691,
+     0.702
+    ],
+    "small_A": [
+     3538,
+     0.923
+    ],
+    "special_test": [
+     810,
+     0.825
+    ],
+    "stage_A": [
+     466,
+     0.691
+    ],
+    "stage_B": [
+     598,
+     0.477
+    ],
+    "stage_C": [
+     399,
+     0.433
+    ],
+    "stage_D": [
+     495,
+     0.784
+    ],
+    "stage_E": [
+     424,
+     0.829
+    ],
+    "tokusatsu_Ace": [
+     2691,
+     0.499
+    ],
+    "tokusatsu_Jinjia": [
+     4315,
+     0.578
+    ],
+    "tokusatsu_Seven": [
+     2275,
+     0.6
+    ],
+    "tokusatsu_Taro": [
+     401,
+     0.554
+    ],
+    "tokusatsu_Tiga": [
+     5989,
+     0.506
+    ]
+   }
+  }
+ }
+}

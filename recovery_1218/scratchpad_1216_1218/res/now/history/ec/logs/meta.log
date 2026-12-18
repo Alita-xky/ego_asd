@@ -1,0 +1,3 @@
+train 16 views 182.9 min 592483 face-frames
+val 3 views 58.5 min 214558 face-frames
+test 5 views 76.9 min 237801 face-frames

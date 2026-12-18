@@ -1,0 +1,9 @@
+toff03 IDENT toff03 ego4d_det {"DER": 0.574, "miss": 0.3172, "fa": 0.0917, "conf": 0.165, "off_recall": 0.2813, "off_recall_known": 0.3149, "off_prec": 0.3687, "off_named": 6946}
+toff03 EGO4D_DER {"clips": 50, "DER_mean": 0.5441, "DER_pooled": 0.5553, "miss": 0.3831, "fa": 0.0678, "conf": 0.1044}
+toff02 IDENT toff02 ego4d_det {"DER": 0.5909, "miss": 0.2693, "fa": 0.1294, "conf": 0.1922, "off_recall": 0.3357, "off_recall_known": 0.3757, "off_prec": 0.3381, "off_named": 9180}
+toff02 EGO4D_DER {"clips": 50, "DER_mean": 0.5474, "DER_pooled": 0.56, "miss": 0.3523, "fa": 0.0938, "conf": 0.1139}
+tf03 IDENT tf03 ego4d_det {"DER": 0.5442, "miss": 0.3301, "fa": 0.089, "conf": 0.1251, "off_recall": 0.217, "off_recall_known": 0.2397, "off_prec": 0.4359, "off_named": 4246}
+tf03 EGO4D_DER {"clips": 50, "DER_mean": 0.5358, "DER_pooled": 0.5396, "miss": 0.358, "fa": 0.0798, "conf": 0.1018}
+tw03 IDENT tw03 ego4d_det {"DER": 0.5571, "miss": 0.3418, "fa": 0.0771, "conf": 0.1382, "off_recall": 0.1995, "off_recall_known": 0.2228, "off_prec": 0.4345, "off_named": 4016}
+tw03 EGO4D_DER {"clips": 50, "DER_mean": 0.5504, "DER_pooled": 0.5543, "miss": 0.3797, "fa": 0.0706, "conf": 0.104}
+SWEEP_DONE

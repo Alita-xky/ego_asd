@@ -1,0 +1,86 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+{"train_segs": 56412, "val_segs": 3457}
+{"epoch": 0, "val_AP": 0.6156788450493987}
+..ep 1 step 0/1762 loss 1.2544 12s
+ep 1 step 500/1762 loss 0.8841 202s
+ep 1 step 1000/1762 loss 0.8506 392s
+ep 1 step 1500/1762 loss 0.8313 582s
+EPOCH {"epoch": 1, "train_loss": 0.8223045052924572, "val_AP": 0.7919022455062422, "sec": 696.583616733551}
+ep 2 step 0/1762 loss 0.9003 1s
+ep 2 step 500/1762 loss 0.7560 191s
+ep 2 step 1000/1762 loss 0.7512 382s
+ep 2 step 1500/1762 loss 0.7460 572s
+EPOCH {"epoch": 2, "train_loss": 0.743014573306691, "val_AP": 0.8090032581655159, "sec": 686.5135531425476}
+ep 3 step 0/1762 loss 1.1649 1s
+ep 3 step 500/1762 loss 0.7240 191s
+ep 3 step 1000/1762 loss 0.7149 381s
+ep 3 step 1500/1762 loss 0.7093 572s
+EPOCH {"epoch": 3, "train_loss": 0.7074404477261252, "val_AP": 0.8226438447991905, "sec": 686.2557761669159}
+ep 4 step 0/1762 loss 0.8110 1s
+ep 4 step 500/1762 loss 0.6878 191s
+ep 4 step 1000/1762 loss 0.6887 381s
+ep 4 step 1500/1762 loss 0.6822 572s
+EPOCH {"epoch": 4, "train_loss": 0.6841232615283074, "val_AP": 0.8269466915385197, "sec": 686.0280661582947}
+ep 5 step 0/1762 loss 0.6302 1s
+ep 5 step 500/1762 loss 0.6722 191s
+ep 5 step 1000/1762 loss 0.6695 382s
+ep 5 step 1500/1762 loss 0.6686 572s
+EPOCH {"epoch": 5, "train_loss": 0.6690401431177314, "val_AP": 0.8376173049784661, "sec": 687.1241281032562}
+ep 6 step 0/1762 loss 0.7082 1s
+ep 6 step 500/1762 loss 0.6562 191s
+ep 6 step 1000/1762 loss 0.6629 383s
+ep 6 step 1500/1762 loss 0.6575 575s
+EPOCH {"epoch": 6, "train_loss": 0.6564120832116055, "val_AP": 0.8411021985610153, "sec": 689.7267346382141}
+ep 7 step 0/1762 loss 0.5858 1s
+ep 7 step 500/1762 loss 0.6499 191s
+ep 7 step 1000/1762 loss 0.6479 381s
+ep 7 step 1500/1762 loss 0.6469 572s
+EPOCH {"epoch": 7, "train_loss": 0.6465277861926396, "val_AP": 0.8434554455229644, "sec": 685.82404088974}
+ep 8 step 0/1762 loss 0.7347 1s
+ep 8 step 500/1762 loss 0.6423 191s
+ep 8 step 1000/1762 loss 0.6385 382s
+ep 8 step 1500/1762 loss 0.6360 572s
+EPOCH {"epoch": 8, "train_loss": 0.635715453243824, "val_AP": 0.8500371149950777, "sec": 686.5636105537415}
+ep 9 step 0/1762 loss 0.6060 1s
+ep 9 step 500/1762 loss 0.6224 191s
+ep 9 step 1000/1762 loss 0.6284 380s
+ep 9 step 1500/1762 loss 0.6296 569s
+EPOCH {"epoch": 9, "train_loss": 0.6279266799348707, "val_AP": 0.8440675724641121, "sec": 683.3938393592834}
+ep 10 step 0/1762 loss 0.4777 1s
+ep 10 step 500/1762 loss 0.6109 191s
+ep 10 step 1000/1762 loss 0.6171 381s
+ep 10 step 1500/1762 loss 0.6189 571s
+EPOCH {"epoch": 10, "train_loss": 0.6193869755636143, "val_AP": 0.8511002715783499, "sec": 684.7136886119843}
+ep 11 step 0/1762 loss 0.4151 1s
+ep 11 step 500/1762 loss 0.6143 191s
+ep 11 step 1000/1762 loss 0.6127 380s
+ep 11 step 1500/1762 loss 0.6136 570s
+EPOCH {"epoch": 11, "train_loss": 0.6120063035699215, "val_AP": 0.8467506197794374, "sec": 683.4635729789734}
+ep 12 step 0/1762 loss 0.5842 1s
+ep 12 step 500/1762 loss 0.6038 191s
+ep 12 step 1000/1762 loss 0.6074 381s
+ep 12 step 1500/1762 loss 0.6072 570s
+EPOCH {"epoch": 12, "train_loss": 0.607118789085465, "val_AP": 0.8523918109346033, "sec": 684.9788067340851}
+ep 13 step 0/1762 loss 0.5933 1s
+ep 13 step 500/1762 loss 0.5996 191s
+ep 13 step 1000/1762 loss 0.5978 380s
+ep 13 step 1500/1762 loss 0.5982 569s
+EPOCH {"epoch": 13, "train_loss": 0.5986767932180649, "val_AP": 0.8520952897426581, "sec": 682.0590236186981}
+ep 14 step 0/1762 loss 0.5038 1s
+ep 14 step 500/1762 loss 0.5924 191s
+ep 14 step 1000/1762 loss 0.5938 380s
+ep 14 step 1500/1762 loss 0.5962 570s
+EPOCH {"epoch": 14, "train_loss": 0.5961175927814101, "val_AP": 0.8533261688210448, "sec": 684.0353536605835}
+ep 15 step 0/1762 loss 0.6956 1s
+ep 15 step 500/1762 loss 0.5853 194s
+ep 15 step 1000/1762 loss 0.5916 389s
+ep 15 step 1500/1762 loss 0.5887 584s
+EPOCH {"epoch": 15, "train_loss": 0.5888332810324789, "val_AP": 0.8506830705356488, "sec": 701.1864318847656}
+FT_DONE best val AP 0.8533261688210448

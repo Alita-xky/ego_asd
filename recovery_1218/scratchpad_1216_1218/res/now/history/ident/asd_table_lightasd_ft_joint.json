@@ -1,0 +1,17 @@
+{
+ "egocom": {
+  "faces": 89648,
+  "speaking": 26918,
+  "lightasd_ft_joint": 0.8166
+ },
+ "easycom9": {
+  "faces": 47518,
+  "speaking": 14038,
+  "lightasd_ft_joint": 0.892
+ },
+ "ego4d": {
+  "faces": 394126,
+  "speaking": 83799,
+  "lightasd_ft_joint": 0.6355
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "loss": 0.04298424957405802,
+ "samples": 104783,
+ "E1_mean": 10.298031800135288,
+ "E1_std": 16.867473876961675,
+ "E2_mean": 4.455545898572134,
+ "E2_std": 7.471579242154707,
+ "scored_samples": 26631,
+ "invalid": 215,
+ "true_speakers": 26918,
+ "samples_with_speaker": 26844,
+ "invalid_rate": 0.007987220447284345,
+ "false_alarm_rate": 0.36166745788372956,
+ "samples_without_speaker": 77939,
+ "face_AP": 0.7645730250434636,
+ "E1_px": 77.80735137879995,
+ "E2_px": 33.66412456698946,
+ "ckpt": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_runs/B_dolphin/ckpt/best_ep18.pt"
+}

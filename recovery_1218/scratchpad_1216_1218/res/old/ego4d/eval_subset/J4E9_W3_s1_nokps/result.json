@@ -1,0 +1,9 @@
+{
+ "name": "J4E9_W3_s1",
+ "subset": "nokps",
+ "rows": 28469,
+ "positives": 2723,
+ "chance": 9.6,
+ "tracks": 987,
+ "mAP": 45.4
+}

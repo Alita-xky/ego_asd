@@ -1,0 +1,51 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+LINK egocom val t_link 0.25 {"P": 0.9965, "R": 0.8072, "F1": 0.8919, "tracks": 2355, "persons": 36, "slots": 53} novec 0 / 2437
+  grid 0.2 {"P": 0.9965, "R": 0.8033, "F1": 0.8895, "tracks": 2355, "persons": 36, "slots": 53}
+  grid 0.25 {"P": 0.9965, "R": 0.8072, "F1": 0.8919, "tracks": 2355, "persons": 36, "slots": 53}
+  grid 0.3 {"P": 0.9994, "R": 0.7841, "F1": 0.8788, "tracks": 2355, "persons": 36, "slots": 57}
+  grid 0.35 {"P": 1.0, "R": 0.7865, "F1": 0.8805, "tracks": 2355, "persons": 36, "slots": 63}
+  grid 0.4 {"P": 1.0, "R": 0.7835, "F1": 0.8786, "tracks": 2355, "persons": 36, "slots": 69}
+  grid 0.5 {"P": 1.0, "R": 0.6677, "F1": 0.8007, "tracks": 2355, "persons": 36, "slots": 96}
+LINK egocom test t_link 0.25 {"P": 0.998, "R": 0.7798, "F1": 0.8755, "tracks": 6088, "persons": 52, "slots": 78} novec 0 / 6344
+  grid 0.2 {"P": 0.9896, "R": 0.7806, "F1": 0.8727, "tracks": 6088, "persons": 52, "slots": 75}
+  grid 0.25 {"P": 0.998, "R": 0.7798, "F1": 0.8755, "tracks": 6088, "persons": 52, "slots": 78}
+  grid 0.3 {"P": 0.9991, "R": 0.7698, "F1": 0.8696, "tracks": 6088, "persons": 52, "slots": 83}
+  grid 0.35 {"P": 0.9994, "R": 0.7641, "F1": 0.866, "tracks": 6088, "persons": 52, "slots": 93}
+  grid 0.4 {"P": 0.9993, "R": 0.7293, "F1": 0.8432, "tracks": 6088, "persons": 52, "slots": 105}
+  grid 0.5 {"P": 0.9998, "R": 0.6504, "F1": 0.7881, "tracks": 6088, "persons": 52, "slots": 156}
+LINK ego4d val t_link 0.25 {"P": 0.5417, "R": 0.4583, "F1": 0.4965, "tracks": 3960, "persons": 236, "slots": 336} novec 0 / 3960
+  grid 0.2 {"P": 0.5297, "R": 0.4794, "F1": 0.5033, "tracks": 3960, "persons": 236, "slots": 288}
+  grid 0.25 {"P": 0.5417, "R": 0.4583, "F1": 0.4965, "tracks": 3960, "persons": 236, "slots": 336}
+  grid 0.3 {"P": 0.5514, "R": 0.4469, "F1": 0.4937, "tracks": 3960, "persons": 236, "slots": 390}
+  grid 0.35 {"P": 0.5587, "R": 0.4314, "F1": 0.4869, "tracks": 3960, "persons": 236, "slots": 483}
+  grid 0.4 {"P": 0.5675, "R": 0.406, "F1": 0.4733, "tracks": 3960, "persons": 236, "slots": 580}
+  grid 0.5 {"P": 0.5574, "R": 0.3503, "F1": 0.4302, "tracks": 3960, "persons": 236, "slots": 872}
+LINK ego4d test t_link 0.25 {"P": 0.7901, "R": 0.5245, "F1": 0.6305, "tracks": 3254, "persons": 120, "slots": 190} novec 1 / 3254
+  grid 0.2 {"P": 0.7928, "R": 0.5601, "F1": 0.6564, "tracks": 3254, "persons": 120, "slots": 176}
+  grid 0.25 {"P": 0.7901, "R": 0.5245, "F1": 0.6305, "tracks": 3254, "persons": 120, "slots": 190}
+  grid 0.3 {"P": 0.797, "R": 0.5196, "F1": 0.629, "tracks": 3254, "persons": 120, "slots": 206}
+  grid 0.35 {"P": 0.7989, "R": 0.4967, "F1": 0.6125, "tracks": 3254, "persons": 120, "slots": 241}
+  grid 0.4 {"P": 0.7987, "R": 0.4646, "F1": 0.5875, "tracks": 3254, "persons": 120, "slots": 303}
+  grid 0.5 {"P": 0.778, "R": 0.3878, "F1": 0.5176, "tracks": 3254, "persons": 120, "slots": 441}
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+LINK easycom9 test t_link 0.25 {"P": 0.8632, "R": 0.622, "F1": 0.723, "tracks": 1169, "persons": 17, "slots": 28} novec 0 / 1169
+  grid 0.2 {"P": 0.8556, "R": 0.6879, "F1": 0.7626, "tracks": 1169, "persons": 17, "slots": 23}
+  grid 0.25 {"P": 0.8632, "R": 0.622, "F1": 0.723, "tracks": 1169, "persons": 17, "slots": 28}
+  grid 0.3 {"P": 0.8972, "R": 0.5851, "F1": 0.7083, "tracks": 1169, "persons": 17, "slots": 33}
+  grid 0.35 {"P": 0.9519, "R": 0.5249, "F1": 0.6766, "tracks": 1169, "persons": 17, "slots": 35}
+  grid 0.4 {"P": 0.9677, "R": 0.4404, "F1": 0.6053, "tracks": 1169, "persons": 17, "slots": 48}
+  grid 0.5 {"P": 0.9845, "R": 0.3557, "F1": 0.5226, "tracks": 1169, "persons": 17, "slots": 94}

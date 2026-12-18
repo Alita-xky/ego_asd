@@ -1,0 +1,33 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+Xiangsheng_A_1-8 P1 rows 4731 613s
+Xiaopin_A_5 P1 rows 1324 170s
+anime_Conan_38 P1 rows 1869 241s
+anime_Shin_2 P1 rows 1 0s
+chouxiang_A_43 P1 rows 3344 428s
+chouxiang_A_75 P1 rows 2550 333s
+documentary_A_23 P1 rows 2672 350s
+documentary_A_52 P1 rows 2138 282s
+friends_2 P1 rows 2443 317s
+friends_55 P1 rows 2377 309s
+interview_Z_6 P1 rows 2614 335s
+narration_C_13 P1 rows 1135 145s
+opera_A_21 P1 rows 3091 398s
+outdoor_A_19 P1 rows 2723 352s
+outdoor_D_12 P1 rows 2412 310s
+peakyblinders_24 P1 rows 2218 290s
+sherlock_1 P1 rows 2007 262s
+sherlock_9 P1 rows 3350 430s
+stage_A_3 P1 rows 1274 163s
+tokusatsu_Ace_12 P1 rows 3266 421s
+tokusatsu_Jinjia_21 P1 rows 1942 249s
+tokusatsu_Seven_18 P1 rows 2565 327s
+tokusatsu_Tiga_24 P1 rows 2479 324s
+tokusatsu_Tiga_53 P1 rows 1524 206s
+INFER_DONE lightasd_ava 28

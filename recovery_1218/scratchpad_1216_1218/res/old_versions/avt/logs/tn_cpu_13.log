@@ -1,0 +1,36 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+ChineseOpera_A_11 P1 rows 2377 331s
+ChineseOpera_A_41 P1 rows 2733 379s
+DoubleAct_A_17 P1 rows 1883 263s
+Sing_A_10 P1 rows 1352 188s
+Xiangsheng_A_3-8 P1 rows 4866 684s
+anime_Conan_19 P1 rows 198 28s
+anime_Conan_48 P1 rows 2266 316s
+chouxiang_A_12 P1 rows 1653 233s
+chouxiang_A_54 P1 rows 3176 446s
+chouxiang_A_87 P1 rows 2909 412s
+documentary_A_33 P1 rows 2392 337s
+documentary_A_9 P1 rows 1948 276s
+friends_3 P1 rows 2454 352s
+group_A_2 P1 rows 1784 255s
+narration_A_5 P1 rows 1735 251s
+narration_D_4 P1 rows 3627 522s
+opera_A_31 P1 rows 4405 631s
+outdoor_C_11 P1 rows 1056 153s
+outdoor_D_8 P1 rows 3259 466s
+peakyblinders_4 P1 rows 863 124s
+sherlock_2 P1 rows 1773 252s
+small_A_17 P1 rows 39464 5527s
+stage_C_1 P1 rows 785 102s
+tokusatsu_Ace_22 P1 rows 3557 467s
+tokusatsu_Jinjia_31 P1 rows 3257 433s
+tokusatsu_Taro_1 P1 rows 1734 249s
+tokusatsu_Tiga_34 P1 rows 5958 768s
+INFER_DONE talknet_ava 27

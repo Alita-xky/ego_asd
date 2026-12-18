@@ -1,0 +1,34 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+ASD_TO_S1 {"score": "talknet_ft_joint_diff", "slots": 47518, "scored": 47518, "unscored": 0, "out": "/home/ma-user/modelarts/user-job-dir/ego_asd/s1x/ASD_talknet_ft_joint"}
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+TRACKS /home/ma-user/modelarts/user-job-dir/ego_asd/ident/tracks/ASD_talknet_ft_joint_easycom9_tracks.json
+IDENT ASD_talknet_ft_joint easycom9 {"DER": 0.5575, "miss": 0.502, "fa": 0.0312, "conf": 0.0243, "off_recall": 0.0, "off_recall_known": 0.0, "off_prec": 0.0, "off_named": 0}
+thr 20 deg   row           HOTA   DetA   AssA   LocA   IDF1     TP     FN     FP
+              all          64.42  64.17  64.68   1.45  77.95  10242   4533   1185
+              visible      65.97  67.28  64.68   1.45         10242   3796   1185
+              offscreen      0.0    0.0    0.0    nan             0    737      0
+              on_and_off   43.53  30.09  62.99   2.45           204    459     15
+              multi        53.35  44.84  63.47   2.04          1212   1463     28
+              reentry       67.1   69.5  64.79   1.63          7470   3278      0
+thr 10 deg   row           HOTA   DetA   AssA   LocA   IDF1     TP     FN     FP
+              all          63.55  63.27  63.83   1.35  77.28  10154   4621   1273
+              visible      65.06  66.32  63.83   1.35         10154   3884   1273
+              offscreen      0.0    0.0    0.0    nan             0    737      0
+              on_and_off   42.27  28.76  62.14   2.03           197    466     22
+              multi        52.27  43.62  62.65   1.82          1189   1486     51
+              reentry      66.26  68.79  63.82   1.52          7394   3354      0
+TRACKEVAL /home/ma-user/modelarts/user-job-dir/ego_asd/ident/tracks/ASD_talknet_ft_joint_easycom9_tracks.json {"20": {"all": 64.42, "visible": 65.97, "offscreen": 0.0}, "10": {"all": 63.55, "visible": 65.06, "offscreen": 0.0}}

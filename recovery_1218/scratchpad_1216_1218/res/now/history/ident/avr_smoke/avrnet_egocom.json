@@ -1,0 +1,45 @@
+{
+ "src": "egocom",
+ "args": {
+  "srcs": "egocom",
+  "s1": "/home/ma-user/modelarts/user-job-dir/ego_asd/s1x/P1_s1",
+  "s2": "/home/ma-user/modelarts/user-job-dir/ego_asd/temporal/P1_ctx",
+  "win": "/home/ma-user/modelarts/user-job-dir/ego_asd/temporal/P1_ctx",
+  "proj": "",
+  "t": 0.5,
+  "thr": 0.14,
+  "device": "npu:0",
+  "out": "/home/ma-user/modelarts/user-job-dir/ego_asd/ident/avr_smoke",
+  "limit": 1
+ },
+ "counts": {
+  "gt": 1094,
+  "miss": 45,
+  "fa": 118,
+  "conf": 48,
+  "off_gt": 267,
+  "off_hit": 225,
+  "off_known": 265,
+  "off_known_hit": 224,
+  "off_named": 901,
+  "off_named_ok": 179,
+  "windows": 1448
+ },
+ "views": {
+  "0": {
+   "chunks": 456,
+   "faces": 92,
+   "clusters": 12,
+   "crops_missing": 0,
+   "sec": 83
+  }
+ },
+ "DER": 0.1929,
+ "miss": 0.0411,
+ "fa": 0.1079,
+ "conf": 0.0439,
+ "off_recall": 0.8427,
+ "off_recall_known": 0.8453,
+ "off_prec": 0.1987,
+ "off_named": 901
+}

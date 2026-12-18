@@ -1,0 +1,12 @@
+{
+ "face_AP": 0.7173,
+ "wearer_AP": 0.9195,
+ "off_AP": 0.285,
+ "bce": 0.24124,
+ "trained_on": false,
+ "face_AP_stage1": 0.7068,
+ "targets": 59486,
+ "wearer_AP_stage1": 0.9062,
+ "off_AP_stage1": 0.3577,
+ "windows": 74650
+}

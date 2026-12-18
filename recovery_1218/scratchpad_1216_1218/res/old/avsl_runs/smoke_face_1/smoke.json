@@ -1,0 +1,51 @@
+{
+ "sec_per_step_compute": 0.042,
+ "sec_per_step_data": 0.027,
+ "steps_per_epoch": 8512,
+ "est_min_per_epoch": 6.0,
+ "peak_mem_GB": 0.0,
+ "eval_smoke": {
+  "loss": 0.6790096223354339,
+  "samples": 640,
+  "E1_mean": 61.123453696640425,
+  "E1_std": 6.122808393692738,
+  "E2_mean": 4.747319234220612,
+  "E2_std": 2.6526012556983294,
+  "scored_samples": 75,
+  "invalid": 0,
+  "true_speakers": 75,
+  "samples_with_speaker": 75,
+  "face_loss": 0.5478003233671188,
+  "sel_loss": 1.2268099457025528,
+  "face_AP_map": 0.1952077022672665,
+  "invalid_rate": 0.0,
+  "false_alarm_rate": 1.0,
+  "samples_without_speaker": 565,
+  "face_AP": 0.37427477584946683,
+  "E1_px": 461.8216501523943,
+  "E2_px": 35.86863421411129,
+  "breakdown": {
+   "fa_faces": 1.0,
+   "fa_nofaces": 1.0,
+   "fa_wearer": 1.0,
+   "fa_outside": 1.0,
+   "fa_nobody": 1.0
+  },
+  "breakdown_n": {
+   "fa_faces": 242,
+   "fa_nofaces": 323,
+   "fa_wearer": 119,
+   "fa_outside": 22,
+   "fa_nobody": 101
+  },
+  "state_acc": 0.275,
+  "gated": {
+   "fa_faces": 0.9959,
+   "fa_wearer": 1.0,
+   "fa_outside": 1.0,
+   "fa_nobody": 0.9901,
+   "miss": 0.0,
+   "face_AP": 0.296639539032754
+  }
+ }
+}

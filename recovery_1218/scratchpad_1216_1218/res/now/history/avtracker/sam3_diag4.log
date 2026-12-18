@@ -1,0 +1,43 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+Loading weights:   0%|          | 0/1797 [00:00<?, ?it/s]Loading weights:   6%|▌         | 106/1797 [00:00<00:01, 1051.92it/s]Loading weights:  12%|█▏        | 212/1797 [00:00<00:01, 897.60it/s] Loading weights:  17%|█▋        | 304/1797 [00:00<00:01, 901.96it/s]Loading weights:  22%|██▏       | 396/1797 [00:00<00:01, 882.96it/s]Loading weights:  45%|████▍     | 808/1797 [00:00<00:00, 1983.98it/s]Loading weights:  99%|█████████▉| 1785/1797 [00:00<00:00, 4529.73it/s]Loading weights: 100%|██████████| 1797/1797 [00:00<00:00, 2800.31it/s]
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+Skipping publisher trust check for 'kernels-community/cv-utils' because Hugging Face Hub is in offline mode.
+[transformers] Failed to load cv_utils kernel (your torch/cuda setup may not be supported): Version 1 of 'kernels-community/cv-utils' is not available in the local cache and Hugging Face Hub is in offline mode. Download the kernel while online first, or pass an explicit `revision=<commit>`.. NMS post-processing, hole filling, and sprinkle removal will be skipped.
+.NPU eager torch.bfloat16 frame 0 ids [0, 1] scores [0.9800000190734863, 0.9800000190734863] boxes [[972, 438, 1304, 876], [200, 400, 620, 842]]
+NPU eager torch.bfloat16 frame 1 ids [0, 1] scores [0.9800000190734863, 0.9800000190734863] boxes [[994, 472, 1326, 905], [239, 502, 651, 925]]
+NPU eager torch.bfloat16 frame 2 ids [0, 1] scores [0.9800000190734863, 0.9800000190734863] boxes [[997, 459, 1327, 896], [239, 494, 653, 916]]
+NPU eager torch.bfloat16 frame 3 ids [0, 1] scores [0.9800000190734863, 0.9800000190734863] boxes [[997, 451, 1328, 887], [240, 490, 654, 914]]
+NPU eager torch.bfloat16 frame 4 ids [0, 1] scores [0.9800000190734863, 0.9800000190734863] boxes [[997, 447, 1328, 884], [239, 487, 652, 911]]
+NPU eager torch.bfloat16 frame 5 ids [0, 1] scores [0.9800000190734863, 0.9800000190734863] boxes [[997, 444, 1326, 885], [239, 488, 653, 912]]
+NPU eager torch.bfloat16 frame 6 ids [0, 1] scores [0.9800000190734863, 0.9800000190734863] boxes [[984, 422, 1309, 866], [229, 473, 637, 902]]
+NPU eager torch.bfloat16 frame 7 ids [0, 1] scores [0.9800000190734863, 0.9800000190734863] boxes [[859, 434, 1192, 873], [106, 380, 511, 823]]
+NPU eager torch.bfloat16 frame 8 ids [0, 1] scores [0.9800000190734863, 0.9800000190734863] boxes [[994, 450, 1323, 892], [227, 396, 642, 823]]
+NPU eager torch.bfloat16 frame 9 ids [0, 1] scores [0.9800000190734863, 0.9800000190734863] boxes [[1090, 477, 1413, 912], [312, 430, 734, 847]]
+NPU eager torch.bfloat16 frame 10 ids [0, 1] scores [0.9800000190734863, 0.9800000190734863] boxes [[1046, 465, 1367, 899], [271, 426, 690, 848]]
+NPU eager torch.bfloat16 frame 11 ids [0, 1] scores [0.9800000190734863, 0.9800000190734863] boxes [[1036, 469, 1359, 903], [264, 436, 682, 856]]
+  time 27.8 s for 12 frames, mem GB 3.8
+Loading weights:   0%|          | 0/1797 [00:00<?, ?it/s]Loading weights:  12%|█▏        | 215/1797 [00:00<00:00, 2126.22it/s]Loading weights:  24%|██▍       | 438/1797 [00:00<00:00, 2180.63it/s]Loading weights:  37%|███▋      | 672/1797 [00:00<00:00, 2245.13it/s]Loading weights:  78%|███████▊  | 1409/1797 [00:00<00:00, 4258.53it/s]Loading weights: 100%|██████████| 1797/1797 [00:00<00:00, 4081.80it/s]
+..NPU eager torch.float32 frame 0 ids [0, 1] scores [0.9800000190734863, 0.9800000190734863] boxes [[972, 438, 1304, 876], [200, 400, 620, 842]]
+NPU eager torch.float32 frame 1 ids [0, 1] scores [0.9800000190734863, 0.9800000190734863] boxes [[994, 473, 1326, 905], [238, 502, 651, 925]]
+NPU eager torch.float32 frame 2 ids [0, 1] scores [0.9800000190734863, 0.9800000190734863] boxes [[997, 459, 1327, 896], [239, 494, 653, 916]]
+NPU eager torch.float32 frame 3 ids [0, 1] scores [0.9800000190734863, 0.9800000190734863] boxes [[996, 451, 1328, 887], [240, 490, 654, 914]]
+NPU eager torch.float32 frame 4 ids [0, 1] scores [0.9800000190734863, 0.9800000190734863] boxes [[997, 447, 1328, 884], [239, 487, 652, 911]]
+NPU eager torch.float32 frame 5 ids [0, 1] scores [0.9800000190734863, 0.9800000190734863] boxes [[997, 444, 1326, 885], [239, 488, 653, 912]]
+NPU eager torch.float32 frame 6 ids [0, 1] scores [0.9800000190734863, 0.9800000190734863] boxes [[984, 422, 1309, 866], [228, 473, 637, 902]]
+NPU eager torch.float32 frame 7 ids [0, 1] scores [0.9800000190734863, 0.9800000190734863] boxes [[859, 434, 1192, 873], [106, 380, 511, 823]]
+NPU eager torch.float32 frame 8 ids [0, 1] scores [0.9800000190734863, 0.9800000190734863] boxes [[994, 450, 1323, 892], [227, 396, 642, 823]]
+NPU eager torch.float32 frame 9 ids [0, 1] scores [0.9800000190734863, 0.9800000190734863] boxes [[1090, 477, 1413, 913], [312, 430, 734, 847]]
+NPU eager torch.float32 frame 10 ids [0, 1] scores [0.9800000190734863, 0.9800000190734863] boxes [[1046, 465, 1367, 899], [271, 426, 690, 848]]
+NPU eager torch.float32 frame 11 ids [0, 1] scores [0.9800000190734863, 0.9800000190734863] boxes [[1036, 469, 1359, 903], [264, 436, 682, 857]]
+  time 20.0 s for 12 frames, mem GB 6.8
+SAM3_DIAG4_DONE

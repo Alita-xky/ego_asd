@@ -1,0 +1,34 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+views 24
+1/24 EC_S05_R0 P2 ok 171s
+2/24 EC_S02_R0 P2 ok 419s
+3/24 EC_S01_R1 P2 ok 573s
+4/24 EC_S04_R0 P2 ok 742s
+5/24 EC_S01_R0 P2 ok 762s
+6/24 EC_S08_R0 P2 ok 60s
+7/24 EC_S07_R0 P2 ok 341s
+8/24 EC_S02_R1 P2 ok 1045s
+9/24 EC_S04_R1 P2 ok 1049s
+10/24 EC_S09_R0 P2 ok 224s
+11/24 EC_S10_R0 P2 ok 112s
+12/24 EC_S05_R1 P2 ok 1418s
+13/24 EC_S03_R0 P2 ok 1605s
+14/24 EC_S11_R0 P2 ok 57s
+15/24 EC_S11_R2 P2 ok 57s
+16/24 EC_S07_R1 P2 ok 1000s
+17/24 EC_S10_R1 P2 ok 657s
+18/24 EC_S10_R2 P2 ok 652s
+19/24 EC_S06_R0 P2 ok 1730s
+20/24 EC_S11_R1 P2 ok 591s
+21/24 EC_S08_R1 P2 ok 1441s
+22/24 EC_S11_R3 P2 ok 595s
+23/24 EC_S09_R1 P2 ok 1345s
+24/24 EC_S12_R0 P2 ok 1608s
+ALL_DONE

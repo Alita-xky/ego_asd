@@ -1,0 +1,11 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+IDENT egocom test {"views": 26, "windows": 104783, "speech": 67414, "wearer": 23893, "visible_spk": 26844, "offscreen": 17050, "off_seen_before": 134, "off_seen_speaking_before": 16638, "off_never_seen": 330, "multi": 456, "wearer_flag_mismatch": 0, "off_flag_mismatch": 0, "talk_overflow": 0, "off_total_person_windows": 17102}
+IDENT easycom9 test {"views": 5, "windows": 23025, "speech": 18025, "wearer": 6283, "visible_spk": 12984, "offscreen": 1261, "off_seen_before": 16, "off_seen_speaking_before": 1255, "off_never_seen": 4, "multi": 3191, "wearer_flag_mismatch": 0, "off_flag_mismatch": 0, "talk_overflow": 0, "off_total_person_windows": 1275}
+IDENT ego4d test {"views": 50, "windows": 296125, "speech": 145306, "wearer": 65201, "visible_spk": 80263, "offscreen": 20905, "off_seen_before": 1016, "off_seen_speaking_before": 19446, "off_never_seen": 499, "multi": 22027, "wearer_flag_mismatch": 1061, "off_flag_mismatch": 471, "talk_overflow": 0, "off_total_person_windows": 20961}

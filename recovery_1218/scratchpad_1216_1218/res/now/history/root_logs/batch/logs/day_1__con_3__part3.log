@@ -1,0 +1,210 @@
+{
+ "conv": "day_1__con_3__part3",
+ "persons": [
+  1,
+  2,
+  3
+ ],
+ "cams": [
+  1,
+  2,
+  3
+ ],
+ "wav_vs_mp4": {
+  "1": {
+   "lag_s": -0.04,
+   "peak": 0.982,
+   "len_wav_s": 297.19225,
+   "len_mp4_s": 297.1921875
+  },
+  "2": {
+   "lag_s": 0.0,
+   "peak": 1.0,
+   "len_wav_s": 297.2154375,
+   "len_mp4_s": 297.2154375
+  },
+  "3": {
+   "lag_s": 0.0,
+   "peak": 1.0,
+   "len_wav_s": 297.19225,
+   "len_mp4_s": 297.1921875
+  }
+ },
+ "device_lag_s": {
+  "2": {
+   "lag_s": -0.04,
+   "peak": 0.203
+  },
+  "3": {
+   "lag_s": -0.04,
+   "peak": 0.222
+  }
+ },
+ "sync": {
+  "1": {
+   "lag_s": 0.0,
+   "auc_at_0": 0.772,
+   "auc_best": 0.772
+  },
+  "2": {
+   "lag_s": -0.04,
+   "auc_at_0": 0.859,
+   "auc_best": 0.863
+  },
+  "3": {
+   "lag_s": -0.04,
+   "auc_at_0": 0.768,
+   "auc_best": 0.771
+  }
+ },
+ "nearfield": {
+  "1": {
+   "auc_own_vs_other": 0.972,
+   "median_margin_own_db": 13.7,
+   "median_margin_other_db": -13.2,
+   "thr_db": 0.2,
+   "vad_vs_transcript_P_R_F1": [
+    0.889,
+    0.85,
+    0.869
+   ],
+   "transcript_speech_s": 129.0,
+   "vad_speech_s": 123.4,
+   "vad_only_s": 13.7,
+   "transcript_only_s": 19.3
+  },
+  "2": {
+   "auc_own_vs_other": 0.977,
+   "median_margin_own_db": 12.4,
+   "median_margin_other_db": -15.4,
+   "thr_db": -1.5,
+   "vad_vs_transcript_P_R_F1": [
+    0.717,
+    0.914,
+    0.803
+   ],
+   "transcript_speech_s": 60.3,
+   "vad_speech_s": 76.9,
+   "vad_only_s": 21.8,
+   "transcript_only_s": 5.2
+  },
+  "3": {
+   "auc_own_vs_other": 0.958,
+   "median_margin_own_db": 12.5,
+   "median_margin_other_db": -13.8,
+   "thr_db": -0.6,
+   "vad_vs_transcript_P_R_F1": [
+    0.648,
+    0.817,
+    0.723
+   ],
+   "transcript_speech_s": 46.4,
+   "vad_speech_s": 58.6,
+   "vad_only_s": 20.6,
+   "transcript_only_s": 8.5
+  }
+ }
+}
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+...P1: frames 7450  dets 7745  tracks 126  face-frames 7416  time det 279s crop 45s total 364s
+P2: frames 7450  dets 8812  tracks 140  face-frames 8534  time det 253s crop 43s total 323s
+P3: frames 7450  dets 6886  tracks 93  face-frames 6733  time det 244s crop 41s total 306s
+{
+ "conv": "day_1__con_3__part3",
+ "cams": [
+  1,
+  2,
+  3
+ ],
+ "persons": [
+  1,
+  2,
+  3
+ ],
+ "tracks": 359,
+ "good_tracks": 319,
+ "good_seconds": 888.6,
+ "seed": {
+  "1": {
+   "cluster_seconds": 383.4,
+   "share_in_own_view": 0.0
+  },
+  "2": {
+   "cluster_seconds": 264.0,
+   "share_in_own_view": 0.0
+  },
+  "3": {
+   "cluster_seconds": 233.6,
+   "share_in_own_view": 0.0
+  }
+ },
+ "lipsync_auc": {
+  "1": {
+   "vs_P1": 0.738,
+   "vs_P2": 0.364,
+   "vs_P3": 0.341
+  },
+  "2": {
+   "vs_P1": 0.302,
+   "vs_P2": 0.785,
+   "vs_P3": 0.337
+  },
+  "3": {
+   "vs_P1": 0.273,
+   "vs_P2": 0.418,
+   "vs_P3": 0.808
+  }
+ },
+ "face_seconds": 907.3,
+ "identity_seconds": {
+  "P1": 392.1,
+  "P2": 271.8,
+  "P3": 242.5,
+  "reflection": 0.0,
+  "unknown": 1.0
+ },
+ "per_view": {
+  "1": {
+   "wearer_speaking_s": 129.0,
+   "others_speaking_s": 106.0,
+   "others_speaking_visible_frac": 0.879,
+   "offscreen_speaking_s": 12.8,
+   "wearer_sound_s": 123.4,
+   "wearer_sound_not_transcript_s": 13.7,
+   "tracks": 126,
+   "face_seconds": 296.6
+  },
+  "2": {
+   "wearer_speaking_s": 60.3,
+   "others_speaking_s": 172.4,
+   "others_speaking_visible_frac": 0.922,
+   "offscreen_speaking_s": 13.4,
+   "wearer_sound_s": 76.9,
+   "wearer_sound_not_transcript_s": 21.8,
+   "tracks": 140,
+   "face_seconds": 341.4
+  },
+  "3": {
+   "wearer_speaking_s": 46.4,
+   "others_speaking_s": 187.0,
+   "others_speaking_visible_frac": 0.863,
+   "offscreen_speaking_s": 25.6,
+   "wearer_sound_s": 58.6,
+   "wearer_sound_not_transcript_s": 20.6,
+   "tracks": 93,
+   "face_seconds": 269.3
+  }
+ },
+ "lag_s": {
+  "1": 0.0,
+  "2": -0.04,
+  "3": -0.04
+ }
+}

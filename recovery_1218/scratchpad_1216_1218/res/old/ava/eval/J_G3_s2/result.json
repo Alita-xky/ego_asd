@@ -1,0 +1,7 @@
+{
+ "name": "J_G3_s2",
+ "run": "/home/ma-user/modelarts/user-job-dir/ego_asd/joint/G3_s2/ava",
+ "rows": 768307,
+ "unscored_rows": 2995,
+ "mAP": 80.09
+}

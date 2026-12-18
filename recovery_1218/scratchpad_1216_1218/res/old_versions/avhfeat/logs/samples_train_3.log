@@ -1,0 +1,25 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+train shard 3 view 1/16 samples 1468 slot_mismatch 0 2s
+train shard 3 view 2/16 samples 1468 slot_mismatch 0 3s
+train shard 3 view 3/16 samples 1483 slot_mismatch 0 5s
+train shard 3 view 4/16 samples 1443 slot_mismatch 0 7s
+train shard 3 view 5/16 samples 18 slot_mismatch 0 7s
+train shard 3 view 6/16 samples 1493 slot_mismatch 0 9s
+train shard 3 view 7/16 samples 1128 slot_mismatch 0 10s
+train shard 3 view 8/16 samples 1028 slot_mismatch 0 11s
+train shard 3 view 9/16 samples 6333 slot_mismatch 0 18s
+train shard 3 view 10/16 samples 6068 slot_mismatch 0 24s
+train shard 3 view 11/16 samples 7553 slot_mismatch 0 32s
+train shard 3 view 12/16 samples 7408 slot_mismatch 0 41s
+train shard 3 view 13/16 samples 6168 slot_mismatch 0 47s
+train shard 3 view 14/16 samples 6098 slot_mismatch 0 55s
+train shard 3 view 15/16 samples 5528 slot_mismatch 0 61s
+train shard 3 view 16/16 samples 7823 slot_mismatch 0 72s
+SHARD_DONE train 3 0

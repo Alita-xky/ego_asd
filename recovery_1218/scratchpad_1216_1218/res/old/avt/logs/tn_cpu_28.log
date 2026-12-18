@@ -1,0 +1,32 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+Xiangsheng_A_1-2 P1 rows 5207 853s
+Xiangsheng_A_6-7 P1 rows 3329 494s
+anime_Conan_32 P1 rows 1936 288s
+anime_Shin_14 P1 rows 1 0s
+chouxiang_A_37 P1 rows 2626 389s
+chouxiang_A_69 P1 rows 2829 414s
+documentary_A_18 P1 rows 2175 298s
+documentary_A_47 P1 rows 4127 616s
+friends_14 P1 rows 2832 436s
+friends_5 P1 rows 2576 389s
+interview_Z_16 P1 rows 2812 419s
+narration_B_24 P1 rows 2894 439s
+opera_A_15 P1 rows 3454 545s
+outdoor_A_13 P1 rows 1186 182s
+outdoor_C_7 P1 rows 1917 289s
+peakyblinders_19 P1 rows 1485 229s
+rap_replica_4 P1 rows 4423 694s
+sherlock_33 P1 rows 1807 298s
+stage_E_5 P1 rows 1594 241s
+tokusatsu_Jinjia_16 P1 rows 2822 446s
+tokusatsu_Seven_12 P1 rows 1876 269s
+tokusatsu_Tiga_19 P1 rows 3279 495s
+tokusatsu_Tiga_48 P1 rows 3662 546s
+INFER_DONE talknet_ava 27

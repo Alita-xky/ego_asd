@@ -1,0 +1,164 @@
+{
+ "gt": "/home/ma-user/modelarts/user-job-dir/ego_asd/ec/trackgt/easycom9_test_gt.json",
+ "pred": "/home/ma-user/modelarts/user-job-dir/ego_asd/ident/tracks/P6_main_easycom9_tracks.json",
+ "results": {
+  "20": {
+   "all": {
+    "HOTA": 71.66,
+    "DetA": 71.34,
+    "AssA": 71.99,
+    "LocA_deg": 1.56,
+    "TP": 11781,
+    "FN": 2994,
+    "FP": 1740,
+    "gt": 14775,
+    "recall": 79.74,
+    "precision": 87.13,
+    "IDF1": 83.1
+   },
+   "visible": {
+    "HOTA": 74.16,
+    "DetA": 76.32,
+    "AssA": 72.07,
+    "LocA_deg": 1.53,
+    "TP": 11738,
+    "FN": 2300,
+    "FP": 1342,
+    "gt": 14038,
+    "recall": 83.62,
+    "precision": 89.74
+   },
+   "offscreen": {
+    "HOTA": 13.89,
+    "DetA": 3.79,
+    "AssA": 50.92,
+    "LocA_deg": 11.68,
+    "TP": 43,
+    "FN": 694,
+    "FP": 398,
+    "gt": 737,
+    "recall": 5.83,
+    "precision": 9.75
+   },
+   "on_and_off": {
+    "HOTA": 47.09,
+    "DetA": 33.41,
+    "AssA": 66.36,
+    "LocA_deg": 2.44,
+    "TP": 274,
+    "FN": 389,
+    "FP": 157,
+    "gt": 663,
+    "recall": 41.33,
+    "precision": 63.57
+   },
+   "multi": {
+    "HOTA": 62.89,
+    "DetA": 56.02,
+    "AssA": 70.59,
+    "LocA_deg": 2.08,
+    "TP": 1618,
+    "FN": 1057,
+    "FP": 213,
+    "gt": 2675,
+    "recall": 60.49,
+    "precision": 88.37
+   },
+   "reentry": {
+    "HOTA": 74.91,
+    "DetA": 79.15,
+    "AssA": 70.9,
+    "LocA_deg": 1.8,
+    "TP": 8507,
+    "FN": 2241,
+    "FP": 0,
+    "gt": 10748,
+    "recall": 79.15,
+    "precision": 100.0,
+    "n_ids": 11
+   },
+   "n_gt_ids": 17,
+   "n_pred_ids": 23,
+   "thr_deg": 20.0
+  },
+  "10": {
+   "all": {
+    "HOTA": 70.22,
+    "DetA": 69.81,
+    "AssA": 70.64,
+    "LocA_deg": 1.41,
+    "TP": 11633,
+    "FN": 3142,
+    "FP": 1888,
+    "gt": 14775,
+    "recall": 78.73,
+    "precision": 86.04,
+    "IDF1": 82.1
+   },
+   "visible": {
+    "HOTA": 72.78,
+    "DetA": 74.96,
+    "AssA": 70.67,
+    "LocA_deg": 1.41,
+    "TP": 11619,
+    "FN": 2419,
+    "FP": 1462,
+    "gt": 14038,
+    "recall": 82.77,
+    "precision": 88.82
+   },
+   "offscreen": {
+    "HOTA": 7.26,
+    "DetA": 1.2,
+    "AssA": 43.81,
+    "LocA_deg": 5.26,
+    "TP": 14,
+    "FN": 723,
+    "FP": 426,
+    "gt": 737,
+    "recall": 1.9,
+    "precision": 3.18
+   },
+   "on_and_off": {
+    "HOTA": 45.62,
+    "DetA": 31.81,
+    "AssA": 65.42,
+    "LocA_deg": 1.97,
+    "TP": 264,
+    "FN": 399,
+    "FP": 167,
+    "gt": 663,
+    "recall": 39.82,
+    "precision": 61.25
+   },
+   "multi": {
+    "HOTA": 61.24,
+    "DetA": 54.1,
+    "AssA": 69.31,
+    "LocA_deg": 1.83,
+    "TP": 1582,
+    "FN": 1093,
+    "FP": 249,
+    "gt": 2675,
+    "recall": 59.14,
+    "precision": 86.4
+   },
+   "reentry": {
+    "HOTA": 73.45,
+    "DetA": 77.87,
+    "AssA": 69.27,
+    "LocA_deg": 1.61,
+    "TP": 8370,
+    "FN": 2378,
+    "FP": 0,
+    "gt": 10748,
+    "recall": 77.87,
+    "precision": 100.0,
+    "n_ids": 11
+   },
+   "n_gt_ids": 17,
+   "n_pred_ids": 23,
+   "thr_deg": 10.0
+  }
+ }
+}

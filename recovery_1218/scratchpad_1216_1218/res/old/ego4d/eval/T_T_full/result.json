@@ -1,0 +1,9 @@
+{
+ "name": "T_T_full",
+ "run": "/home/ma-user/modelarts/user-job-dir/ego_asd/temporal/T_full/test_ego4d",
+ "rows": 472336,
+ "positives": 100448,
+ "unscored_rows": 0,
+ "mAP": 69.46,
+ "plain_AP": 69.45
+}

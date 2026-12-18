@@ -1,0 +1,7 @@
+{
+ "name": "T_T_gident_noctx",
+ "run": "/home/ma-user/modelarts/user-job-dir/ego_asd/temporal/T_gident_noctx/test_ava",
+ "rows": 768307,
+ "unscored_rows": 2995,
+ "mAP": 90.04
+}

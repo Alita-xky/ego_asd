@@ -1,0 +1,33 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+Putin_A_7 P1 rows 3184 466s
+Xiangsheng_A_3-4 P1 rows 9136 1320s
+anime_Conan_16 P1 rows 255 37s
+anime_Conan_45 P1 rows 2839 409s
+anime_Shin_9 P1 rows 258 37s
+chouxiang_A_51 P1 rows 1911 279s
+chouxiang_A_83 P1 rows 2578 378s
+documentary_A_30 P1 rows 2028 295s
+documentary_A_6 P1 rows 2221 326s
+friends_27 P1 rows 3093 448s
+friends_8 P1 rows 2771 397s
+narration_A_2 P1 rows 1434 203s
+narration_D_11 P1 rows 4120 589s
+opera_A_29 P1 rows 2279 329s
+outdoor_A_9 P1 rows 1510 214s
+outdoor_D_5 P1 rows 2624 377s
+peakyblinders_31 P1 rows 2901 414s
+sherlock_17 P1 rows 2646 380s
+small_A_11 P1 rows 67331 9201s
+stage_B_3 P1 rows 5292 697s
+tokusatsu_Ace_2 P1 rows 3491 451s
+tokusatsu_Jinjia_29 P1 rows 3053 389s
+tokusatsu_Seven_7 P1 rows 2474 316s
+tokusatsu_Tiga_31 P1 rows 1323 171s
+INFER_DONE talknet_ava 27

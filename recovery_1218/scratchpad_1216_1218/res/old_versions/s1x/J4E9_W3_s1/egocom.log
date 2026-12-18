@@ -1,0 +1,23 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+egocom train 51200/544708 200s
+egocom train 102400/544708 399s
+egocom train 153600/544708 594s
+egocom train 204800/544708 778s
+egocom train 256000/544708 963s
+egocom train 307200/544708 1147s
+egocom train 358400/544708 1333s
+egocom train 409600/544708 1519s
+egocom train 460800/544708 1703s
+egocom train 512000/544708 1887s
+EXPORT_DONE egocom train 544708 2009
+EXPORT_DONE egocom val 43179 173
+egocom test 51200/104783 199s
+egocom test 102400/104783 396s
+EXPORT_DONE egocom test 104783 405

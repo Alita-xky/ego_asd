@@ -1,0 +1,36 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+train shard 3 view 1/27 samples 3576 grid 4551 22s
+train shard 3 view 2/27 samples 3172 grid 4551 28s
+train shard 3 view 3/27 samples 2733 grid 4551 34s
+train shard 3 view 4/27 samples 2901 grid 4551 40s
+train shard 3 view 5/27 samples 2120 grid 4551 47s
+train shard 3 view 6/27 samples 2785 grid 4551 53s
+train shard 3 view 7/27 samples 3773 grid 4551 59s
+train shard 3 view 8/27 samples 3188 grid 4551 66s
+train shard 3 view 9/27 samples 2976 grid 4551 72s
+train shard 3 view 10/27 samples 3544 grid 4551 78s
+train shard 3 view 11/27 samples 3139 grid 4551 85s
+train shard 3 view 12/27 samples 3778 grid 4551 91s
+train shard 3 view 13/27 samples 2983 grid 4551 97s
+train shard 3 view 14/27 samples 2904 grid 4551 104s
+train shard 3 view 15/27 samples 3276 grid 4551 110s
+train shard 3 view 16/27 samples 2323 grid 4551 116s
+train shard 3 view 17/27 samples 2892 grid 4551 123s
+train shard 3 view 18/27 samples 3400 grid 4551 129s
+train shard 3 view 19/27 samples 4030 grid 4551 135s
+train shard 3 view 20/27 samples 3611 grid 4551 142s
+train shard 3 view 21/27 samples 2554 grid 4551 148s
+train shard 3 view 22/27 samples 3054 grid 4551 154s
+train shard 3 view 23/27 samples 3519 grid 4551 161s
+train shard 3 view 24/27 samples 2623 grid 4551 167s
+train shard 3 view 25/27 samples 2818 grid 4551 173s
+train shard 3 view 26/27 samples 3733 grid 4551 180s
+train shard 3 view 27/27 samples 3340 grid 4551 186s
+SHARD_DONE train 3 27 186

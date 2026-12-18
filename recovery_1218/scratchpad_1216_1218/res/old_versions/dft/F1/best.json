@@ -1,0 +1,16 @@
+{
+ "egocom": {
+  "face_AP": 0.7584,
+  "faces": 2271,
+  "pos": 763
+ },
+ "ego4d": {
+  "face_AP": 0.4502,
+  "faces": 3865,
+  "pos": 785
+ },
+ "mean_AP": 0.6043,
+ "step": 50196,
+ "tag": "end",
+ "sec": 15878
+}

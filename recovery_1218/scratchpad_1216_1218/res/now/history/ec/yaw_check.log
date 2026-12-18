@@ -1,0 +1,17 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+EC_S01_R0 pairs 3899
+EC_S01_R1 pairs 3041
+EC_S02_R0 pairs 2099
+EC_S02_R1 pairs 5605
+EC_S03_R0 pairs 8399
+sign +1: per-0.2s yaw error median 0.70 p90 10.46 deg (n 23043); accumulated over 1 s / 5 s / 15 s: median 6.2 / 98.2 / 181.4  p90 158.0 / 322.6 / 604.1
+sign -1: per-0.2s yaw error median 1.16 p90 26.54 deg (n 23043); accumulated over 1 s / 5 s / 15 s: median 15.4 / 106.0 / 190.1  p90 160.7 / 332.2 / 622.8
+mocap |yaw change| per 0.2 s: median 0.57 p90 5.99
+YAW_CHECK_DONE

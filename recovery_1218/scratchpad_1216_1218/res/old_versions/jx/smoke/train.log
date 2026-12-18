@@ -1,0 +1,17 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+{"params_M": 7.37, "train": {"ego4d": 386937}, "val": {"ego4d": 41241}, "start_epoch": 0}
+step 0 loss 1.7609 {'map': 0.7352880835533142, 'state': 2.664206027984619, 'face': 0.7591651082038879, 'dir': 0.0} 12.62s
+step 1 loss 1.5820 {'map': 0.7312850952148438, 'state': 1.5712705850601196, 'face': 0.6935833096504211, 'dir': 0.0} 0.07s
+step 2 loss 1.5074 {'map': 0.7186005115509033, 'state': 1.5608056783676147, 'face': 0.6327450275421143, 'dir': 0.0} 0.07s
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/numpy/core/fromnumeric.py:3504: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/numpy/core/_methods.py:129: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+SMOKE {"sec_per_step": NaN, "steps_per_epoch": 6046, "est_min_per_epoch": NaN, "val_smoke": {"ego4d": 1.3459797382354737}}

@@ -1,0 +1,32 @@
+AO_TRACKS easycom9 diarizen_v2 views 5 wearer cluster found in 5
+AO_TRACKS easycom9 pyannote_c1 views 5 wearer cluster found in 5
+AO_TRACKS egocom diarizen_v2 views 26 wearer cluster found in 22
+AO_TRACKS egocom pyannote_c1 views 26 wearer cluster found in 16
+easycom9  ours_s1234                 HOTA@10/20/30  72.7  74.3  74.6 | LocA@20  1.6 deg | off HOTA@10/20/30  38.8  43.9  44.8 LocA_off  4.9
+easycom9  ours_s2                    HOTA@10/20/30  72.1  73.7  73.9 | LocA@20  1.6 deg | off HOTA@10/20/30  40.0  45.0  45.9 LocA_off  5.0
+easycom9  ours_s3                    HOTA@10/20/30  72.9  74.5  74.7 | LocA@20  1.6 deg | off HOTA@10/20/30  38.2  43.1  44.0 LocA_off  4.7
+MISSING talknet_ft easycom9
+easycom9  diarizen_v2+dir_front      HOTA@10/20/30  37.6  52.5  57.9 | LocA@20  6.5 deg | off HOTA@10/20/30  11.2  21.9  26.1 LocA_off 10.7
+easycom9  diarizen_v2+dir_oracle     HOTA@10/20/30  37.7  52.7  58.2 | LocA@20  6.5 deg | off HOTA@10/20/30  13.5  24.5  29.6 LocA_off  9.8
+easycom9  pyannote_c1+dir_front      HOTA@10/20/30  34.8  48.2  53.1 | LocA@20  6.5 deg | off HOTA@10/20/30   9.7  18.2  22.2 LocA_off 10.4
+easycom9  pyannote_c1+dir_oracle     HOTA@10/20/30  34.8  48.4  53.3 | LocA@20  6.5 deg | off HOTA@10/20/30  10.4  21.0  25.4 LocA_off  9.4
+egocom    ours_s1234                 HOTA@10/20/30  65.8  65.8  65.8 | LocA@20  0.0 deg | off HOTA@10/20/30   0.0   0.0   0.0 LocA_off  nan
+egocom    ours_s2                    HOTA@10/20/30  64.7  64.7  64.8 | LocA@20  0.0 deg | off HOTA@10/20/30   0.0   0.0   0.0 LocA_off  nan
+egocom    ours_s3                    HOTA@10/20/30  64.8  64.8  64.8 | LocA@20  0.0 deg | off HOTA@10/20/30   0.0   0.0   0.0 LocA_off  nan
+egocom    talknet_ft                 HOTA@10/20/30  60.6  60.6  60.6 | LocA@20  0.0 deg | off HOTA@10/20/30   0.0   0.0   0.0 LocA_off  nan
+egocom    diarizen_v2+dir_front      HOTA@10/20/30  16.9  27.4  37.5 | LocA@20  9.5 deg | off HOTA@10/20/30   0.0   0.0   0.0 LocA_off  nan
+egocom    diarizen_v2+dir_oracle     HOTA@10/20/30  16.9  27.4  37.5 | LocA@20  9.5 deg | off HOTA@10/20/30   0.0   0.0   0.0 LocA_off  nan
+egocom    pyannote_c1+dir_front      HOTA@10/20/30  14.8  24.1  32.5 | LocA@20  9.5 deg | off HOTA@10/20/30   0.0   0.0   0.0 LocA_off  nan
+egocom    pyannote_c1+dir_oracle     HOTA@10/20/30  14.8  24.1  32.5 | LocA@20  9.5 deg | off HOTA@10/20/30   0.0   0.0   0.0 LocA_off  nan
+PER-VIEW HOTA@20 all (off): easycom9
+  EC_S01_R0      ours_s1234=77.4(19.13)  diarizen_v2+di=59.0(40.31)  diarizen_v2+di=59.0(40.31)
+  EC_S01_R1      ours_s1234=73.9(56.71)  diarizen_v2+di=57.3(26.54)  diarizen_v2+di=57.6(30.6)
+  EC_S02_R0      ours_s1234=68.9(40.17)  diarizen_v2+di=43.1(17.62)  diarizen_v2+di=43.1(17.43)
+  EC_S02_R1      ours_s1234=70.4(41.15)  diarizen_v2+di=45.7(19.22)  diarizen_v2+di=45.9(20.93)
+  EC_S03_R0      ours_s1234=78.0(48.16)  diarizen_v2+di=56.3(26.18)  diarizen_v2+di=56.7(31.77)
+  egocom ours_s1234 beats talknet_ft in 22/26 views
+  egocom ours_s1234 beats diarizen_v2+dir_front in 26/26 views
+  egocom ours_s1234 beats diarizen_v2+dir_oracle in 26/26 views
+  egocom ours_s1234 beats pyannote_c1+dir_front in 26/26 views
+  egocom ours_s1234 beats pyannote_c1+dir_oracle in 26/26 views
+TRACK_REPORT_DONE

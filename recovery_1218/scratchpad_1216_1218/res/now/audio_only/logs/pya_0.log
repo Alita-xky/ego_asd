@@ -1,0 +1,11 @@
+/home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/diarize_pya.py:18: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  sr, x = wavfile.read(f); wav = torch.from_numpy(x.astype(np.float32) / 32768.0)[None]
+/home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv_pya4/lib/python3.11/site-packages/pyannote/audio/models/blocks/pooling.py:102: UserWarning: std(): degrees of freedom is <= 0. Correction should be strictly less than the reduction factor (input numel divided by output numel). (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/ReduceOps.cpp:1927.)
+  std = sequences.std(dim=-1, correction=1)
+DIAR pyannote_c1 _test 0 32.4 s
+DIAR pyannote_c1 ego4d 10 412.4 s
+DIAR pyannote_c1 ego4d 26 403.6 s
+DIAR pyannote_c1 ego4d 42 412.2 s
+DIAR pyannote_c1 egocom 8 392.0 s
+DIAR pyannote_c1 egocom 24 1394.4 s
+DIAR_PART_DONE 0

@@ -1,0 +1,35 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+MISSING /home/ma-user/modelarts/user-job-dir/ego_asd/ec/asd_cache/EC_S03_R0/P2/score_lightasd_ava_diff.npy
+ASD_TO_S1 {"score": "lightasd_ava_diff", "slots": 47518, "scored": 31347, "unscored": 16171, "out": "/home/ma-user/modelarts/user-job-dir/ego_asd/s1x/ASD_lightasd_ava"}
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+TRACKS /home/ma-user/modelarts/user-job-dir/ego_asd/ident/tracks/ASD_lightasd_ava_easycom9_tracks.json
+IDENT ASD_lightasd_ava easycom9 {"DER": 1.0, "miss": 1.0, "fa": 0.0, "conf": 0.0, "off_recall": 0.0, "off_recall_known": 0.0, "off_prec": 0.0, "off_named": 0}
+thr 20 deg   row           HOTA   DetA   AssA   LocA   IDF1     TP     FN     FP
+              all            0.0    0.0    0.0    nan    0.0      0  14775      0
+              visible        0.0    0.0    0.0    nan             0  14038      0
+              offscreen      0.0    0.0    0.0    nan             0    737      0
+              on_and_off     0.0    0.0    0.0    nan             0    663      0
+              multi          0.0    0.0    0.0    nan             0   2675      0
+              reentry        0.0    0.0    0.0    nan             0  10748      0
+thr 10 deg   row           HOTA   DetA   AssA   LocA   IDF1     TP     FN     FP
+              all            0.0    0.0    0.0    nan    0.0      0  14775      0
+              visible        0.0    0.0    0.0    nan             0  14038      0
+              offscreen      0.0    0.0    0.0    nan             0    737      0
+              on_and_off     0.0    0.0    0.0    nan             0    663      0
+              multi          0.0    0.0    0.0    nan             0   2675      0
+              reentry        0.0    0.0    0.0    nan             0  10748      0
+TRACKEVAL /home/ma-user/modelarts/user-job-dir/ego_asd/ident/tracks/ASD_lightasd_ava_easycom9_tracks.json {"20": {"all": 0.0, "visible": 0.0, "offscreen": 0.0}, "10": {"all": 0.0, "visible": 0.0, "offscreen": 0.0}}

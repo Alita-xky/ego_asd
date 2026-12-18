@@ -1,0 +1,49 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+{"train_targets": {"egocom": 1007337, "easycom9": 233458, "ego4d": 1151102}, "val_targets": {"egocom": 88365, "ego4d": 118734}, "index_seconds": 3}
+ep 0 step 0/2343 loss 0.7368 3s
+ep 0 step 500/2343 loss 0.2273 50s
+ep 0 step 1000/2343 loss 0.2127 103s
+ep 0 step 1500/2343 loss 0.2066 150s
+ep 0 step 2000/2343 loss 0.2030 197s
+[W1202 20:37:20.617592723 compiler_depend.ts:250] Warning: CAUTION: The operator 'aten::_transformer_encoder_layer_fwd' is not currently supported on the NPU backend and will fall back to run on the CPU. This may have performance implications. (function npu_cpu_fallback)
+EPOCH {"epoch": 0, "train_loss": 0.20112, "loss": 0.20223, "val": {"egocom": {"face_AP": 0.9492, "wearer_AP": 0.9501, "off_AP": 0.87, "bce": 0.11395}, "ego4d": {"face_AP": 0.6592, "wearer_AP": 0.9445, "off_AP": 0.662, "bce": 0.29051}}, "minutes": 15.8}
+ep 1 step 0/2343 loss 0.1736 1s
+ep 1 step 500/2343 loss 0.1881 52s
+ep 1 step 1000/2343 loss 0.1875 101s
+ep 1 step 1500/2343 loss 0.1872 151s
+ep 1 step 2000/2343 loss 0.1864 201s
+EPOCH {"epoch": 1, "train_loss": 0.18579, "loss": 0.198805, "val": {"egocom": {"face_AP": 0.9501, "wearer_AP": 0.9508, "off_AP": 0.8761, "bce": 0.1179}, "ego4d": {"face_AP": 0.6696, "wearer_AP": 0.9462, "off_AP": 0.6942, "bce": 0.27971}}, "minutes": 15.6}
+ep 2 step 0/2343 loss 0.1838 2s
+ep 2 step 500/2343 loss 0.1838 54s
+ep 2 step 1000/2343 loss 0.1836 103s
+ep 2 step 1500/2343 loss 0.1831 153s
+ep 2 step 2000/2343 loss 0.1821 205s
+EPOCH {"epoch": 2, "train_loss": 0.18193, "loss": 0.198305, "val": {"egocom": {"face_AP": 0.9501, "wearer_AP": 0.9508, "off_AP": 0.8795, "bce": 0.11286}, "ego4d": {"face_AP": 0.6749, "wearer_AP": 0.946, "off_AP": 0.6768, "bce": 0.28375}}, "minutes": 15.5}
+ep 3 step 0/2343 loss 0.1794 2s
+ep 3 step 500/2343 loss 0.1791 53s
+ep 3 step 1000/2343 loss 0.1791 102s
+ep 3 step 1500/2343 loss 0.1786 152s
+ep 3 step 2000/2343 loss 0.1782 203s
+EPOCH {"epoch": 3, "train_loss": 0.17797, "loss": 0.195585, "val": {"egocom": {"face_AP": 0.9512, "wearer_AP": 0.9507, "off_AP": 0.8865, "bce": 0.11147}, "ego4d": {"face_AP": 0.6785, "wearer_AP": 0.9437, "off_AP": 0.7029, "bce": 0.2797}}, "minutes": 16.5}
+ep 4 step 0/2343 loss 0.1512 2s
+ep 4 step 500/2343 loss 0.1734 53s
+ep 4 step 1000/2343 loss 0.1748 104s
+ep 4 step 1500/2343 loss 0.1745 154s
+ep 4 step 2000/2343 loss 0.1741 207s
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 30 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

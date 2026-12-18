@@ -1,0 +1,11 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+DET {"clip": "0fe736da-48f1-4961-bd7a-b75ce13c91b4", "tracks": 84, "track_frames": 7246, "dets": 7452, "tracks_matched": 84, "face_frames_labelled": 6980, "annotated_head_frames": 8833, "annotated_persons": 2, "tracks_without_vector": 0, "sec_det": 4933, "sec": 5133}
+DET {"clip": "8324c0ba-7a10-42e1-90fd-afb4d3afa789", "tracks": 60, "track_frames": 10588, "dets": 10662, "tracks_matched": 58, "face_frames_labelled": 10287, "annotated_head_frames": 12255, "annotated_persons": 2, "tracks_without_vector": 0, "sec_det": 4776, "sec": 4971}
+DET_DONE shard 6/25 clips 2

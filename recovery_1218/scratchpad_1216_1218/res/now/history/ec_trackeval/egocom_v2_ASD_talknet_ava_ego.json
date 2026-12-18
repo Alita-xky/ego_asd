@@ -1,0 +1,85 @@
+{
+ "gt": "/home/ma-user/modelarts/user-job-dir/ego_asd/ec/trackgt/egocom_test_gt_v2.json",
+ "pred": "/home/ma-user/modelarts/user-job-dir/ego_asd/ident/tracks/ASD_talknet_ava_ego_egocom_tracks.json",
+ "results": {
+  "20": {
+   "all": {
+    "HOTA": 1.19,
+    "DetA": 0.47,
+    "AssA": 2.99,
+    "LocA_deg": 0.01,
+    "TP": 127,
+    "FN": 26750,
+    "FP": 115,
+    "gt": 26877,
+    "recall": 0.47,
+    "precision": 52.48,
+    "IDF1": 0.94
+   },
+   "visible": {
+    "HOTA": 1.19,
+    "DetA": 0.47,
+    "AssA": 2.99,
+    "LocA_deg": 0.01,
+    "TP": 127,
+    "FN": 26750,
+    "FP": 115,
+    "gt": 26877,
+    "recall": 0.47,
+    "precision": 52.48
+   },
+   "offscreen": {
+    "HOTA": 0.0,
+    "DetA": 0.0,
+    "AssA": 0.0,
+    "LocA_deg": NaN,
+    "TP": 0,
+    "FN": 0,
+    "FP": 0,
+    "gt": 0,
+    "recall": 0.0,
+    "precision": 0.0
+   },
+   "on_and_off": {
+    "HOTA": 0.0,
+    "DetA": 0.0,
+    "AssA": 0.0,
+    "LocA_deg": NaN,
+    "TP": 0,
+    "FN": 0,
+    "FP": 0,
+    "gt": 0,
+    "recall": 0.0,
+    "precision": 0.0
+   },
+   "multi": {
+    "HOTA": 0.0,
+    "DetA": 0.0,
+    "AssA": 0.0,
+    "LocA_deg": NaN,
+    "TP": 0,
+    "FN": 66,
+    "FP": 0,
+    "gt": 66,
+    "recall": 0.0,
+    "precision": 0.0
+   },
+   "reentry": {
+    "HOTA": 0.0,
+    "DetA": 0.0,
+    "AssA": 0.0,
+    "LocA_deg": NaN,
+    "TP": 0,
+    "FN": 0,
+    "FP": 0,
+    "gt": 0,
+    "recall": 0.0,
+    "precision": 0.0,
+    "n_ids": 0
+   },
+   "n_gt_ids": 52,
+   "n_pred_ids": 32,
+   "thr_deg": 20.0
+  }
+ }
+}

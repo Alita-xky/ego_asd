@@ -1,0 +1,10 @@
+ok   day_2__con_1__part1 named {1: 0.85, 2: 0.84, 3: 0.77} best {1: 1, 2: 2, 3: 3}
+ok   day_2__con_1__part2 named {1: 0.84, 2: 0.75, 3: 0.79} best {1: 1, 2: 2, 3: 3}
+ok   day_2__con_1__part3 named {1: 0.81, 2: 0.79, 3: 0.8} best {1: 1, 2: 2, 3: 3}
+ok   day_2__con_1__part4 named {1: 0.78, 2: 0.74, 3: 0.81} best {1: 1, 2: 2, 3: 3}
+ok   day_2__con_1__part5 named {1: 0.78, 2: 0.74, 3: 0.81} best {1: 1, 2: 2, 3: 3}
+ok   day_2__con_2__part1 named {1: 0.82, 2: 0.81} best {1: 1, 2: 2}
+ok   day_2__con_2__part2 named {1: 0.79, 2: 0.81} best {1: 1, 2: 2}
+ok   day_2__con_2__part3 named {1: 0.79, 2: 0.82} best {1: 1, 2: 2}
+ok   day_2__con_2__part4 named {1: 0.72, 2: 0.81} best {1: 1, 2: 2}
+flagged 0 of 9

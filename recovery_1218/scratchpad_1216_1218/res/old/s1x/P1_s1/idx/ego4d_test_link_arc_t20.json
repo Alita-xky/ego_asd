@@ -1,0 +1,25 @@
+{
+ "src": "ego4d",
+ "split": "test",
+ "t_link": 0.2,
+ "saved": {
+  "P": 0.7928,
+  "R": 0.5601,
+  "F1": 0.6564,
+  "tracks": 3254,
+  "persons": 120,
+  "slots": 176
+ },
+ "grid": {
+  "0.2": {
+   "P": 0.7928,
+   "R": 0.5601,
+   "F1": 0.6564,
+   "tracks": 3254,
+   "persons": 120,
+   "slots": 176
+  }
+ },
+ "tracks_without_vector": 1,
+ "tracks": 3254
+}

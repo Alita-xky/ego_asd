@@ -1,0 +1,82 @@
+{
+ "0": {
+  "ours": {
+   "miss": 15.4,
+   "fa": 12.0,
+   "conf": 9.6,
+   "DER": 37.0
+  },
+  "diarizen_v2": {
+   "miss": 4.5,
+   "fa": 44.5,
+   "conf": 4.2,
+   "DER": 53.2
+  },
+  "pyannote_c1": {
+   "miss": 2.9,
+   "fa": 56.5,
+   "conf": 8.8,
+   "DER": 68.2
+  }
+ },
+ "1": {
+  "ours": {
+   "miss": 8.3,
+   "fa": 8.9,
+   "conf": 9.0,
+   "DER": 26.2
+  },
+  "diarizen_v2": {
+   "miss": 3.3,
+   "fa": 34.3,
+   "conf": 2.8,
+   "DER": 40.4
+  },
+  "pyannote_c1": {
+   "miss": 1.7,
+   "fa": 43.3,
+   "conf": 5.8,
+   "DER": 50.8
+  }
+ },
+ "2": {
+  "ours": {
+   "miss": 6.2,
+   "fa": 6.4,
+   "conf": 8.6,
+   "DER": 21.2
+  },
+  "diarizen_v2": {
+   "miss": 3.6,
+   "fa": 25.6,
+   "conf": 2.2,
+   "DER": 31.4
+  },
+  "pyannote_c1": {
+   "miss": 1.4,
+   "fa": 31.3,
+   "conf": 4.1,
+   "DER": 36.8
+  }
+ },
+ "3": {
+  "ours": {
+   "miss": 5.1,
+   "fa": 5.3,
+   "conf": 8.5,
+   "DER": 18.9
+  },
+  "diarizen_v2": {
+   "miss": 3.9,
+   "fa": 20.6,
+   "conf": 1.8,
+   "DER": 26.3
+  },
+  "pyannote_c1": {
+   "miss": 1.2,
+   "fa": 24.8,
+   "conf": 3.1,
+   "DER": 29.1
+  }
+ }
+}

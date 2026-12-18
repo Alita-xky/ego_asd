@@ -1,0 +1,32 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+Xiangsheng_A_5-4 P1 rows 3657 510s
+anime_Conan_25 P1 rows 621 83s
+anime_Conan_7 P1 rows 451 63s
+chouxiang_A_19 P1 rows 1466 201s
+chouxiang_A_61 P1 rows 3783 487s
+documentary_A_10 P1 rows 993 128s
+documentary_A_4 P1 rows 1502 193s
+explore_A_7 P1 rows 939 121s
+friends_39 P1 rows 2614 341s
+interview_B_2 P1 rows 548 70s
+narration_B_15 P1 rows 1953 256s
+office_A_3 P1 rows 9582 1241s
+opera_A_6 P1 rows 2318 299s
+outdoor_C_18 P1 rows 2419 313s
+peakyblinders_11 P1 rows 2378 308s
+rap_replica_10 P1 rows 2489 316s
+sherlock_26 P1 rows 1257 161s
+small_A_8 P1 rows 20996 2714s
+stage_D_2 P1 rows 4167 522s
+tokusatsu_Ace_9 P1 rows 3184 414s
+tokusatsu_Jinjia_5 P1 rows 3322 426s
+tokusatsu_Tiga_11 P1 rows 2229 277s
+tokusatsu_Tiga_40 P1 rows 1577 197s
+INFER_DONE lightasd_ava 27

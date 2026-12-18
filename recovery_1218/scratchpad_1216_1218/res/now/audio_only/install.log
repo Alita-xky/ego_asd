@@ -1,0 +1,1136 @@
++ /home/ma-user/miniconda3/envs/Pytorch-2.7.1/bin/python3 -m venv /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv
++ . /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/bin/activate
+++ deactivate nondestructive
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ '[' -n /usr/bin/bash -o -n '' ']'
+++ hash -r
+++ '[' -n '' ']'
+++ unset VIRTUAL_ENV
+++ unset VIRTUAL_ENV_PROMPT
+++ '[' '!' nondestructive = nondestructive ']'
+++ VIRTUAL_ENV=/home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv
+++ export VIRTUAL_ENV
+++ _OLD_VIRTUAL_PATH=/home/ma-user/miniconda3/envs/Pytorch-2.7.1/bin:/home/ma-user/miniconda3/condabin:/usr/local/Ascend/nnal/atb/latest/atb/cxx_abi_0/bin:/usr/local/Ascend/ascend-toolkit/latest/bin:/usr/local/Ascend/ascend-toolkit/latest/compiler/ccec_compiler/bin:/usr/local/Ascend/ascend-toolkit/latest/tools/ccec_compiler/bin:/usr/local/python3.11.13/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ PATH=/home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/bin:/home/ma-user/miniconda3/envs/Pytorch-2.7.1/bin:/home/ma-user/miniconda3/condabin:/usr/local/Ascend/nnal/atb/latest/atb/cxx_abi_0/bin:/usr/local/Ascend/ascend-toolkit/latest/bin:/usr/local/Ascend/ascend-toolkit/latest/compiler/ccec_compiler/bin:/usr/local/Ascend/ascend-toolkit/latest/tools/ccec_compiler/bin:/usr/local/python3.11.13/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ export PATH
+++ '[' -n '' ']'
+++ '[' -z '' ']'
+++ _OLD_VIRTUAL_PS1=
+++ PS1='(venv) '
+++ export PS1
+++ VIRTUAL_ENV_PROMPT='(venv) '
+++ export VIRTUAL_ENV_PROMPT
+++ '[' -n /usr/bin/bash -o -n '' ']'
+++ hash -r
++ pip install -U pip wheel setuptools
+WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/te-0.4.0.dist-info due to invalid metadata entry 'name'
+WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/hccl-0.1.0.dist-info due to invalid metadata entry 'name'
+WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/te-0.4.0.dist-info due to invalid metadata entry 'name'
+WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/hccl-0.1.0.dist-info due to invalid metadata entry 'name'
+Looking in indexes: http://repo.huaweicloud.com/repository/pypi/simple
+Requirement already satisfied: pip in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (23.2.1)
+Collecting pip
+  Using cached http://repo.huaweicloud.com/repository/pypi/packages/07/25/ee8c38ae72d66b844ce8eb9711ba905dba21ca1a8a0c960057c41cd23337/pip-26.3-py3-none-any.whl (2.0 MB)
+Collecting wheel
+  Downloading http://repo.huaweicloud.com/repository/pypi/packages/2e/29/69cfbb602cd91690c55d38ba9fe53e6a7e76a6fa647bf38f19c138d25449/wheel-0.48.0-py3-none-any.whl (33 kB)
+Requirement already satisfied: setuptools in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (65.5.0)
+Collecting setuptools
+  Downloading http://repo.huaweicloud.com/repository/pypi/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl (876 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 876.3/876.3 kB 46.7 MB/s eta 0:00:00
+Collecting packaging>=24.0 (from wheel)
+  Downloading http://repo.huaweicloud.com/repository/pypi/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl (140 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 140.0/140.0 kB 20.9 MB/s eta 0:00:00
+WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/te-0.4.0.dist-info due to invalid metadata entry 'name'
+WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/hccl-0.1.0.dist-info due to invalid metadata entry 'name'
+Installing collected packages: setuptools, pip, packaging, wheel
+  Attempting uninstall: setuptools
+    WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/te-0.4.0.dist-info due to invalid metadata entry 'name'
+    WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/hccl-0.1.0.dist-info due to invalid metadata entry 'name'
+    Found existing installation: setuptools 65.5.0
+    Uninstalling setuptools-65.5.0:
+      Successfully uninstalled setuptools-65.5.0
+  Attempting uninstall: pip
+    WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/te-0.4.0.dist-info due to invalid metadata entry 'name'
+    WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/hccl-0.1.0.dist-info due to invalid metadata entry 'name'
+    Found existing installation: pip 23.2.1
+    Uninstalling pip-23.2.1:
+      Successfully uninstalled pip-23.2.1
+Successfully installed packaging-26.4 pip-26.3 setuptools-84.2.1 wheel-0.48.0
+WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/te-0.4.0.dist-info due to invalid metadata entry 'name'
+WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/hccl-0.1.0.dist-info due to invalid metadata entry 'name'
+WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/te-0.4.0.dist-info due to invalid metadata entry 'name'
+WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/hccl-0.1.0.dist-info due to invalid metadata entry 'name'
+WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/te-0.4.0.dist-info due to invalid metadata entry 'name'
+WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/hccl-0.1.0.dist-info due to invalid metadata entry 'name'
++ pip install torch==2.1.1 torchaudio==2.1.1 torchvision==0.16.1
+Looking in indexes: http://repo.huaweicloud.com/repository/pypi/simple
+Collecting torch==2.1.1
+  Downloading torch-2.1.1-cp311-cp311-manylinux2014_aarch64.whl (84.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 84.2/84.2 MB 5.2 MB/s  0:00:16
+Collecting torchaudio==2.1.1
+  Downloading torchaudio-2.1.1-cp311-cp311-manylinux2014_aarch64.whl (1.6 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.6/1.6 MB 8.0 MB/s  0:00:00
+Collecting torchvision==0.16.1
+  Using cached torchvision-0.16.1-cp311-cp311-manylinux2014_aarch64.whl (14.0 MB)
+Collecting filelock (from torch==2.1.1)
+  Downloading filelock-4.3.3-py3-none-any.whl (245 kB)
+Collecting typing-extensions (from torch==2.1.1)
+  Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Collecting sympy (from torch==2.1.1)
+  Using cached sympy-1.14.0-py3-none-any.whl (6.3 MB)
+Collecting networkx (from torch==2.1.1)
+  Using cached networkx-3.6.1-py3-none-any.whl (2.1 MB)
+Collecting jinja2 (from torch==2.1.1)
+  Using cached jinja2-3.1.6-py3-none-any.whl (134 kB)
+Collecting fsspec (from torch==2.1.1)
+  Using cached fsspec-2026.9.0-py3-none-any.whl (221 kB)
+Collecting numpy (from torchvision==0.16.1)
+  Using cached numpy-2.4.6-cp311-cp311-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl (16.0 MB)
+Collecting requests (from torchvision==0.16.1)
+  Using cached requests-2.34.2-py3-none-any.whl (73 kB)
+Collecting pillow!=8.3.*,>=5.3.0 (from torchvision==0.16.1)
+  Using cached pillow-13.0.0-cp311-cp311-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl (6.5 MB)
+Collecting MarkupSafe>=2.0 (from jinja2->torch==2.1.1)
+  Using cached markupsafe-3.0.4-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (24 kB)
+Collecting charset_normalizer<4,>=2 (from requests->torchvision==0.16.1)
+  Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (245 kB)
+Collecting idna<4,>=2.5 (from requests->torchvision==0.16.1)
+  Downloading idna-3.21-py3-none-any.whl (69 kB)
+Collecting urllib3<3,>=1.26 (from requests->torchvision==0.16.1)
+  Using cached urllib3-2.8.0-py3-none-any.whl (135 kB)
+Collecting certifi>=2023.5.7 (from requests->torchvision==0.16.1)
+  Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+Collecting mpmath<1.4,>=1.1.0 (from sympy->torch==2.1.1)
+  Using cached mpmath-1.3.0-py3-none-any.whl (536 kB)
+Installing collected packages: mpmath, urllib3, typing-extensions, sympy, pillow, numpy, networkx, MarkupSafe, idna, fsspec, filelock, charset_normalizer, certifi, requests, jinja2, torch, torchvision, torchaudio
+
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+auto-tune 0.1.0 requires decorator, which is not installed.
+opc-tool 0.1.0 requires attrs, which is not installed.
+opc-tool 0.1.0 requires decorator, which is not installed.
+opc-tool 0.1.0 requires psutil, which is not installed.
+schedule-search 0.0.1 requires absl-py, which is not installed.
+schedule-search 0.0.1 requires decorator, which is not installed.
+asc-opc-tool 0.1.0 requires attrs, which is not installed.
+asc-opc-tool 0.1.0 requires decorator, which is not installed.
+asc-opc-tool 0.1.0 requires psutil, which is not installed.
+Successfully installed MarkupSafe-3.0.4 certifi-2026.11.20 charset_normalizer-3.5.3 filelock-4.3.3 fsspec-2026.9.0 idna-3.21 jinja2-3.1.6 mpmath-1.3.0 networkx-3.6.1 numpy-2.4.6 pillow-13.0.0 requests-2.34.2 sympy-1.14.0 torch-2.1.1 torchaudio-2.1.1 torchvision-0.16.1 typing-extensions-4.16.0 urllib3-2.8.0
++ pip install -r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt -c /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/DiariZen/constraints.txt
+Looking in indexes: http://repo.huaweicloud.com/repository/pypi/simple
+Collecting einops (from -r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 1))
+  Using cached einops-0.8.2-py3-none-any.whl (65 kB)
+Collecting flit (from -r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 2))
+  Downloading flit-4.2.0-py3-none-any.whl (53 kB)
+Collecting h5py (from -r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 3))
+  Downloading h5py-3.16.0-cp311-cp311-manylinux_2_28_aarch64.whl (4.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.8/4.8 MB 14.1 MB/s  0:00:00
+Collecting joblib (from -r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 4))
+  Using cached joblib-1.6.0-py3-none-any.whl (306 kB)
+Collecting librosa (from -r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 6))
+  Downloading librosa-0.11.0-py3-none-any.whl (260 kB)
+Collecting numpy==1.26.4 (from -r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 7))
+  Using cached numpy-1.26.4-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (14.2 MB)
+Collecting pandas (from -r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 8))
+  Downloading pandas-3.1.2-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl (11.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.8/11.8 MB 82.2 MB/s  0:00:00
+Collecting pyyaml (from -r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 9))
+  Downloading pyyaml-6.0.4-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (810 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 810.9/810.9 kB 77.6 MB/s  0:00:00
+Collecting scipy (from -r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 10))
+  Using cached scipy-1.17.1-cp311-cp311-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl (33.1 MB)
+Collecting soundfile (from -r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 11))
+  Downloading soundfile-0.14.0-py2.py3-none-manylinux_2_28_aarch64.whl (1.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 17.0 MB/s  0:00:00
+Collecting tabulate (from -r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 12))
+  Using cached tabulate-0.10.0-py3-none-any.whl (39 kB)
+Collecting toml (from -r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 13))
+  Downloading toml-0.10.2-py2.py3-none-any.whl (16 kB)
+Collecting torchinfo (from -r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 14))
+  Downloading torchinfo-1.8.0-py3-none-any.whl (23 kB)
+Collecting tqdm (from -r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 15))
+  Using cached tqdm-4.70.1-py3-none-any.whl (80 kB)
+Collecting accelerate==1.6.0 (from -r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 16))
+  Downloading accelerate-1.6.0-py3-none-any.whl (354 kB)
+Requirement already satisfied: packaging>=20.0 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from accelerate==1.6.0->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 16)) (26.4)
+Collecting psutil (from accelerate==1.6.0->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 16))
+  Using cached psutil-7.2.2-cp36-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (156 kB)
+Requirement already satisfied: torch>=2.0.0 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from accelerate==1.6.0->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 16)) (2.1.1)
+Collecting huggingface-hub>=0.21.0 (from accelerate==1.6.0->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 16))
+  Downloading huggingface_hub-2.6.0-py3-none-any.whl (867 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 867.1/867.1 kB 82.9 MB/s  0:00:00
+Collecting safetensors>=0.4.3 (from accelerate==1.6.0->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 16))
+  Using cached safetensors-0.8.0-cp310-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (502 kB)
+Collecting flit_core>=4.2.0 (from flit->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 2))
+  Downloading flit_core-4.2.0-py3-none-any.whl (48 kB)
+Requirement already satisfied: requests in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from flit->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 2)) (2.34.2)
+Collecting docutils (from flit->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 2))
+  Downloading docutils-0.23.1-py3-none-any.whl (634 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 635.0/635.0 kB 5.8 MB/s  0:00:00
+Collecting tomli-w (from flit->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 2))
+  Downloading tomli_w-1.2.0-py3-none-any.whl (6.7 kB)
+Requirement already satisfied: pip in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from flit->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 2)) (26.3)
+Collecting cloudpickle>=3.0 (from joblib->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 4))
+  Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+Collecting audioread>=2.1.9 (from librosa->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 6))
+  Downloading audioread-3.1.0-py3-none-any.whl (23 kB)
+Collecting numba>=0.51.0 (from librosa->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 6))
+  Downloading numba-0.68.1-cp311-cp311-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl (3.5 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.5/3.5 MB 9.3 MB/s  0:00:00
+Collecting scikit-learn>=1.1.0 (from librosa->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 6))
+  Using cached scikit_learn-1.9.1-cp311-cp311-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl (9.0 MB)
+Collecting decorator>=4.3.0 (from librosa->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 6))
+  Downloading decorator-5.3.2-py3-none-any.whl (11 kB)
+Collecting pooch>=1.1 (from librosa->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 6))
+  Downloading pooch-1.9.0-py3-none-any.whl (67 kB)
+Collecting soxr>=0.3.2 (from librosa->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 6))
+  Downloading soxr-1.2.0-cp311-cp311-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl (225 kB)
+Requirement already satisfied: typing_extensions>=4.1.1 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from librosa->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 6)) (4.16.0)
+Collecting lazy_loader>=0.1 (from librosa->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 6))
+  Using cached lazy_loader-0.6-py3-none-any.whl (8.8 kB)
+Collecting msgpack>=1.0 (from librosa->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 6))
+  Downloading msgpack-1.2.4-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (466 kB)
+Collecting pandas (from -r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 8))
+  Downloading pandas-3.1.1-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl (11.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.8/11.8 MB 77.1 MB/s  0:00:00
+INFO: pip is looking at multiple versions of pandas to determine which version is compatible with other requirements. This could take a while.
+  Using cached pandas-3.1.0-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl (11.8 MB)
+  Using cached pandas-3.0.6-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl (10.6 MB)
+Collecting python-dateutil>=2.8.2 (from pandas->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 8))
+  Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Collecting cffi>=1.0 (from soundfile->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 11))
+  Downloading cffi-2.1.1-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.whl (218 kB)
+Collecting pycparser (from cffi>=1.0->soundfile->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 11))
+  Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+Collecting click<9.0.0,>=8.4.2 (from huggingface-hub>=0.21.0->accelerate==1.6.0->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 16))
+  Using cached click-8.5.1-py3-none-any.whl (126 kB)
+Requirement already satisfied: filelock>=3.10.0 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from huggingface-hub>=0.21.0->accelerate==1.6.0->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 16)) (4.3.3)
+Requirement already satisfied: fsspec>=2023.5.0 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from huggingface-hub>=0.21.0->accelerate==1.6.0->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 16)) (2026.9.0)
+Collecting hf-xet<2.0.0,>=1.8.0 (from huggingface-hub>=0.21.0->accelerate==1.6.0->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 16))
+  Using cached hf_xet-1.8.0-cp38-abi3-manylinux_2_28_aarch64.whl (4.1 MB)
+Collecting httpx2<3,>=2.0.0 (from huggingface-hub>=0.21.0->accelerate==1.6.0->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 16))
+  Downloading httpx2-2.18.0-py3-none-any.whl (99 kB)
+Collecting anyio>=4.10 (from httpx2<3,>=2.0.0->huggingface-hub>=0.21.0->accelerate==1.6.0->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 16))
+  Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+Collecting httpcore2==2.18.0 (from httpx2<3,>=2.0.0->huggingface-hub>=0.21.0->accelerate==1.6.0->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 16))
+  Downloading httpcore2-2.18.0-py3-none-any.whl (87 kB)
+Requirement already satisfied: idna>=3.18 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from httpx2<3,>=2.0.0->huggingface-hub>=0.21.0->accelerate==1.6.0->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 16)) (3.21)
+Collecting truststore>=0.10 (from httpx2<3,>=2.0.0->huggingface-hub>=0.21.0->accelerate==1.6.0->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 16))
+  Using cached truststore-0.10.5-py3-none-any.whl (19 kB)
+Collecting h11>=0.16 (from httpcore2==2.18.0->httpx2<3,>=2.0.0->huggingface-hub>=0.21.0->accelerate==1.6.0->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 16))
+  Using cached h11-0.16.0-py3-none-any.whl (37 kB)
+Collecting llvmlite<0.51,>=0.50.0dev0 (from numba>=0.51.0->librosa->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 6))
+  Downloading llvmlite-0.50.0-cp311-cp311-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl (58.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58.3/58.3 MB 18.1 MB/s  0:00:03
+Collecting platformdirs>=2.5.0 (from pooch>=1.1->librosa->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 6))
+  Downloading platformdirs-4.14.9-py3-none-any.whl (94 kB)
+Collecting tzdata (from python-dateutil>=2.8.2->pandas->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 8))
+  Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Requirement already satisfied: charset_normalizer<4,>=2 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from requests->flit->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 2)) (3.5.3)
+Requirement already satisfied: urllib3<3,>=1.26 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from requests->flit->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 2)) (2.8.0)
+Requirement already satisfied: certifi>=2023.5.7 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from requests->flit->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 2)) (2026.11.20)
+Collecting narwhals>=2.0.1 (from scikit-learn>=1.1.0->librosa->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 6))
+  Using cached narwhals-2.30.0-py3-none-any.whl (510 kB)
+Collecting threadpoolctl>=3.5.0 (from scikit-learn>=1.1.0->librosa->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 6))
+  Using cached threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+Requirement already satisfied: sympy in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from torch>=2.0.0->accelerate==1.6.0->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 16)) (1.14.0)
+Requirement already satisfied: networkx in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from torch>=2.0.0->accelerate==1.6.0->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 16)) (3.6.1)
+Requirement already satisfied: jinja2 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from torch>=2.0.0->accelerate==1.6.0->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 16)) (3.1.6)
+Requirement already satisfied: MarkupSafe>=2.0 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from jinja2->torch>=2.0.0->accelerate==1.6.0->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 16)) (3.0.4)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from sympy->torch>=2.0.0->accelerate==1.6.0->-r /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/req_trim.txt (line 16)) (1.3.0)
+Installing collected packages: tzdata, truststore, tqdm, torchinfo, tomli-w, toml, threadpoolctl, tabulate, safetensors, pyyaml, pycparser, psutil, platformdirs, numpy, narwhals, msgpack, llvmlite, lazy_loader, hf-xet, h11, flit_core, einops, docutils, decorator, cloudpickle, click, audioread, anyio, soxr, scipy, python-dateutil, pooch, numba, joblib, httpcore2, h5py, flit, cffi, soundfile, scikit-learn, pandas, httpx2, librosa, huggingface-hub, accelerate
+  Attempting uninstall: numpy
+    Found existing installation: numpy 2.4.6
+    Uninstalling numpy-2.4.6:
+      Successfully uninstalled numpy-2.4.6
+
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+opc-tool 0.1.0 requires attrs, which is not installed.
+schedule-search 0.0.1 requires absl-py, which is not installed.
+asc-opc-tool 0.1.0 requires attrs, which is not installed.
+op-compile-tool 0.1.0 requires getopt, which is not installed.
+op-compile-tool 0.1.0 requires inspect, which is not installed.
+op-compile-tool 0.1.0 requires multiprocessing, which is not installed.
+Successfully installed accelerate-1.6.0 anyio-4.16.0 audioread-3.1.0 cffi-2.1.1 click-8.5.1 cloudpickle-3.1.3 decorator-5.3.2 docutils-0.23.1 einops-0.8.2 flit-4.2.0 flit_core-4.2.0 h11-0.16.0 h5py-3.16.0 hf-xet-1.8.0 httpcore2-2.18.0 httpx2-2.18.0 huggingface-hub-2.6.0 joblib-1.6.0 lazy_loader-0.6 librosa-0.11.0 llvmlite-0.50.0 msgpack-1.2.4 narwhals-2.30.0 numba-0.68.1 numpy-1.26.4 pandas-3.0.6 platformdirs-4.14.9 pooch-1.9.0 psutil-7.2.2 pycparser-3.12 python-dateutil-4.0.0 pyyaml-6.0.4 safetensors-0.8.0 scikit-learn-1.9.1 scipy-1.17.1 soundfile-0.14.0 soxr-1.2.0 tabulate-0.10.0 threadpoolctl-3.8.0 toml-0.10.2 tomli-w-1.2.0 torchinfo-1.8.0 tqdm-4.70.1 truststore-0.10.5 tzdata-2026.6
++ cd /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/DiariZen
++ pip install -e . -c constraints.txt
+Looking in indexes: http://repo.huaweicloud.com/repository/pypi/simple
+Obtaining file:///home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/DiariZen
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Getting requirements to build editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: diarizen
+  Building editable for diarizen (pyproject.toml): started
+  Building editable for diarizen (pyproject.toml): finished with status 'done'
+  Created wheel for diarizen: filename=diarizen-0.0.1-py3-none-any.whl size=4946 sha256=8f5126b89d22ebfd2c9c7861ba7ef827d78aede834efbea1f65865f279abc10c
+  Stored in directory: /tmp/pip-ephem-wheel-cache-yj2bcqiu/wheels/e4/ce/41/7c5642a82ad705d06e1e8cc9963844419e1d4c12111c066ebb
+Successfully built diarizen
+Installing collected packages: diarizen
+Successfully installed diarizen-0.0.1
++ cd /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/DiariZen/pyannote-audio
++ pip install -e . -c ../constraints.txt
+Looking in indexes: http://repo.huaweicloud.com/repository/pypi/simple
+Obtaining file:///home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/DiariZen/pyannote-audio
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Getting requirements to build editable: finished with status 'done'
+  <string>:5: BuildBackendWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  /tmp/pip-build-env-w_zxzmdv/overlay/lib/python3.11/site-packages/setuptools/dist.py:599: BuildBackendWarning: Invalid dash-separated key 'author-email' in 'metadata' (setup.cfg), please use the underscore name 'author_email' instead.
+  !!
+  
+          ********************************************************************************
+          Usage of dash-separated 'author-email' will not be supported in future
+          versions. Please use the underscore name 'author_email' instead.
+  
+  
+          Available configuration options are listed in:
+          https://setuptools.pypa.io/en/latest/userguide/declarative_config.html
+  
+          This deprecation is overdue, please update your project and remove deprecated
+          calls to avoid build errors in the future.
+  
+          See https://github.com/pypa/setuptools/discussions/5011 for details.
+          ********************************************************************************
+  
+  !!
+    opt = self._enforce_underscore(opt, section)
+  /tmp/pip-build-env-w_zxzmdv/overlay/lib/python3.11/site-packages/setuptools/dist.py:599: BuildBackendWarning: Invalid dash-separated key 'long-description' in 'metadata' (setup.cfg), please use the underscore name 'long_description' instead.
+  !!
+  
+          ********************************************************************************
+          Usage of dash-separated 'long-description' will not be supported in future
+          versions. Please use the underscore name 'long_description' instead.
+  
+  
+          Available configuration options are listed in:
+          https://setuptools.pypa.io/en/latest/userguide/declarative_config.html
+  
+          This deprecation is overdue, please update your project and remove deprecated
+          calls to avoid build errors in the future.
+  
+          See https://github.com/pypa/setuptools/discussions/5011 for details.
+          ********************************************************************************
+  
+  !!
+    opt = self._enforce_underscore(opt, section)
+  /tmp/pip-build-env-w_zxzmdv/overlay/lib/python3.11/site-packages/setuptools/dist.py:599: BuildBackendWarning: Invalid dash-separated key 'long-description-content-type' in 'metadata' (setup.cfg), please use the underscore name 'long_description_content_type' instead.
+  !!
+  
+          ********************************************************************************
+          Usage of dash-separated 'long-description-content-type' will not be supported in future
+          versions. Please use the underscore name 'long_description_content_type' instead.
+  
+  
+          Available configuration options are listed in:
+          https://setuptools.pypa.io/en/latest/userguide/declarative_config.html
+  
+          This deprecation is overdue, please update your project and remove deprecated
+          calls to avoid build errors in the future.
+  
+          See https://github.com/pypa/setuptools/discussions/5011 for details.
+          ********************************************************************************
+  
+  !!
+    opt = self._enforce_underscore(opt, section)
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+  <string>:5: BuildBackendWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  /tmp/pip-build-env-w_zxzmdv/overlay/lib/python3.11/site-packages/setuptools/dist.py:810: BuildBackendWarning: The namespace_packages parameter is deprecated.
+  !!
+  
+          ********************************************************************************
+          Please replace its usage with implicit namespaces (PEP 420).
+  
+          See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages for details.
+          ********************************************************************************
+  
+  !!
+    ep.load()(self, ep.name, value)
+  /tmp/pip-build-env-w_zxzmdv/overlay/lib/python3.11/site-packages/setuptools/dist.py:599: BuildBackendWarning: Invalid dash-separated key 'author-email' in 'metadata' (setup.cfg), please use the underscore name 'author_email' instead.
+  !!
+  
+          ********************************************************************************
+          Usage of dash-separated 'author-email' will not be supported in future
+          versions. Please use the underscore name 'author_email' instead.
+          (Affected: pyannote.audio).
+  
+          Available configuration options are listed in:
+          https://setuptools.pypa.io/en/latest/userguide/declarative_config.html
+  
+          This deprecation is overdue, please update your project and remove deprecated
+          calls to avoid build errors in the future.
+  
+          See https://github.com/pypa/setuptools/discussions/5011 for details.
+          ********************************************************************************
+  
+  !!
+    opt = self._enforce_underscore(opt, section)
+  /tmp/pip-build-env-w_zxzmdv/overlay/lib/python3.11/site-packages/setuptools/dist.py:599: BuildBackendWarning: Invalid dash-separated key 'long-description' in 'metadata' (setup.cfg), please use the underscore name 'long_description' instead.
+  !!
+  
+          ********************************************************************************
+          Usage of dash-separated 'long-description' will not be supported in future
+          versions. Please use the underscore name 'long_description' instead.
+          (Affected: pyannote.audio).
+  
+          Available configuration options are listed in:
+          https://setuptools.pypa.io/en/latest/userguide/declarative_config.html
+  
+          This deprecation is overdue, please update your project and remove deprecated
+          calls to avoid build errors in the future.
+  
+          See https://github.com/pypa/setuptools/discussions/5011 for details.
+          ********************************************************************************
+  
+  !!
+    opt = self._enforce_underscore(opt, section)
+  /tmp/pip-build-env-w_zxzmdv/overlay/lib/python3.11/site-packages/setuptools/dist.py:599: BuildBackendWarning: Invalid dash-separated key 'long-description-content-type' in 'metadata' (setup.cfg), please use the underscore name 'long_description_content_type' instead.
+  !!
+  
+          ********************************************************************************
+          Usage of dash-separated 'long-description-content-type' will not be supported in future
+          versions. Please use the underscore name 'long_description_content_type' instead.
+          (Affected: pyannote.audio).
+  
+          Available configuration options are listed in:
+          https://setuptools.pypa.io/en/latest/userguide/declarative_config.html
+  
+          This deprecation is overdue, please update your project and remove deprecated
+          calls to avoid build errors in the future.
+  
+          See https://github.com/pypa/setuptools/discussions/5011 for details.
+          ********************************************************************************
+  
+  !!
+    opt = self._enforce_underscore(opt, section)
+  /tmp/pip-build-env-w_zxzmdv/overlay/lib/python3.11/site-packages/setuptools/dist.py:765: BuildBackendWarning: License classifiers are deprecated.
+  !!
+  
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+  
+          License :: OSI Approved :: MIT License
+  
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+  
+  !!
+    self._finalize_license_expression()
+  /tmp/pip-build-env-w_zxzmdv/overlay/lib/python3.11/site-packages/setuptools/_distutils/cmd.py:119: BuildBackendWarning: bdist_wheel.universal is deprecated
+  !!
+  
+          ********************************************************************************
+          With Python 2.7 end-of-life, support for building universal wheels
+          (i.e., wheels that support both Python 2 and Python 3)
+          is being obviated.
+          Please discontinue using this option, or if you still need it,
+          file an issue with pypa/setuptools describing your use case.
+  
+          This deprecation is overdue, please update your project and remove deprecated
+          calls to avoid build errors in the future.
+          ********************************************************************************
+  
+  !!
+    self.finalize_options()
+Collecting asteroid-filterbanks>=0.4 (from pyannote.audio==3.1.1)
+  Downloading asteroid_filterbanks-0.4.0-py3-none-any.whl (29 kB)
+Requirement already satisfied: einops>=0.6.0 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from pyannote.audio==3.1.1) (0.8.2)
+Requirement already satisfied: huggingface_hub>=0.13.0 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from pyannote.audio==3.1.1) (2.6.0)
+Collecting lightning>=2.0.1 (from pyannote.audio==3.1.1)
+  Downloading lightning-2.6.6-py3-none-any.whl (849 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 849.3/849.3 kB 29.9 MB/s  0:00:00
+Collecting omegaconf<3.0,>=2.1 (from pyannote.audio==3.1.1)
+  Downloading omegaconf-2.4.0-py3-none-any.whl (254 kB)
+Collecting pyannote.core==5.0.0 (from pyannote.audio==3.1.1)
+  Downloading pyannote.core-5.0.0-py3-none-any.whl (58 kB)
+Collecting pyannote.database==5.1.3 (from pyannote.audio==3.1.1)
+  Downloading pyannote.database-5.1.3-py3-none-any.whl (48 kB)
+Collecting pyannote.metrics==3.2.1 (from pyannote.audio==3.1.1)
+  Downloading pyannote.metrics-3.2.1-py3-none-any.whl (51 kB)
+Collecting pyannote.pipeline==3.0.1 (from pyannote.audio==3.1.1)
+  Downloading pyannote.pipeline-3.0.1-py3-none-any.whl (31 kB)
+Collecting pytorch_metric_learning>=2.1.0 (from pyannote.audio==3.1.1)
+  Downloading pytorch_metric_learning-2.9.0-py3-none-any.whl (127 kB)
+Collecting rich>=12.0.0 (from pyannote.audio==3.1.1)
+  Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+Collecting semver>=3.0.0 (from pyannote.audio==3.1.1)
+  Downloading semver-3.2.1-py3-none-any.whl (20 kB)
+Requirement already satisfied: soundfile>=0.12.1 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from pyannote.audio==3.1.1) (0.14.0)
+Collecting speechbrain>=0.5.14 (from pyannote.audio==3.1.1)
+  Using cached speechbrain-1.1.2-py3-none-any.whl (912 kB)
+Collecting tensorboardX>=2.6 (from pyannote.audio==3.1.1)
+  Downloading tensorboardx-2.6.5-py3-none-any.whl (87 kB)
+Requirement already satisfied: torch>=2.0.0 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from pyannote.audio==3.1.1) (2.1.1)
+Collecting torch_audiomentations>=0.11.0 (from pyannote.audio==3.1.1)
+  Downloading torch_audiomentations-0.12.0-py3-none-any.whl (48 kB)
+Requirement already satisfied: torchaudio>=2.1.1 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from pyannote.audio==3.1.1) (2.1.1)
+Collecting torchmetrics>=0.11.0 (from pyannote.audio==3.1.1)
+  Downloading torchmetrics-1.9.0-py3-none-any.whl (983 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 983.4/983.4 kB 100.5 MB/s  0:00:00
+Collecting sortedcontainers>=2.0.4 (from pyannote.core==5.0.0->pyannote.audio==3.1.1)
+  Using cached sortedcontainers-2.4.0-py2.py3-none-any.whl (29 kB)
+Requirement already satisfied: numpy>=1.10.4 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from pyannote.core==5.0.0->pyannote.audio==3.1.1) (1.26.4)
+Requirement already satisfied: scipy>=1.1 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from pyannote.core==5.0.0->pyannote.audio==3.1.1) (1.17.1)
+Requirement already satisfied: typing-extensions>=3.7.4.1 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from pyannote.core==5.0.0->pyannote.audio==3.1.1) (4.16.0)
+Requirement already satisfied: pyYAML>=3.12 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from pyannote.database==5.1.3->pyannote.audio==3.1.1) (6.0.4)
+Requirement already satisfied: pandas>=0.19 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from pyannote.database==5.1.3->pyannote.audio==3.1.1) (3.0.6)
+Collecting typer>=0.12.1 (from pyannote.database==5.1.3->pyannote.audio==3.1.1)
+  Downloading typer-0.29.3-py3-none-any.whl (121 kB)
+Requirement already satisfied: scikit-learn>=0.17.1 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from pyannote.metrics==3.2.1->pyannote.audio==3.1.1) (1.9.1)
+Collecting docopt>=0.6.2 (from pyannote.metrics==3.2.1->pyannote.audio==3.1.1)
+  Using cached docopt-0.6.2-py2.py3-none-any.whl
+Requirement already satisfied: tabulate>=0.7.7 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from pyannote.metrics==3.2.1->pyannote.audio==3.1.1) (0.10.0)
+Collecting matplotlib>=2.0.0 (from pyannote.metrics==3.2.1->pyannote.audio==3.1.1)
+  Using cached matplotlib-3.11.2-cp311-cp311-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl (10.7 MB)
+Requirement already satisfied: sympy>=1.1 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from pyannote.metrics==3.2.1->pyannote.audio==3.1.1) (1.14.0)
+Collecting optuna>=3.1 (from pyannote.pipeline==3.0.1->pyannote.audio==3.1.1)
+  Downloading optuna-5.1.0-py3-none-any.whl (442 kB)
+Requirement already satisfied: tqdm>=4.29.1 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from pyannote.pipeline==3.0.1->pyannote.audio==3.1.1) (4.70.1)
+Requirement already satisfied: filelock>=3.0.10 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from pyannote.pipeline==3.0.1->pyannote.audio==3.1.1) (4.3.3)
+Requirement already satisfied: click<9.0.0,>=8.4.2 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from huggingface_hub>=0.13.0->pyannote.audio==3.1.1) (8.5.1)
+Requirement already satisfied: fsspec>=2023.5.0 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from huggingface_hub>=0.13.0->pyannote.audio==3.1.1) (2026.9.0)
+Requirement already satisfied: hf-xet<2.0.0,>=1.8.0 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from huggingface_hub>=0.13.0->pyannote.audio==3.1.1) (1.8.0)
+Requirement already satisfied: httpx2<3,>=2.0.0 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from huggingface_hub>=0.13.0->pyannote.audio==3.1.1) (2.18.0)
+Requirement already satisfied: packaging>=20.9 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from huggingface_hub>=0.13.0->pyannote.audio==3.1.1) (26.4)
+Requirement already satisfied: anyio>=4.10 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from httpx2<3,>=2.0.0->huggingface_hub>=0.13.0->pyannote.audio==3.1.1) (4.16.0)
+Requirement already satisfied: httpcore2==2.18.0 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from httpx2<3,>=2.0.0->huggingface_hub>=0.13.0->pyannote.audio==3.1.1) (2.18.0)
+Requirement already satisfied: idna>=3.18 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from httpx2<3,>=2.0.0->huggingface_hub>=0.13.0->pyannote.audio==3.1.1) (3.21)
+Requirement already satisfied: truststore>=0.10 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from httpx2<3,>=2.0.0->huggingface_hub>=0.13.0->pyannote.audio==3.1.1) (0.10.5)
+Requirement already satisfied: h11>=0.16 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from httpcore2==2.18.0->httpx2<3,>=2.0.0->huggingface_hub>=0.13.0->pyannote.audio==3.1.1) (0.16.0)
+Collecting lightning-utilities<2.0,>=0.10.0 (from lightning>=2.0.1->pyannote.audio==3.1.1)
+  Downloading lightning_utilities-0.15.3-py3-none-any.whl (31 kB)
+Collecting pytorch-lightning (from lightning>=2.0.1->pyannote.audio==3.1.1)
+  Downloading pytorch_lightning-2.6.6-py3-none-any.whl (853 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 853.0/853.0 kB 11.1 MB/s  0:00:00
+Collecting aiohttp!=4.0.0a0,!=4.0.0a1 (from fsspec[http]<2028.0,>=2022.5.0->lightning>=2.0.1->pyannote.audio==3.1.1)
+  Using cached aiohttp-3.14.5-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (1.9 MB)
+Requirement already satisfied: networkx in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from torch>=2.0.0->pyannote.audio==3.1.1) (3.6.1)
+Requirement already satisfied: jinja2 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from torch>=2.0.0->pyannote.audio==3.1.1) (3.1.6)
+Collecting aiohappyeyeballs>=2.5.0 (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<2028.0,>=2022.5.0->lightning>=2.0.1->pyannote.audio==3.1.1)
+  Using cached aiohappyeyeballs-2.7.1-py3-none-any.whl (15 kB)
+Collecting aiosignal>=1.4.0 (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<2028.0,>=2022.5.0->lightning>=2.0.1->pyannote.audio==3.1.1)
+  Using cached aiosignal-1.4.0-py3-none-any.whl (7.5 kB)
+Collecting attrs>=17.3.0 (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<2028.0,>=2022.5.0->lightning>=2.0.1->pyannote.audio==3.1.1)
+  Using cached attrs-26.1.0-py3-none-any.whl (67 kB)
+Collecting frozenlist>=1.1.1 (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<2028.0,>=2022.5.0->lightning>=2.0.1->pyannote.audio==3.1.1)
+  Using cached frozenlist-1.8.0-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (233 kB)
+Collecting multidict<8.0,>=4.5 (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<2028.0,>=2022.5.0->lightning>=2.0.1->pyannote.audio==3.1.1)
+  Using cached multidict-7.2.1-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (504 kB)
+Collecting propcache>=0.2.0 (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<2028.0,>=2022.5.0->lightning>=2.0.1->pyannote.audio==3.1.1)
+  Using cached propcache-0.5.4-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (238 kB)
+Collecting yarl<2.0,>=1.25.1 (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<2028.0,>=2022.5.0->lightning>=2.0.1->pyannote.audio==3.1.1)
+  Using cached yarl-1.25.1-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (116 kB)
+Collecting contourpy>=1.0.1 (from matplotlib>=2.0.0->pyannote.metrics==3.2.1->pyannote.audio==3.1.1)
+  Using cached contourpy-1.3.3-cp311-cp311-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl (329 kB)
+Collecting cycler>=0.10 (from matplotlib>=2.0.0->pyannote.metrics==3.2.1->pyannote.audio==3.1.1)
+  Using cached cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Collecting fonttools>=4.28.2 (from matplotlib>=2.0.0->pyannote.metrics==3.2.1->pyannote.audio==3.1.1)
+  Using cached fonttools-4.69.1-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (6.9 MB)
+Collecting kiwisolver>=1.3.1 (from matplotlib>=2.0.0->pyannote.metrics==3.2.1->pyannote.audio==3.1.1)
+  Using cached kiwisolver-1.5.1-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl (1.2 MB)
+Requirement already satisfied: pillow>=9 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from matplotlib>=2.0.0->pyannote.metrics==3.2.1->pyannote.audio==3.1.1) (13.0.0)
+Collecting pyparsing>=3 (from matplotlib>=2.0.0->pyannote.metrics==3.2.1->pyannote.audio==3.1.1)
+  Using cached pyparsing-3.3.3-py3-none-any.whl (126 kB)
+Requirement already satisfied: python-dateutil>=2.7 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from matplotlib>=2.0.0->pyannote.metrics==3.2.1->pyannote.audio==3.1.1) (4.0.0)
+Collecting alembic>=1.5.0 (from optuna>=3.1->pyannote.pipeline==3.0.1->pyannote.audio==3.1.1)
+  Downloading alembic-1.20.1-py3-none-any.whl (270 kB)
+Collecting colorlog (from optuna>=3.1->pyannote.pipeline==3.0.1->pyannote.audio==3.1.1)
+  Downloading colorlog-6.12.0-py3-none-any.whl (12 kB)
+Collecting sqlalchemy>=1.4.2 (from optuna>=3.1->pyannote.pipeline==3.0.1->pyannote.audio==3.1.1)
+  Downloading sqlalchemy-2.1.10-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (4.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.7/4.7 MB 14.9 MB/s  0:00:00
+Collecting Mako (from alembic>=1.5.0->optuna>=3.1->pyannote.pipeline==3.0.1->pyannote.audio==3.1.1)
+  Downloading mako-1.4.3-py3-none-any.whl (80 kB)
+Requirement already satisfied: tzdata in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from python-dateutil>=2.7->matplotlib>=2.0.0->pyannote.metrics==3.2.1->pyannote.audio==3.1.1) (2026.6)
+Collecting markdown-it-py>=2.2.0 (from rich>=12.0.0->pyannote.audio==3.1.1)
+  Downloading markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+Collecting pygments<3.0.0,>=2.13.0 (from rich>=12.0.0->pyannote.audio==3.1.1)
+  Using cached pygments-2.21.0-py3-none-any.whl (1.3 MB)
+Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=12.0.0->pyannote.audio==3.1.1)
+  Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Requirement already satisfied: joblib>=1.4.0 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from scikit-learn>=0.17.1->pyannote.metrics==3.2.1->pyannote.audio==3.1.1) (1.6.0)
+Requirement already satisfied: narwhals>=2.0.1 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from scikit-learn>=0.17.1->pyannote.metrics==3.2.1->pyannote.audio==3.1.1) (2.30.0)
+Requirement already satisfied: threadpoolctl>=3.5.0 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from scikit-learn>=0.17.1->pyannote.metrics==3.2.1->pyannote.audio==3.1.1) (3.8.0)
+Requirement already satisfied: cloudpickle>=3.0 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from joblib>=1.4.0->scikit-learn>=0.17.1->pyannote.metrics==3.2.1->pyannote.audio==3.1.1) (3.1.3)
+Requirement already satisfied: cffi>=1.0 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from soundfile>=0.12.1->pyannote.audio==3.1.1) (2.1.1)
+Requirement already satisfied: pycparser in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from cffi>=1.0->soundfile>=0.12.1->pyannote.audio==3.1.1) (3.12)
+Collecting hyperpyyaml>=0.0.1 (from speechbrain>=0.5.14->pyannote.audio==3.1.1)
+  Using cached hyperpyyaml-1.2.3-py3-none-any.whl (16 kB)
+Requirement already satisfied: requests>=2.20.0 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from speechbrain>=0.5.14->pyannote.audio==3.1.1) (2.34.2)
+Collecting sentencepiece>=0.1.91 (from speechbrain>=0.5.14->pyannote.audio==3.1.1)
+  Downloading sentencepiece-0.2.3-cp311-cp311-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl (1.6 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.6/1.6 MB 20.9 MB/s  0:00:00
+Collecting speechbrain>=0.5.14 (from pyannote.audio==3.1.1)
+  Downloading speechbrain-1.1.1-py3-none-any.whl (2.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 10.3 MB/s  0:00:00
+Collecting ruamel.yaml<0.19.0,>=0.17.28 (from hyperpyyaml>=0.0.1->speechbrain>=0.5.14->pyannote.audio==3.1.1)
+  Using cached ruamel_yaml-0.18.17-py3-none-any.whl (121 kB)
+Collecting ruamel.yaml.clib>=0.2.15 (from ruamel.yaml<0.19.0,>=0.17.28->hyperpyyaml>=0.0.1->speechbrain>=0.5.14->pyannote.audio==3.1.1)
+  Using cached ruamel_yaml_clib-0.2.15-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (749 kB)
+Requirement already satisfied: charset_normalizer<4,>=2 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from requests>=2.20.0->speechbrain>=0.5.14->pyannote.audio==3.1.1) (3.5.3)
+Requirement already satisfied: urllib3<3,>=1.26 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from requests>=2.20.0->speechbrain>=0.5.14->pyannote.audio==3.1.1) (2.8.0)
+Requirement already satisfied: certifi>=2023.5.7 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from requests>=2.20.0->speechbrain>=0.5.14->pyannote.audio==3.1.1) (2026.11.20)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from sympy>=1.1->pyannote.metrics==3.2.1->pyannote.audio==3.1.1) (1.3.0)
+Collecting protobuf>=3.20 (from tensorboardX>=2.6->pyannote.audio==3.1.1)
+  Using cached protobuf-7.36.2-cp310-abi3-manylinux2014_aarch64.whl (344 kB)
+Collecting julius<0.3,>=0.2.3 (from torch_audiomentations>=0.11.0->pyannote.audio==3.1.1)
+  Downloading julius-0.2.8-py3-none-any.whl (21 kB)
+Collecting torch-pitch-shift>=1.2.2 (from torch_audiomentations>=0.11.0->pyannote.audio==3.1.1)
+  Downloading torch_pitch_shift-1.2.5-py3-none-any.whl (5.0 kB)
+Collecting primePy>=1.3 (from torch-pitch-shift>=1.2.2->torch_audiomentations>=0.11.0->pyannote.audio==3.1.1)
+  Downloading primePy-1.3-py3-none-any.whl (4.0 kB)
+Collecting pydantic>=2.5.3 (from typer>=0.12.1->pyannote.database==5.1.3->pyannote.audio==3.1.1)
+  Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+Collecting shellingham>=1.3.0 (from typer>=0.12.1->pyannote.database==5.1.3->pyannote.audio==3.1.1)
+  Downloading shellingham-1.5.4-py2.py3-none-any.whl (9.8 kB)
+Collecting annotated-doc>=0.0.2 (from typer>=0.12.1->pyannote.database==5.1.3->pyannote.audio==3.1.1)
+  Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+Collecting annotated-types>=0.6.0 (from pydantic>=2.5.3->typer>=0.12.1->pyannote.database==5.1.3->pyannote.audio==3.1.1)
+  Using cached annotated_types-0.8.0-py3-none-any.whl (13 kB)
+Collecting pydantic-core==2.50.5 (from pydantic>=2.5.3->typer>=0.12.1->pyannote.database==5.1.3->pyannote.audio==3.1.1)
+  Downloading pydantic_core-2.50.5-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.whl (2.1 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 13.1 MB/s  0:00:00
+Collecting typing-inspection>=0.4.4 (from pydantic>=2.5.3->typer>=0.12.1->pyannote.database==5.1.3->pyannote.audio==3.1.1)
+  Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+Requirement already satisfied: MarkupSafe>=2.0 in /home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv/lib/python3.11/site-packages (from jinja2->torch>=2.0.0->pyannote.audio==3.1.1) (3.0.4)
+Building wheels for collected packages: pyannote.audio
+  Building editable for pyannote.audio (pyproject.toml): started
+  Building editable for pyannote.audio (pyproject.toml): finished with status 'done'
+  <string>:5: BuildBackendWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  /tmp/pip-build-env-w_zxzmdv/overlay/lib/python3.11/site-packages/setuptools/dist.py:810: BuildBackendWarning: The namespace_packages parameter is deprecated.
+  !!
+  
+          ********************************************************************************
+          Please replace its usage with implicit namespaces (PEP 420).
+  
+          See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages for details.
+          ********************************************************************************
+  
+  !!
+    ep.load()(self, ep.name, value)
+  /tmp/pip-build-env-w_zxzmdv/overlay/lib/python3.11/site-packages/setuptools/dist.py:599: BuildBackendWarning: Invalid dash-separated key 'author-email' in 'metadata' (setup.cfg), please use the underscore name 'author_email' instead.
+  !!
+  
+          ********************************************************************************
+          Usage of dash-separated 'author-email' will not be supported in future
+          versions. Please use the underscore name 'author_email' instead.
+          (Affected: pyannote.audio).
+  
+          Available configuration options are listed in:
+          https://setuptools.pypa.io/en/latest/userguide/declarative_config.html
+  
+          This deprecation is overdue, please update your project and remove deprecated
+          calls to avoid build errors in the future.
+  
+          See https://github.com/pypa/setuptools/discussions/5011 for details.
+          ********************************************************************************
+  
+  !!
+    opt = self._enforce_underscore(opt, section)
+  /tmp/pip-build-env-w_zxzmdv/overlay/lib/python3.11/site-packages/setuptools/dist.py:599: BuildBackendWarning: Invalid dash-separated key 'long-description' in 'metadata' (setup.cfg), please use the underscore name 'long_description' instead.
+  !!
+  
+          ********************************************************************************
+          Usage of dash-separated 'long-description' will not be supported in future
+          versions. Please use the underscore name 'long_description' instead.
+          (Affected: pyannote.audio).
+  
+          Available configuration options are listed in:
+          https://setuptools.pypa.io/en/latest/userguide/declarative_config.html
+  
+          This deprecation is overdue, please update your project and remove deprecated
+          calls to avoid build errors in the future.
+  
+          See https://github.com/pypa/setuptools/discussions/5011 for details.
+          ********************************************************************************
+  
+  !!
+    opt = self._enforce_underscore(opt, section)
+  /tmp/pip-build-env-w_zxzmdv/overlay/lib/python3.11/site-packages/setuptools/dist.py:599: BuildBackendWarning: Invalid dash-separated key 'long-description-content-type' in 'metadata' (setup.cfg), please use the underscore name 'long_description_content_type' instead.
+  !!
+  
+          ********************************************************************************
+          Usage of dash-separated 'long-description-content-type' will not be supported in future
+          versions. Please use the underscore name 'long_description_content_type' instead.
+          (Affected: pyannote.audio).
+  
+          Available configuration options are listed in:
+          https://setuptools.pypa.io/en/latest/userguide/declarative_config.html
+  
+          This deprecation is overdue, please update your project and remove deprecated
+          calls to avoid build errors in the future.
+  
+          See https://github.com/pypa/setuptools/discussions/5011 for details.
+          ********************************************************************************
+  
+  !!
+    opt = self._enforce_underscore(opt, section)
+  /tmp/pip-build-env-w_zxzmdv/overlay/lib/python3.11/site-packages/setuptools/dist.py:765: BuildBackendWarning: License classifiers are deprecated.
+  !!
+  
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+  
+          License :: OSI Approved :: MIT License
+  
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+  
+  !!
+    self._finalize_license_expression()
+  /tmp/pip-build-env-w_zxzmdv/overlay/lib/python3.11/site-packages/setuptools/_distutils/cmd.py:119: BuildBackendWarning: bdist_wheel.universal is deprecated
+  !!
+  
+          ********************************************************************************
+          With Python 2.7 end-of-life, support for building universal wheels
+          (i.e., wheels that support both Python 2 and Python 3)
+          is being obviated.
+          Please discontinue using this option, or if you still need it,
+          file an issue with pypa/setuptools describing your use case.
+  
+          This deprecation is overdue, please update your project and remove deprecated
+          calls to avoid build errors in the future.
+          ********************************************************************************
+  
+  !!
+    self.finalize_options()
+  /tmp/pip-build-env-w_zxzmdv/overlay/lib/python3.11/site-packages/setuptools/command/build_py.py:215: BuildBackendWarning: Package 'pyannote.audio.cli.config.hydra' is absent from the `packages` configuration.
+  !!
+  
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'pyannote.audio.cli.config.hydra' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+  
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'pyannote.audio.cli.config.hydra' is explicitly added
+          to the `packages` configuration field.
+  
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+  
+          You can read more about "package discovery" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+  
+          If you don't want 'pyannote.audio.cli.config.hydra' to be distributed and are
+          already explicitly excluding 'pyannote.audio.cli.config.hydra' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+  
+          You can read more about "package data files" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+  
+  
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+  
+  !!
+    check.warn(importable)
+  /tmp/pip-build-env-w_zxzmdv/overlay/lib/python3.11/site-packages/setuptools/command/build_py.py:215: BuildBackendWarning: Package 'pyannote.audio.cli.evaluate_config.hydra' is absent from the `packages` configuration.
+  !!
+  
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'pyannote.audio.cli.evaluate_config.hydra' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+  
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'pyannote.audio.cli.evaluate_config.hydra' is explicitly added
+          to the `packages` configuration field.
+  
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+  
+          You can read more about "package discovery" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+  
+          If you don't want 'pyannote.audio.cli.evaluate_config.hydra' to be distributed and are
+          already explicitly excluding 'pyannote.audio.cli.evaluate_config.hydra' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+  
+          You can read more about "package data files" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+  
+  
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+  
+  !!
+    check.warn(importable)
+  /tmp/pip-build-env-w_zxzmdv/overlay/lib/python3.11/site-packages/setuptools/command/build_py.py:215: BuildBackendWarning: Package 'pyannote.audio.cli.train_config.hydra' is absent from the `packages` configuration.
+  !!
+  
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'pyannote.audio.cli.train_config.hydra' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+  
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'pyannote.audio.cli.train_config.hydra' is explicitly added
+          to the `packages` configuration field.
+  
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+  
+          You can read more about "package discovery" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+  
+          If you don't want 'pyannote.audio.cli.train_config.hydra' to be distributed and are
+          already explicitly excluding 'pyannote.audio.cli.train_config.hydra' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+  
+          You can read more about "package data files" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+  
+  
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+  
+  !!
+    check.warn(importable)
+  /tmp/pip-build-env-w_zxzmdv/overlay/lib/python3.11/site-packages/setuptools/command/build_py.py:215: BuildBackendWarning: Package 'pyannote.audio.cli.train_config.model' is absent from the `packages` configuration.
+  !!
+  
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'pyannote.audio.cli.train_config.model' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+  
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'pyannote.audio.cli.train_config.model' is explicitly added
+          to the `packages` configuration field.
+  
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+  
+          You can read more about "package discovery" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+  
+          If you don't want 'pyannote.audio.cli.train_config.model' to be distributed and are
+          already explicitly excluding 'pyannote.audio.cli.train_config.model' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+  
+          You can read more about "package data files" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+  
+  
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+  
+  !!
+    check.warn(importable)
+  /tmp/pip-build-env-w_zxzmdv/overlay/lib/python3.11/site-packages/setuptools/command/build_py.py:215: BuildBackendWarning: Package 'pyannote.audio.cli.train_config.optimizer' is absent from the `packages` configuration.
+  !!
+  
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'pyannote.audio.cli.train_config.optimizer' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+  
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'pyannote.audio.cli.train_config.optimizer' is explicitly added
+          to the `packages` configuration field.
+  
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+  
+          You can read more about "package discovery" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+  
+          If you don't want 'pyannote.audio.cli.train_config.optimizer' to be distributed and are
+          already explicitly excluding 'pyannote.audio.cli.train_config.optimizer' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+  
+          You can read more about "package data files" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+  
+  
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+  
+  !!
+    check.warn(importable)
+  /tmp/pip-build-env-w_zxzmdv/overlay/lib/python3.11/site-packages/setuptools/command/build_py.py:215: BuildBackendWarning: Package 'pyannote.audio.cli.train_config.preprocessor' is absent from the `packages` configuration.
+  !!
+  
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'pyannote.audio.cli.train_config.preprocessor' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+  
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'pyannote.audio.cli.train_config.preprocessor' is explicitly added
+          to the `packages` configuration field.
+  
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+  
+          You can read more about "package discovery" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+  
+          If you don't want 'pyannote.audio.cli.train_config.preprocessor' to be distributed and are
+          already explicitly excluding 'pyannote.audio.cli.train_config.preprocessor' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+  
+          You can read more about "package data files" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+  
+  
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+  
+  !!
+    check.warn(importable)
+  /tmp/pip-build-env-w_zxzmdv/overlay/lib/python3.11/site-packages/setuptools/command/build_py.py:215: BuildBackendWarning: Package 'pyannote.audio.cli.train_config.scheduler' is absent from the `packages` configuration.
+  !!
+  
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'pyannote.audio.cli.train_config.scheduler' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+  
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'pyannote.audio.cli.train_config.scheduler' is explicitly added
+          to the `packages` configuration field.
+  
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+  
+          You can read more about "package discovery" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+  
+          If you don't want 'pyannote.audio.cli.train_config.scheduler' to be distributed and are
+          already explicitly excluding 'pyannote.audio.cli.train_config.scheduler' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+  
+          You can read more about "package data files" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+  
+  
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+  
+  !!
+    check.warn(importable)
+  /tmp/pip-build-env-w_zxzmdv/overlay/lib/python3.11/site-packages/setuptools/command/build_py.py:215: BuildBackendWarning: Package 'pyannote.audio.cli.train_config.task' is absent from the `packages` configuration.
+  !!
+  
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'pyannote.audio.cli.train_config.task' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+  
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'pyannote.audio.cli.train_config.task' is explicitly added
+          to the `packages` configuration field.
+  
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+  
+          You can read more about "package discovery" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+  
+          If you don't want 'pyannote.audio.cli.train_config.task' to be distributed and are
+          already explicitly excluding 'pyannote.audio.cli.train_config.task' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+  
+          You can read more about "package data files" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+  
+  
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+  
+  !!
+    check.warn(importable)
+  /tmp/pip-build-env-w_zxzmdv/overlay/lib/python3.11/site-packages/setuptools/command/build_py.py:215: BuildBackendWarning: Package 'pyannote.audio.cli.train_config.trainer' is absent from the `packages` configuration.
+  !!
+  
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'pyannote.audio.cli.train_config.trainer' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+  
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'pyannote.audio.cli.train_config.trainer' is explicitly added
+          to the `packages` configuration field.
+  
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+  
+          You can read more about "package discovery" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+  
+          If you don't want 'pyannote.audio.cli.train_config.trainer' to be distributed and are
+          already explicitly excluding 'pyannote.audio.cli.train_config.trainer' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+  
+          You can read more about "package data files" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+  
+  
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+  
+  !!
+    check.warn(importable)
+  /tmp/pip-build-env-w_zxzmdv/overlay/lib/python3.11/site-packages/setuptools/command/build_py.py:215: BuildBackendWarning: Package 'pyannote.audio.models.blocks' is absent from the `packages` configuration.
+  !!
+  
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'pyannote.audio.models.blocks' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+  
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'pyannote.audio.models.blocks' is explicitly added
+          to the `packages` configuration field.
+  
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+  
+          You can read more about "package discovery" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+  
+          If you don't want 'pyannote.audio.models.blocks' to be distributed and are
+          already explicitly excluding 'pyannote.audio.models.blocks' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+  
+          You can read more about "package data files" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+  
+  
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+  
+  !!
+    check.warn(importable)
+  /tmp/pip-build-env-w_zxzmdv/overlay/lib/python3.11/site-packages/setuptools/command/editable_wheel.py:352: BuildBackendWarning: Editable installation.
+  !!
+  
+          ********************************************************************************
+          Please be careful with folders in your working directory with the same
+          name as your package as they may take precedence during imports.
+          ********************************************************************************
+  
+  !!
+    with strategy, WheelFile(wheel_path, "w") as wheel_obj:
+  Created wheel for pyannote.audio: filename=pyannote_audio-3.1.1-0.editable-py2.py3-none-any.whl size=8110 sha256=c354285090bf431c2949eae0d10250cb97f468144fdd1dcd9eb5947086d9fd4c
+  Stored in directory: /tmp/pip-ephem-wheel-cache-t9zqeg__/wheels/de/7b/c9/b6035bc6005c469199b230a0ba2fe16a5a97f43e16a03bd83b
+Successfully built pyannote.audio
+Installing collected packages: sortedcontainers, primePy, docopt, typing-inspection, sqlalchemy, shellingham, sentencepiece, semver, ruamel.yaml.clib, pyparsing, pygments, pydantic-core, protobuf, propcache, omegaconf, multidict, mdurl, Mako, lightning-utilities, kiwisolver, frozenlist, fonttools, cycler, contourpy, colorlog, attrs, annotated-types, annotated-doc, aiohappyeyeballs, yarl, tensorboardX, ruamel.yaml, pydantic, pyannote.core, matplotlib, markdown-it-py, alembic, aiosignal, torchmetrics, rich, pytorch_metric_learning, optuna, julius, hyperpyyaml, asteroid-filterbanks, aiohttp, typer, torch-pitch-shift, speechbrain, torch_audiomentations, pytorch-lightning, pyannote.database, pyannote.pipeline, pyannote.metrics, lightning, pyannote.audio
+
+Successfully installed Mako-1.4.3 aiohappyeyeballs-2.7.1 aiohttp-3.14.5 aiosignal-1.4.0 alembic-1.20.1 annotated-doc-0.0.7 annotated-types-0.8.0 asteroid-filterbanks-0.4.0 attrs-26.1.0 colorlog-6.12.0 contourpy-1.3.3 cycler-0.12.1 docopt-0.6.2 fonttools-4.69.1 frozenlist-1.8.0 hyperpyyaml-1.2.3 julius-0.2.8 kiwisolver-1.5.1 lightning-2.6.6 lightning-utilities-0.15.3 markdown-it-py-4.3.0 matplotlib-3.11.2 mdurl-0.1.2 multidict-7.2.1 omegaconf-2.4.0 optuna-5.1.0 primePy-1.3 propcache-0.5.4 protobuf-7.36.2 pyannote.audio-3.1.1 pyannote.core-5.0.0 pyannote.database-5.1.3 pyannote.metrics-3.2.1 pyannote.pipeline-3.0.1 pydantic-2.14.4 pydantic-core-2.50.5 pygments-2.21.0 pyparsing-3.3.3 pytorch-lightning-2.6.6 pytorch_metric_learning-2.9.0 rich-15.0.0 ruamel.yaml-0.18.17 ruamel.yaml.clib-0.2.15 semver-3.2.1 sentencepiece-0.2.3 shellingham-1.5.4 sortedcontainers-2.4.0 speechbrain-1.1.1 sqlalchemy-2.1.10 tensorboardX-2.6.5 torch-pitch-shift-1.2.5 torch_audiomentations-0.12.0 torchmetrics-1.9.0 typer-0.29.3 typing-inspection-0.4.5 yarl-1.25.1
++ python -c 'import torch, diarizen, pyannote.audio; print("IMPORT_OK", torch.__version__)'
+IMPORT_OK 2.1.1
++ echo INSTALL_DONE
+INSTALL_DONE

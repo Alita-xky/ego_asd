@@ -1,0 +1,1 @@
+{"conv": "P60OxWahxBQ", "split": "test", "duration": 910.0, "W": 1920, "H": 1080, "rows": 36175, "rows_outside": 0, "tracks": 366, "track_rows": 30244, "samples": 15495, "faces_at_samples": 29396, "max_faces": 10, "over_k8": 71, "labelled_pos": 5537, "labelled_neg": 23849, "det_frames": 7842, "kps_matched": 14680, "kps_fallback_tracks": 0, "seconds": 666}

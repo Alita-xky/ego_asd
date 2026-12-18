@@ -1,0 +1,9 @@
+{
+ "name": "J_W3_s1",
+ "subset": "mid",
+ "rows": 157490,
+ "positives": 38514,
+ "chance": 24.5,
+ "tracks": 1542,
+ "mAP": 52.4
+}

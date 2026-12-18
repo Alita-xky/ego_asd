@@ -1,0 +1,8 @@
+card 1 done
+card 2 done
+card 5 done
+card 4 done
+card 3 done
+card 6 done
+card 7 done
+DFEAT_ALL_END

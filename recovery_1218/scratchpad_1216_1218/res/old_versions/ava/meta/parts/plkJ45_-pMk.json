@@ -1,0 +1,1 @@
+{"conv": "plkJ45_-pMk", "split": "train", "duration": 910.0, "W": 654, "H": 480, "rows": 16561, "rows_outside": 0, "tracks": 181, "track_rows": 13858, "samples": 2554, "faces_at_samples": 2712, "max_faces": 2, "over_k8": 0, "labelled_pos": 4141, "labelled_neg": 9306, "det_frames": 6442, "kps_matched": 6620, "kps_fallback_tracks": 2, "seconds": 268}

@@ -1,0 +1,40 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+{"params_M": 4.25, "train": {"egocom": 544708, "easycom9": 72306, "ego4d": 386937}, "val": {"egocom": 43179, "ego4d": 41241}, "start_epoch": 0, "args": {"mode": "train", "device": "npu:0", "out": "/home/ma-user/modelarts/user-job-dir/ego_asd/percep/smoke_reg", "srcs": "egocom,easycom9,ego4d", "test_srcs": "", "speech": 1, "cfg": 1, "chdrop": 0.5, "lam_cand": 1.0, "lam_dir": 1.0, "dir_mode": "reg", "bs": 64, "lr": 5e-05, "wd": 1e-05, "epochs": 50, "patience": 10, "min_delta": 0.001, "seed": 1234, "workers": 8, "smoke": 30, "resume": false, "test_degraded": 1, "ck": "", "splits": "train,val,test"}}
+step 0 loss 5.5396 {'face': 0.5793466567993164, 'cand': 1.5926213264465332, 'dir': 1.2883124351501465, 'drop': 2.0792956352233887} 13.53s
+step 1 loss 4.0879 {'face': 0.6411330103874207, 'cand': 1.0459586381912231, 'dir': 0.7548826932907104, 'drop': 1.6459259986877441} 0.13s
+step 2 loss 3.1731 {'face': 0.498338520526886, 'cand': 0.6789685487747192, 'dir': 0.8635039925575256, 'drop': 1.1323282718658447} 0.12s
+step 3 loss 2.4750 {'face': 0.593250572681427, 'cand': 0.5106106996536255, 'dir': 0.36576026678085327, 'drop': 1.0054278373718262} 0.11s
+step 4 loss 2.9364 {'face': 0.4963856339454651, 'cand': 0.5014835596084595, 'dir': 0.49129244685173035, 'drop': 1.4472403526306152} 0.12s
+step 5 loss 2.5127 {'face': 0.5958085060119629, 'cand': 0.5384268760681152, 'dir': 0.3204909563064575, 'drop': 1.0579943656921387} 0.11s
+step 6 loss 2.5290 {'face': 0.5736368894577026, 'cand': 0.5094691514968872, 'dir': 0.37039676308631897, 'drop': 1.0755165815353394} 0.10s
+step 7 loss 2.6057 {'face': 0.5313135385513306, 'cand': 0.5812750458717346, 'dir': 0.5093868374824524, 'drop': 0.9836761355400085} 0.11s
+step 8 loss 2.6255 {'face': 0.6022647023200989, 'cand': 0.5937129855155945, 'dir': 0.4682808816432953, 'drop': 0.9612003564834595} 0.13s
+step 9 loss 2.9560 {'face': 0.5734244585037231, 'cand': 0.6397277116775513, 'dir': 0.464841365814209, 'drop': 1.2780059576034546} 0.11s
+step 10 loss 2.6463 {'face': 0.5361851453781128, 'cand': 0.5756848454475403, 'dir': 0.3191286027431488, 'drop': 1.2153337001800537} 0.15s
+step 11 loss 2.6245 {'face': 0.5101189613342285, 'cand': 0.6443250775337219, 'dir': 0.3305729627609253, 'drop': 1.1394627094268799} 0.10s
+step 12 loss 2.8624 {'face': 0.5287162065505981, 'cand': 0.6567007303237915, 'dir': 0.43382522463798523, 'drop': 1.2431583404541016} 0.10s
+step 13 loss 3.1632 {'face': 0.7113609910011292, 'cand': 0.6160471439361572, 'dir': 0.3109159469604492, 'drop': 1.5248920917510986} 0.11s
+step 14 loss 2.7499 {'face': 0.5456703901290894, 'cand': 0.5447961091995239, 'dir': 0.19912132620811462, 'drop': 1.4603533744812012} 0.12s
+step 15 loss 3.0695 {'face': 0.6633433699607849, 'cand': 0.547515332698822, 'dir': 0.20215249061584473, 'drop': 1.6565358638763428} 0.12s
+step 16 loss 2.5629 {'face': 0.5934364795684814, 'cand': 0.5758768916130066, 'dir': 0.43293991684913635, 'drop': 0.9606279134750366} 0.12s
+step 17 loss 2.5043 {'face': 0.5460273027420044, 'cand': 0.46309399604797363, 'dir': 0.38002097606658936, 'drop': 1.1151962280273438} 0.11s
+step 18 loss 2.7670 {'face': 0.547813892364502, 'cand': 0.5907702445983887, 'dir': 0.49512752890586853, 'drop': 1.1333215236663818} 0.12s
+step 19 loss 3.0129 {'face': 0.5430959463119507, 'cand': 0.5937409400939941, 'dir': 0.5097072720527649, 'drop': 1.3663724660873413} 0.11s
+step 20 loss 2.3035 {'face': 0.542279839515686, 'cand': 0.43280744552612305, 'dir': 0.44913923740386963, 'drop': 0.8793226480484009} 0.11s
+step 21 loss 2.1011 {'face': 0.5215688347816467, 'cand': 0.4221494495868683, 'dir': 0.2727685570716858, 'drop': 0.8845967650413513} 0.11s
+step 22 loss 2.3794 {'face': 0.5284488797187805, 'cand': 0.45093873143196106, 'dir': 0.33069825172424316, 'drop': 1.069331169128418} 0.12s
+step 23 loss 2.6307 {'face': 0.5898606777191162, 'cand': 0.46896862983703613, 'dir': 0.4888356029987335, 'drop': 1.083012580871582} 0.12s
+step 24 loss 2.1840 {'face': 0.46411216259002686, 'cand': 0.533266007900238, 'dir': 0.28357046842575073, 'drop': 0.9030523300170898} 0.11s
+step 25 loss 1.9165 {'face': 0.4638272523880005, 'cand': 0.4258752465248108, 'dir': 0.283914178609848, 'drop': 0.7428845167160034} 0.13s
+step 26 loss 2.4707 {'face': 0.49697819352149963, 'cand': 0.563286542892456, 'dir': 0.30356690287590027, 'drop': 1.1068813800811768} 0.13s
+step 27 loss 2.2664 {'face': 0.45618516206741333, 'cand': 0.4864124059677124, 'dir': 0.2452620416879654, 'drop': 1.0785651206970215} 0.12s
+step 28 loss 2.1972 {'face': 0.4759187698364258, 'cand': 0.49194127321243286, 'dir': 0.3915049433708191, 'drop': 0.837853193283081} 0.11s
+step 29 loss 2.2623 {'face': 0.6601856350898743, 'cand': 0.49354562163352966, 'dir': 0.35132789611816406, 'drop': 0.7572754621505737} 0.11s
+SMOKE {"sec_per_step": 0.115, "steps_per_epoch": 15687, "est_min_per_epoch": 30.0, "val_smoke": {"egocom": {"face_loss": 0.47373061850667, "cand_loss": 0.5582904174923897, "samples": 1280, "faces": 810, "sel_loss": 1.0320210359990596, "loss": 1.0320210359990596, "face_AP": 0.36506408510735666, "wearer_AP": 0.413177741895763, "off_AP": 0.2519340122564014, "direction": {"all": {"n": 163, "bin_acc": 0.1902, "bin_pm1": 0.4908, "mae_ms": 0.1739, "lr_acc": 0.6526, "mae_deg": 20.11, "within10_deg": 0.3067, "ref_gcc_mae_ms": 0.0618, "ref_gcc_lr_acc": 0.4842, "ref_gcc_mae_deg": 7.14}, "outside": {"n": 78, "bin_acc": 0.2051, "bin_pm1": 0.5385, "mae_ms": 0.1832, "lr_acc": 0.7576, "mae_deg": 21.39, "within10_deg": 0.359, "ref_gcc_mae_ms": 0.0963, "ref_gcc_lr_acc": 0.4848, "ref_gcc_mae_deg": 11.21}, "visible": {"n": 85, "bin_acc": 0.1765, "bin_pm1": 0.4471, "mae_ms": 0.1653, "lr_acc": 0.4138, "mae_deg": 18.94, "within10_deg": 0.2588, "ref_gcc_mae_ms": 0.0302, "ref_gcc_lr_acc": 0.4828, "ref_gcc_mae_deg": 3.41}}}, "ego4d": {"face_loss": 0.7781234785914422, "cand_loss": 0.2894422709941864, "samples": 1280, "faces": 2693, "sel_loss": 1.0675657495856286, "loss": 1.0675657495856286, "face_AP": 0.3997993965553, "wearer_AP": 0.0339063794145113, "off_AP": 0.08902376862143446}}}

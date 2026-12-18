@@ -1,0 +1,1 @@
+{"conv": "UgZFdrNT6W0", "split": "train", "duration": 910.0, "W": 640, "H": 480, "rows": 21414, "rows_outside": 0, "tracks": 265, "track_rows": 21415, "samples": 2848, "faces_at_samples": 4286, "max_faces": 6, "over_k8": 0, "labelled_pos": 3265, "labelled_neg": 18149, "det_frames": 7117, "kps_matched": 10509, "kps_fallback_tracks": 2, "seconds": 327}

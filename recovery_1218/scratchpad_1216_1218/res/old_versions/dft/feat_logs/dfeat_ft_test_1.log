@@ -1,0 +1,57 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+WEIGHTS /home/ma-user/modelarts/user-job-dir/ego_asd/dft/F1/best_dm.pt <All keys matched successfully>
+.test shard 1 16/148063 faces 26 23s
+test shard 1 3216/148063 faces 3782 74s
+test shard 1 6416/148063 faces 7089 120s
+test shard 1 9616/148063 faces 10673 170s
+test shard 1 12816/148063 faces 13916 217s
+test shard 1 16016/148063 faces 17287 267s
+test shard 1 19216/148063 faces 20544 314s
+test shard 1 22416/148063 faces 23983 363s
+test shard 1 25616/148063 faces 29894 436s
+test shard 1 28816/148063 faces 34888 500s
+test shard 1 32016/148063 faces 39772 564s
+test shard 1 35216/148063 faces 45159 633s
+test shard 1 38416/148063 faces 49809 693s
+test shard 1 41616/148063 faces 55675 765s
+test shard 1 44816/148063 faces 61337 836s
+test shard 1 48016/148063 faces 65975 896s
+test shard 1 51216/148063 faces 71485 965s
+test shard 1 54416/148063 faces 76133 1024s
+test shard 1 57616/148063 faces 79486 1070s
+test shard 1 60816/148063 faces 83139 1121s
+test shard 1 64016/148063 faces 87642 1180s
+test shard 1 67216/148063 faces 91892 1236s
+test shard 1 70416/148063 faces 95783 1288s
+test shard 1 73616/148063 faces 99462 1338s
+test shard 1 76816/148063 faces 103956 1396s
+test shard 1 80016/148063 faces 109753 1469s
+test shard 1 83216/148063 faces 114058 1525s
+test shard 1 86416/148063 faces 119847 1596s
+test shard 1 89616/148063 faces 124111 1652s
+test shard 1 92816/148063 faces 128418 1708s
+test shard 1 96016/148063 faces 132383 1762s
+test shard 1 99216/148063 faces 137340 1826s
+test shard 1 102416/148063 faces 141241 1878s
+test shard 1 105616/148063 faces 145534 1933s
+test shard 1 108816/148063 faces 150789 1999s
+test shard 1 112016/148063 faces 154009 2046s
+test shard 1 115216/148063 faces 157337 2093s
+test shard 1 118416/148063 faces 160565 2139s
+test shard 1 121616/148063 faces 165076 2197s
+test shard 1 124816/148063 faces 170436 2263s
+test shard 1 128016/148063 faces 175949 2331s
+test shard 1 131216/148063 faces 180712 2393s
+test shard 1 134416/148063 faces 184816 2447s
+test shard 1 137616/148063 faces 188770 2499s
+test shard 1 140816/148063 faces 191986 2544s
+test shard 1 144016/148063 faces 195211 2589s
+test shard 1 147216/148063 faces 198461 2636s
+SHARD_DONE test 1 148062 296125 199308 2648

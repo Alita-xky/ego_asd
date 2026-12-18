@@ -1,0 +1,9 @@
+{
+ "name": "oracle",
+ "run": "",
+ "rows": 472336,
+ "positives": 100448,
+ "unscored_rows": 0,
+ "mAP": 100.0,
+ "plain_AP": 100.0
+}

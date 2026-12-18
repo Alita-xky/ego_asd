@@ -1,0 +1,7 @@
+{
+ "name": "JX_E4_only_s1",
+ "run": "/home/ma-user/modelarts/user-job-dir/ego_asd/jx/E4_only_s1/ava",
+ "rows": 768307,
+ "unscored_rows": 2995,
+ "mAP": 54.59
+}

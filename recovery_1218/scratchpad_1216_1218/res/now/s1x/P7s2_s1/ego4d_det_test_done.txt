@@ -1,0 +1,1 @@
+74650 rows 68s ck /home/ma-user/modelarts/user-job-dir/ego_asd/percep/P7s2/ckpt/best_ep05.pt

@@ -1,0 +1,33 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+Loading weights:   0%|          | 0/1797 [00:00<?, ?it/s]Loading weights:  13%|█▎        | 226/1797 [00:00<00:00, 2250.64it/s]Loading weights:  25%|██▌       | 452/1797 [00:00<00:00, 2108.76it/s]Loading weights:  68%|██████▊   | 1218/1797 [00:00<00:00, 4546.62it/s]Loading weights: 100%|██████████| 1797/1797 [00:00<00:00, 4862.44it/s]
+CPU fp32 eager logits top5 [4.117000102996826, 3.9690001010894775, -2.497999906539917, -2.5859999656677246, -2.6570000648498535]
+Loading weights:   0%|          | 0/1797 [00:00<?, ?it/s]Loading weights:  14%|█▍        | 252/1797 [00:00<00:00, 2518.67it/s]Loading weights:  68%|██████▊   | 1228/1797 [00:00<00:00, 6773.35it/s]Loading weights: 100%|██████████| 1797/1797 [00:00<00:00, 7013.32it/s]
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+Skipping publisher trust check for 'kernels-community/cv-utils' because Hugging Face Hub is in offline mode.
+[transformers] Failed to load cv_utils kernel (your torch/cuda setup may not be supported): Version 1 of 'kernels-community/cv-utils' is not available in the local cache and Hugging Face Hub is in offline mode. Download the kernel while online first, or pass an explicit `revision=<commit>`.. NMS post-processing, hole filling, and sprinkle removal will be skipped.
+...Traceback (most recent call last):
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/avtracker/sam3_diag3.py", line 19, in <module>
+    p = vp.postprocess_outputs(sess, o)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/avtracker/venv/lib/python3.11/site-packages/transformers/models/sam3_video/processing_sam3_video.py", line 349, in postprocess_outputs
+    self._apply_object_wise_non_overlapping_constraints(
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/avtracker/venv/lib/python3.11/site-packages/transformers/models/sam3_video/processing_sam3_video.py", line 229, in _apply_object_wise_non_overlapping_constraints
+    prompt_masks = self._apply_object_wise_non_overlapping_constraints_impl(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/avtracker/venv/lib/python3.11/site-packages/transformers/models/sam3_video/processing_sam3_video.py", line 243, in _apply_object_wise_non_overlapping_constraints_impl
+    torch.clamp(pred_masks, max=background_value),
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: clamp:build/CMakeFiles/torch_npu.dir/compiler_depend.ts:751 NPU function error: call aclnnClamp failed, error code is 161002
+[ERROR] 2026-12-04-16:54:55 (PID:1049252, Device:0, RankID:-1) ERR00100 PTA call acl api failed.
+[PID: 1049252] 2026-12-04-16:54:55.326.832 AclNN_Parameter_Error(EZ1001): Tensor self not implemented for DT_BOOL, should be in dtype support list [DT_FLOAT16,DT_FLOAT,DT_INT32,DT_INT64,DT_INT16,DT_INT8,DT_UINT8,DT_DOUBLE,DT_BFLOAT16,].
+

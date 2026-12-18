@@ -1,0 +1,22 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+.train shard 0 16/40738 faces 16 23s
+train shard 0 3216/40738 faces 3708 90s
+train shard 0 6416/40738 faces 8024 165s
+train shard 0 9616/40738 faces 12549 244s
+train shard 0 12816/40738 faces 17059 321s
+train shard 0 16016/40738 faces 20930 389s
+train shard 0 19216/40738 faces 24861 463s
+train shard 0 22416/40738 faces 29091 539s
+train shard 0 25616/40738 faces 33125 611s
+train shard 0 28816/40738 faces 37813 690s
+train shard 0 32016/40738 faces 41502 757s
+train shard 0 35216/40738 faces 45230 825s
+train shard 0 38416/40738 faces 48761 890s
+SHARD_DONE train 0 0 40738 51286 928

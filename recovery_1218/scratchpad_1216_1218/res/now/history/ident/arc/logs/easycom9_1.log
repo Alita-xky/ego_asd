@@ -1,0 +1,15 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+ARC easycom9 /home/ma-user/modelarts/user-job-dir/ego_asd/ec/avsl_cache/EC_S01_R1/P2 tracks 181 embedded 181 with_landmarks 126 194s
+ARC easycom9 /home/ma-user/modelarts/user-job-dir/ego_asd/ec/avsl_cache/EC_S04_R0/P2 tracks 283 embedded 283 with_landmarks 225 401s
+ARC easycom9 /home/ma-user/modelarts/user-job-dir/ego_asd/ec/avsl_cache/EC_S06_R0/P2 tracks 233 embedded 233 with_landmarks 189 407s
+ARC easycom9 /home/ma-user/modelarts/user-job-dir/ego_asd/ec/avsl_cache/EC_S08_R1/P2 tracks 502 embedded 502 with_landmarks 362 537s
+ARC easycom9 /home/ma-user/modelarts/user-job-dir/ego_asd/ec/avsl_cache/EC_S10_R1/P2 tracks 106 embedded 106 with_landmarks 83 183s
+ARC easycom9 /home/ma-user/modelarts/user-job-dir/ego_asd/ec/avsl_cache/EC_S11_R2/P2 tracks 10 embedded 10 with_landmarks 8 18s
+ARC_DONE easycom9 shard 1/4 views 6 29.0 min

@@ -1,0 +1,143 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+{"params_M": 4.39, "train": {"egocom": 544708, "easycom9": 72306, "ego4d": 386937}, "val": {"egocom": 43179, "ego4d": 41241}, "start_epoch": 0, "args": {"mode": "train", "device": "npu:0", "out": "/home/ma-user/modelarts/user-job-dir/ego_asd/percep/P8", "srcs": "egocom,easycom9,ego4d", "test_srcs": "", "speech": 1, "cfg": 0, "chdrop": 0.0, "lam_cand": 1.0, "lam_dir": 1.0, "dir_mode": "grid", "bs": 64, "lr": 5e-05, "wd": 1e-05, "epochs": 50, "patience": 10, "min_delta": 0.001, "seed": 1234, "workers": 16, "smoke": 0, "resume": false, "test_degraded": 1, "ck": "", "splits": "train,val,test", "src_w": "", "lags": 66}}
+ep 0 step 0/15687 loss 2.7594 13s
+ep 0 step 2000/15687 loss 0.7754 308s
+ep 0 step 4000/15687 loss 0.7164 608s
+ep 0 step 6000/15687 loss 0.6868 906s
+ep 0 step 8000/15687 loss 0.6671 1202s
+ep 0 step 10000/15687 loss 0.6518 1505s
+ep 0 step 12000/15687 loss 0.6399 1802s
+ep 0 step 14000/15687 loss 0.6305 2098s
+EPOCH {"loss": 0.4874460473989213, "epoch": 0, "train_loss": 0.6229178645737051, "train_parts": {"face": 0.3362634153408626, "cand": 0.22970954369213106, "dir": 0.05694490570930763}, "minutes": 42.4, "val": {"egocom": {"face_loss": 0.20336491571666715, "cand_loss": 0.12527732623552043, "samples": 43179, "faces": 45186, "sel_loss": 0.3286422419521876, "loss": 0.3286422419521876, "face_AP": 0.9370483767248148, "wearer_AP": 0.9451509826095662, "off_AP": 0.8306455753240737}, "ego4d": {"face_loss": 0.3639805884391155, "cand_loss": 0.28226926440653943, "samples": 41241, "faces": 77493, "sel_loss": 0.646249852845655, "loss": 0.646249852845655, "face_AP": 0.6019464050258543, "wearer_AP": 0.928994712261072, "off_AP": 0.6191886803294707}}, "wait": 0}
+ep 1 step 0/15687 loss 0.5674 3s
+ep 1 step 2000/15687 loss 0.5413 300s
+ep 1 step 4000/15687 loss 0.5379 593s
+ep 1 step 6000/15687 loss 0.5349 878s
+ep 1 step 8000/15687 loss 0.5317 1173s
+ep 1 step 10000/15687 loss 0.5291 1467s
+ep 1 step 12000/15687 loss 0.5271 1763s
+ep 1 step 14000/15687 loss 0.5248 2057s
+EPOCH {"loss": 0.46508333170370775, "epoch": 1, "train_loss": 0.5225498580610333, "train_parts": {"face": 0.28164192032496504, "cand": 0.19734001860832992, "dir": 0.043567919251378366}, "minutes": 41.7, "val": {"egocom": {"face_loss": 0.19092889248235312, "cand_loss": 0.12023112994049662, "samples": 43179, "faces": 45186, "sel_loss": 0.31116002242284974, "loss": 0.31116002242284974, "face_AP": 0.9445339848542719, "wearer_AP": 0.9489787060614949, "off_AP": 0.8482928133581363}, "ego4d": {"face_loss": 0.3526540930016823, "cand_loss": 0.2663525479828834, "samples": 41241, "faces": 77493, "sel_loss": 0.6190066409845657, "loss": 0.6190066409845657, "face_AP": 0.624680816820684, "wearer_AP": 0.9364860576537393, "off_AP": 0.6484581836625062}}, "wait": 0}
+ep 2 step 0/15687 loss 0.3621 3s
+ep 2 step 2000/15687 loss 0.4968 296s
+ep 2 step 4000/15687 loss 0.4952 589s
+ep 2 step 6000/15687 loss 0.4943 885s
+ep 2 step 8000/15687 loss 0.4930 1179s
+ep 2 step 10000/15687 loss 0.4919 1471s
+ep 2 step 12000/15687 loss 0.4907 1767s
+ep 2 step 14000/15687 loss 0.4892 2060s
+EPOCH {"loss": 0.45840294440725776, "epoch": 2, "train_loss": 0.4885785761697871, "train_parts": {"face": 0.26140993628652776, "cand": 0.186294306636452, "dir": 0.04087433341383394}, "minutes": 41.9, "val": {"egocom": {"face_loss": 0.1842731642785616, "cand_loss": 0.11325171960189011, "samples": 43179, "faces": 45186, "sel_loss": 0.29752488388045173, "loss": 0.29752488388045173, "face_AP": 0.9459549129014837, "wearer_AP": 0.9493786959345893, "off_AP": 0.8707462372340262}, "ego4d": {"face_loss": 0.3554734000589058, "cand_loss": 0.26380760487515803, "samples": 41241, "faces": 77493, "sel_loss": 0.6192810049340638, "loss": 0.6192810049340638, "face_AP": 0.6407173632450128, "wearer_AP": 0.9392726305532437, "off_AP": 0.6739539576627088}}, "wait": 0}
+ep 3 step 0/15687 loss 0.3753 4s
+ep 3 step 2000/15687 loss 0.4689 300s
+ep 3 step 4000/15687 loss 0.4678 593s
+ep 3 step 6000/15687 loss 0.4685 890s
+ep 3 step 8000/15687 loss 0.4678 1189s
+ep 3 step 10000/15687 loss 0.4679 1483s
+ep 3 step 12000/15687 loss 0.4672 1780s
+ep 3 step 14000/15687 loss 0.4663 2076s
+EPOCH {"loss": 0.46196617383330213, "epoch": 3, "train_loss": 0.4657146176786075, "train_parts": {"face": 0.24717439626314922, "cand": 0.17908233026984438, "dir": 0.039457891213696555}, "minutes": 42.1, "val": {"egocom": {"face_loss": 0.18547462127320605, "cand_loss": 0.11264984808371646, "samples": 43179, "faces": 45186, "sel_loss": 0.2981244693569225, "loss": 0.2981244693569225, "face_AP": 0.945083355264401, "wearer_AP": 0.9514171701326573, "off_AP": 0.8727304684287366}, "ego4d": {"face_loss": 0.3587526150235846, "cand_loss": 0.2670552632860972, "samples": 41241, "faces": 77493, "sel_loss": 0.6258078783096818, "loss": 0.6258078783096818, "face_AP": 0.6510309358747449, "wearer_AP": 0.9421347903968681, "off_AP": 0.6615435649488713}}, "wait": 1}
+ep 4 step 0/15687 loss 0.3841 2s
+ep 4 step 2000/15687 loss 0.4506 300s
+ep 4 step 4000/15687 loss 0.4497 597s
+ep 4 step 6000/15687 loss 0.4496 892s
+ep 4 step 8000/15687 loss 0.4497 1195s
+ep 4 step 10000/15687 loss 0.4489 1490s
+ep 4 step 12000/15687 loss 0.4480 1789s
+ep 4 step 14000/15687 loss 0.4474 2083s
+EPOCH {"loss": 0.47427109513677995, "epoch": 4, "train_loss": 0.4471776803440807, "train_parts": {"face": 0.23508048753714794, "cand": 0.17361118146575494, "dir": 0.03848601144467839}, "minutes": 42.2, "val": {"egocom": {"face_loss": 0.19056785938303097, "cand_loss": 0.11419565503894295, "samples": 43179, "faces": 45186, "sel_loss": 0.3047635144219739, "loss": 0.3047635144219739, "face_AP": 0.9457162200156184, "wearer_AP": 0.9498556255220754, "off_AP": 0.8750637310876356}, "ego4d": {"face_loss": 0.3612489061470203, "cand_loss": 0.28252976970456567, "samples": 41241, "faces": 77493, "sel_loss": 0.643778675851586, "loss": 0.643778675851586, "face_AP": 0.6561981107540797, "wearer_AP": 0.942111273267591, "off_AP": 0.6534655437792458}}, "wait": 2}
+ep 5 step 0/15687 loss 0.2993 3s
+ep 5 step 2000/15687 loss 0.4340 304s
+ep 5 step 4000/15687 loss 0.4330 601s
+ep 5 step 6000/15687 loss 0.4337 901s
+ep 5 step 8000/15687 loss 0.4330 1198s
+ep 5 step 10000/15687 loss 0.4328 1494s
+ep 5 step 12000/15687 loss 0.4321 1801s
+ep 5 step 14000/15687 loss 0.4316 2101s
+EPOCH {"loss": 0.4599696855465351, "epoch": 5, "train_loss": 0.43136030106084944, "train_parts": {"face": 0.2242694979899961, "cand": 0.16927549895198113, "dir": 0.037815304230910916}, "minutes": 42.5, "val": {"egocom": {"face_loss": 0.1953290887827508, "cand_loss": 0.1122103698770622, "samples": 43179, "faces": 45186, "sel_loss": 0.307539458659813, "loss": 0.307539458659813, "face_AP": 0.9417653066457778, "wearer_AP": 0.9472109594869383, "off_AP": 0.8742772696164985}, "ego4d": {"face_loss": 0.3518292222644718, "cand_loss": 0.2605706901687854, "samples": 41241, "faces": 77493, "sel_loss": 0.6123999124332572, "loss": 0.6123999124332572, "face_AP": 0.6684935004523438, "wearer_AP": 0.9405005296452632, "off_AP": 0.6773928452741798}}, "wait": 3}
+ep 6 step 0/15687 loss 0.3576 3s
+ep 6 step 2000/15687 loss 0.4170 302s
+ep 6 step 4000/15687 loss 0.4178 594s
+ep 6 step 6000/15687 loss 0.4171 891s
+ep 6 step 8000/15687 loss 0.4181 1184s
+ep 6 step 10000/15687 loss 0.4180 1482s
+ep 6 step 12000/15687 loss 0.4179 1773s
+ep 6 step 14000/15687 loss 0.4178 2073s
+EPOCH {"loss": 0.4599854086332176, "epoch": 6, "train_loss": 0.4174025957375928, "train_parts": {"face": 0.2147679997398324, "cand": 0.16537401968040666, "dir": 0.03726057643157432}, "minutes": 42.0, "val": {"egocom": {"face_loss": 0.19538137411261758, "cand_loss": 0.11545125186747364, "samples": 43179, "faces": 45186, "sel_loss": 0.3108326259800912, "loss": 0.3108326259800912, "face_AP": 0.9412083146149586, "wearer_AP": 0.9450880664004655, "off_AP": 0.875260083204531}, "ego4d": {"face_loss": 0.3478791996582745, "cand_loss": 0.2612589916280694, "samples": 41241, "faces": 77493, "sel_loss": 0.6091381912863439, "loss": 0.6091381912863439, "face_AP": 0.6745963489404768, "wearer_AP": 0.9387843542625789, "off_AP": 0.6868057584050024}}, "wait": 4}
+ep 7 step 0/15687 loss 0.4216 2s
+ep 7 step 2000/15687 loss 0.4009 301s
+ep 7 step 4000/15687 loss 0.4041 595s
+ep 7 step 6000/15687 loss 0.4045 893s
+ep 7 step 8000/15687 loss 0.4042 1194s
+ep 7 step 10000/15687 loss 0.4045 1496s
+ep 7 step 12000/15687 loss 0.4047 1797s
+ep 7 step 14000/15687 loss 0.4047 2094s
+EPOCH {"loss": 0.46748075461460004, "epoch": 7, "train_loss": 0.40468032978109275, "train_parts": {"face": 0.20613467360915816, "cand": 0.1617225929020937, "dir": 0.03682306326450876}, "minutes": 42.4, "val": {"egocom": {"face_loss": 0.2025932300830542, "cand_loss": 0.11606190669762702, "samples": 43179, "faces": 45186, "sel_loss": 0.3186551367806812, "loss": 0.3186551367806812, "face_AP": 0.9403468826049518, "wearer_AP": 0.9433588252602909, "off_AP": 0.8704930646216711}, "ego4d": {"face_loss": 0.34753640279612763, "cand_loss": 0.26876996965239125, "samples": 41241, "faces": 77493, "sel_loss": 0.6163063724485189, "loss": 0.6163063724485189, "face_AP": 0.6772930707893026, "wearer_AP": 0.935731827072304, "off_AP": 0.6757316032202663}}, "wait": 5}
+ep 8 step 0/15687 loss 0.2056 2s
+ep 8 step 2000/15687 loss 0.3884 301s
+ep 8 step 4000/15687 loss 0.3915 596s
+ep 8 step 6000/15687 loss 0.3919 900s
+ep 8 step 8000/15687 loss 0.3917 1198s
+ep 8 step 10000/15687 loss 0.3918 1510s
+ep 8 step 12000/15687 loss 0.3920 1811s
+ep 8 step 14000/15687 loss 0.3923 2115s
+EPOCH {"loss": 0.47745096873222914, "epoch": 8, "train_loss": 0.3924699020303028, "train_parts": {"face": 0.19784189326101964, "cand": 0.15820037369472792, "dir": 0.03642763504727837}, "minutes": 42.8, "val": {"egocom": {"face_loss": 0.20802835168841904, "cand_loss": 0.11502215138565848, "samples": 43179, "faces": 45186, "sel_loss": 0.3230505030740775, "loss": 0.3230505030740775, "face_AP": 0.9370889511103326, "wearer_AP": 0.94164425043751, "off_AP": 0.8734416437583962}, "ego4d": {"face_loss": 0.36947300541102296, "cand_loss": 0.26237842897935787, "samples": 41241, "faces": 77493, "sel_loss": 0.6318514343903808, "loss": 0.6318514343903808, "face_AP": 0.6694409757981034, "wearer_AP": 0.9436460001462343, "off_AP": 0.6792434133857576}}, "wait": 6}
+ep 9 step 0/15687 loss 0.3007 2s
+ep 9 step 2000/15687 loss 0.3772 302s
+ep 9 step 4000/15687 loss 0.3773 595s
+ep 9 step 6000/15687 loss 0.3792 891s
+ep 9 step 8000/15687 loss 0.3800 1186s
+ep 9 step 10000/15687 loss 0.3807 1482s
+ep 9 step 12000/15687 loss 0.3812 1782s
+ep 9 step 14000/15687 loss 0.3814 2088s
+EPOCH {"loss": 0.46933105887193705, "epoch": 9, "train_loss": 0.38128676419860363, "train_parts": {"face": 0.1901327352120789, "cand": 0.15509094002040366, "dir": 0.03606308899911971}, "minutes": 42.5, "val": {"egocom": {"face_loss": 0.21243010041108282, "cand_loss": 0.1169811961356007, "samples": 43179, "faces": 45186, "sel_loss": 0.32941129654668355, "loss": 0.32941129654668355, "face_AP": 0.9382289103129157, "wearer_AP": 0.9436556008615306, "off_AP": 0.8663313574220551}, "ego4d": {"face_loss": 0.35557703759659065, "cand_loss": 0.2536737836005999, "samples": 41241, "faces": 77493, "sel_loss": 0.6092508211971905, "loss": 0.6092508211971905, "face_AP": 0.6864828290180128, "wearer_AP": 0.9416535002762783, "off_AP": 0.7041856239520355}}, "wait": 7}
+ep 10 step 0/15687 loss 0.4341 2s
+ep 10 step 2000/15687 loss 0.3717 303s
+ep 10 step 4000/15687 loss 0.3707 606s
+ep 10 step 6000/15687 loss 0.3716 904s
+ep 10 step 8000/15687 loss 0.3714 1204s
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+Exception in thread Thread-2:
+Traceback (most recent call last):
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/threading.py", line 1045, in _bootstrap_inner
+    self.run()
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/venv/lib/python3.11/site-packages/tbe/common/repository_manager/utils/multiprocess_util.py", line 68, in run
+    item = self.task_q.get()
+           ^^^^^^^^^^^^^^^^^
+  File "<string>", line 2, in get
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/multiprocessing/managers.py", line 822, in _callmethod
+    kind, result = conn.recv()
+                   ^^^^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/multiprocessing/connection.py", line 250, in recv
+    buf = self._recv_bytes()
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/multiprocessing/connection.py", line 430, in _recv_bytes
+    buf = self._recv(4)
+          ^^^^^^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/multiprocessing/connection.py", line 399, in _recv
+    raise EOFError
+EOFError
+Process ForkServerProcess-10:
+Traceback (most recent call last):
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/venv/lib/python3.11/site-packages/tbe/common/repository_manager/utils/common.py", line 110, in daemon_process
+    os.kill(mgr_pid, signal.SIGKILL)
+ProcessLookupError: [Errno 3] No such process
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 30 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

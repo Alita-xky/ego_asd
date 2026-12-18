@@ -1,0 +1,9 @@
+.venv/
+.DS_Store
+__pycache__/
+*.pyc
+external/
+history/review_1122/
+recovery_1218/transcript_extracts/
+recovery_1218/scratchpad_1216_1218/res/now.tgz
+recovery_1218/scratchpad_1216_1218/res/old_versions_records_1216.tar.zst

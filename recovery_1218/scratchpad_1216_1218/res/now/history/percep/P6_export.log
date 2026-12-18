@@ -1,0 +1,133 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+egocom train 12800/544708 59s
+egocom train 25600/544708 107s
+egocom train 38400/544708 154s
+egocom train 51200/544708 201s
+egocom train 64000/544708 248s
+egocom train 76800/544708 294s
+egocom train 89600/544708 342s
+egocom train 102400/544708 391s
+egocom train 115200/544708 439s
+egocom train 128000/544708 485s
+egocom train 140800/544708 531s
+egocom train 153600/544708 577s
+egocom train 166400/544708 626s
+egocom train 179200/544708 673s
+egocom train 192000/544708 719s
+egocom train 204800/544708 767s
+egocom train 217600/544708 815s
+egocom train 230400/544708 862s
+egocom train 243200/544708 909s
+egocom train 256000/544708 955s
+egocom train 268800/544708 1002s
+egocom train 281600/544708 1049s
+egocom train 294400/544708 1095s
+egocom train 307200/544708 1142s
+egocom train 320000/544708 1188s
+egocom train 332800/544708 1235s
+egocom train 345600/544708 1281s
+egocom train 358400/544708 1327s
+egocom train 371200/544708 1373s
+egocom train 384000/544708 1420s
+egocom train 396800/544708 1469s
+egocom train 409600/544708 1516s
+egocom train 422400/544708 1563s
+egocom train 435200/544708 1610s
+egocom train 448000/544708 1657s
+egocom train 460800/544708 1704s
+egocom train 473600/544708 1750s
+egocom train 486400/544708 1797s
+egocom train 499200/544708 1844s
+egocom train 512000/544708 1892s
+egocom train 524800/544708 1938s
+egocom train 537600/544708 1983s
+EXPORT_DONE egocom train 544708 2009
+egocom val 12800/43179 52s
+egocom val 25600/43179 101s
+egocom val 38400/43179 149s
+EXPORT_DONE egocom val 43179 168
+egocom test 12800/104783 51s
+egocom test 25600/104783 99s
+egocom test 38400/104783 146s
+egocom test 51200/104783 195s
+egocom test 64000/104783 242s
+egocom test 76800/104783 288s
+egocom test 89600/104783 334s
+egocom test 102400/104783 380s
+EXPORT_DONE egocom test 104783 389
+easycom9 train 12800/72306 51s
+easycom9 train 25600/72306 96s
+easycom9 train 38400/72306 141s
+easycom9 train 51200/72306 186s
+easycom9 train 64000/72306 232s
+EXPORT_DONE easycom9 train 72306 261
+easycom9 val 12800/17539 52s
+EXPORT_DONE easycom9 val 17539 69
+easycom9 test 12800/23025 51s
+EXPORT_DONE easycom9 test 23025 90
+ego4d train 12800/386937 11s
+ego4d train 25600/386937 22s
+ego4d train 38400/386937 32s
+ego4d train 51200/386937 42s
+ego4d train 64000/386937 52s
+ego4d train 76800/386937 62s
+ego4d train 89600/386937 72s
+ego4d train 102400/386937 82s
+ego4d train 115200/386937 92s
+ego4d train 128000/386937 101s
+ego4d train 140800/386937 111s
+ego4d train 153600/386937 121s
+ego4d train 166400/386937 130s
+ego4d train 179200/386937 140s
+ego4d train 192000/386937 149s
+ego4d train 204800/386937 159s
+ego4d train 217600/386937 168s
+ego4d train 230400/386937 178s
+ego4d train 243200/386937 187s
+ego4d train 256000/386937 197s
+ego4d train 268800/386937 206s
+ego4d train 281600/386937 216s
+ego4d train 294400/386937 225s
+ego4d train 307200/386937 235s
+ego4d train 320000/386937 244s
+ego4d train 332800/386937 253s
+ego4d train 345600/386937 263s
+ego4d train 358400/386937 273s
+ego4d train 371200/386937 282s
+ego4d train 384000/386937 292s
+EXPORT_DONE ego4d train 386937 295
+ego4d val 12800/41241 12s
+ego4d val 25600/41241 23s
+ego4d val 38400/41241 34s
+EXPORT_DONE ego4d val 41241 37
+ego4d test 12800/296125 12s
+ego4d test 25600/296125 23s
+ego4d test 38400/296125 34s
+ego4d test 51200/296125 45s
+ego4d test 64000/296125 55s
+ego4d test 76800/296125 66s
+ego4d test 89600/296125 76s
+ego4d test 102400/296125 87s
+ego4d test 115200/296125 97s
+ego4d test 128000/296125 108s
+ego4d test 140800/296125 118s
+ego4d test 153600/296125 129s
+ego4d test 166400/296125 139s
+ego4d test 179200/296125 149s
+ego4d test 192000/296125 159s
+ego4d test 204800/296125 169s
+ego4d test 217600/296125 179s
+ego4d test 230400/296125 189s
+ego4d test 243200/296125 199s
+ego4d test 256000/296125 209s
+ego4d test 268800/296125 220s
+ego4d test 281600/296125 229s
+ego4d test 294400/296125 239s
+EXPORT_DONE ego4d test 296125 241

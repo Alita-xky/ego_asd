@@ -1,0 +1,23 @@
+{
+ "model": "zhao",
+ "bs": 16,
+ "sec_per_step_compute": 0.059,
+ "sec_per_step_data": 0.028,
+ "train_split_samples": 545625,
+ "est_hours_per_epoch": 0.6,
+ "peak_mem_GB": 0.7,
+ "device": "npu:0",
+ "params_M_total_trainable": [
+  6.77,
+  6.77
+ ],
+ "eval_smoke": {
+  "face_AP": 0.3285028956638422,
+  "wearer_AP": 0.9774171055492894,
+  "offscreen_AP": 0.3847578347578348,
+  "dist_pred_to_true_cells": 26.247835299412888,
+  "dist_true_to_pred_cells": 5.954925601722126,
+  "missed_speakers": 0,
+  "samples": 80
+ }
+}

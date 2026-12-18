@@ -1,0 +1,25 @@
+{
+ "src": "egocom",
+ "split": "test",
+ "t_link": 0.2,
+ "saved": {
+  "P": 0.9896,
+  "R": 0.7806,
+  "F1": 0.8727,
+  "tracks": 6088,
+  "persons": 52,
+  "slots": 75
+ },
+ "grid": {
+  "0.2": {
+   "P": 0.9896,
+   "R": 0.7806,
+   "F1": 0.8727,
+   "tracks": 6088,
+   "persons": 52,
+   "slots": 75
+  }
+ },
+ "tracks_without_vector": 0,
+ "tracks": 6344
+}

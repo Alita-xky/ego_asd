@@ -1,0 +1,132 @@
+{
+ "0": {
+  "name": "day_1__con_4__part1",
+  "dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_cache/day_1__con_4__part1/P1",
+  "sec": 290.110125
+ },
+ "1": {
+  "name": "day_1__con_4__part1",
+  "dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_cache/day_1__con_4__part1/P2",
+  "sec": 290.3655625
+ },
+ "2": {
+  "name": "day_1__con_4__part1",
+  "dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_cache/day_1__con_4__part1/P3",
+  "sec": 290.295875
+ },
+ "3": {
+  "name": "day_1__con_4__part2",
+  "dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_cache/day_1__con_4__part2/P1",
+  "sec": 299.792875
+ },
+ "4": {
+  "name": "day_1__con_4__part2",
+  "dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_cache/day_1__con_4__part2/P2",
+  "sec": 299.955375
+ },
+ "5": {
+  "name": "day_1__con_4__part2",
+  "dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_cache/day_1__con_4__part2/P3",
+  "sec": 299.955375
+ },
+ "6": {
+  "name": "day_1__con_4__part3",
+  "dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_cache/day_1__con_4__part3/P1",
+  "sec": 299.8160625
+ },
+ "7": {
+  "name": "day_1__con_4__part3",
+  "dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_cache/day_1__con_4__part3/P2",
+  "sec": 299.9089375
+ },
+ "8": {
+  "name": "day_1__con_4__part3",
+  "dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_cache/day_1__con_4__part3/P3",
+  "sec": 299.88575
+ },
+ "9": {
+  "name": "day_1__con_4__part4",
+  "dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_cache/day_1__con_4__part4/P1",
+  "sec": 260.6208125
+ },
+ "10": {
+  "name": "day_1__con_4__part4",
+  "dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_cache/day_1__con_4__part4/P2",
+  "sec": 260.5279375
+ },
+ "11": {
+  "name": "day_1__con_4__part4",
+  "dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_cache/day_1__con_4__part4/P3",
+  "sec": 260.574375
+ },
+ "12": {
+  "name": "day_4__con_5",
+  "dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_cache/day_4__con_5/P1",
+  "sec": 1242.91775
+ },
+ "13": {
+  "name": "day_4__con_5",
+  "dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_cache/day_4__con_5/P2",
+  "sec": 1242.824875
+ },
+ "14": {
+  "name": "day_4__con_5",
+  "dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_cache/day_4__con_5/P3",
+  "sec": 1242.8945625
+ },
+ "15": {
+  "name": "day_5__con_1",
+  "dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_cache/day_5__con_1/P1",
+  "sec": 1743.4935625
+ },
+ "16": {
+  "name": "day_5__con_1",
+  "dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_cache/day_5__con_1/P2",
+  "sec": 1743.7721875
+ },
+ "17": {
+  "name": "day_5__con_4",
+  "dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_cache/day_5__con_4/P1",
+  "sec": 1236.5986875
+ },
+ "18": {
+  "name": "day_5__con_4",
+  "dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_cache/day_5__con_4/P2",
+  "sec": 1236.3233125
+ },
+ "19": {
+  "name": "day_5__con_4",
+  "dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_cache/day_5__con_4/P3",
+  "sec": 1236.276875
+ },
+ "20": {
+  "name": "day_5__con_7",
+  "dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_cache/day_5__con_7/P1",
+  "sec": 1160.115375
+ },
+ "21": {
+  "name": "day_5__con_7",
+  "dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_cache/day_5__con_7/P2",
+  "sec": 1159.9993125
+ },
+ "22": {
+  "name": "day_5__con_7",
+  "dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_cache/day_5__con_7/P3",
+  "sec": 1160.0689375
+ },
+ "23": {
+  "name": "day_6__con_4",
+  "dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_cache/day_6__con_4/P1",
+  "sec": 1042.5063125
+ },
+ "24": {
+  "name": "day_6__con_4",
+  "dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_cache/day_6__con_4/P2",
+  "sec": 1042.8081875
+ },
+ "25": {
+  "name": "day_6__con_4",
+  "dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/avsl_cache/day_6__con_4/P3",
+  "sec": 1042.55275
+ }
+}

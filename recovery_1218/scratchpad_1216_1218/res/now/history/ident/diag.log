@@ -1,0 +1,11 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+DIAG {"src": "egocom", "off_windows": 17102, "detect": 0.759, "inmem": 0.963, "overlap": 0.02, "name_by_ncand": {"1": [4257, 1.0], "2": [12209, 0.76]}, "name_all": 0.822, "oracle_window": [16466, 0.82], "oracle_segment": [3821, 0.786, 4.5]}
+DIAG {"src": "easycom9", "off_windows": 1275, "detect": 0.384, "inmem": 0.993, "overlap": 0.471, "name_by_ncand": {"1": [565, 1.0], "2": [551, 0.69], "3": [150, 0.447]}, "name_all": 0.799, "oracle_window": [1266, 0.782], "oracle_segment": [274, 0.723, 4.7]}
+DIAG {"src": "ego4d", "off_windows": 20961, "detect": 0.173, "inmem": 0.835, "overlap": 0.368, "name_by_ncand": {"1": [16507, 1.0], "2": [181, 0.442], "3": [816, 0.312]}, "name_all": 0.962, "oracle_window": [17372, 0.972], "oracle_segment": [1069, 0.917, 19.2]}

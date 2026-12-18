@@ -1,0 +1,68 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+BulletsFly_A_1 P1 rows 1970 47s
+BulletsFly_A_11 P1 rows 426 9s
+BulletsFly_A_3 P1 rows 1403 23s
+BulletsFly_A_5 P1 rows 4403 102s
+BulletsFly_A_7 P1 rows 1979 38s
+BulletsFly_A_9 P1 rows 2414 37s
+ChineseOpera_A_10 P1 rows 2034 33s
+ChineseOpera_A_12 P1 rows 2649 44s
+ChineseOpera_A_14 P1 rows 3123 37s
+ChineseOpera_A_16 P1 rows 3692 41s
+ChineseOpera_A_18 P1 rows 3903 44s
+ChineseOpera_A_2 P1 rows 4289 46s
+ChineseOpera_A_21 P1 rows 4694 55s
+ChineseOpera_A_24 P1 rows 3515 50s
+ChineseOpera_A_26 P1 rows 4911 71s
+ChineseOpera_A_28 P1 rows 4052 53s
+ChineseOpera_A_3 P1 rows 4038 50s
+ChineseOpera_A_31 P1 rows 1969 22s
+ChineseOpera_A_33 P1 rows 3735 9s
+ChineseOpera_A_35 P1 rows 2658 7s
+ChineseOpera_A_37 P1 rows 2534 6s
+ChineseOpera_A_39 P1 rows 1563 4s
+ChineseOpera_A_40 P1 rows 2910 8s
+ChineseOpera_A_42 P1 rows 3206 8s
+ChineseOpera_A_44 P1 rows 1797 5s
+ChineseOpera_A_46 P1 rows 2614 8s
+ChineseOpera_A_48 P1 rows 6391 20s
+ChineseOpera_A_5 P1 rows 4562 12s
+ChineseOpera_A_51 P1 rows 4830 14s
+ChineseOpera_A_53 P1 rows 5390 14s
+ChineseOpera_A_55 P1 rows 3138 9s
+ChineseOpera_A_57 P1 rows 3498 12s
+ChineseOpera_A_59 P1 rows 4158 12s
+ChineseOpera_A_7 P1 rows 8190 20s
+ChineseOpera_A_9 P1 rows 4245 12s
+DoubleAct_A_10 P1 rows 2375 6s
+DoubleAct_A_12 P1 rows 1743 4s
+DoubleAct_A_14 P1 rows 1862 5s
+DoubleAct_A_16 P1 rows 2053 5s
+DoubleAct_A_18 P1 rows 1678 4s
+DoubleAct_A_2 P1 rows 1570 5s
+DoubleAct_A_21 P1 rows 1962 5s
+DoubleAct_A_23 P1 rows 2316 5s
+DoubleAct_A_25 P1 rows 2907 6s
+DoubleAct_A_27 P1 rows 1492 4s
+DoubleAct_A_29 P1 rows 1443 3s
+DoubleAct_A_30 P1 rows 2173 6s
+DoubleAct_A_4 P1 rows 4468 12s
+DoubleAct_A_6 P1 rows 980 3s
+DoubleAct_A_8 P1 rows 2594 6s
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+[ERROR] TBE Subprocess[task_distribute] raise error[], main process disappeared!
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 30 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

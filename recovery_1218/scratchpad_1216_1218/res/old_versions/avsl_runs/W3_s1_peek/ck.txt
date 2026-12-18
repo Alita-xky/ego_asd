@@ -1,0 +1,1 @@
+W3_s1 /home/ma-user/modelarts/user-job-dir/ego_asd/avsl_runs/W3_s1/ckpt/best_ep04.pt

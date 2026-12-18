@@ -1,0 +1,15 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+.076bdb81-5c75-4282-9f3a-a387624575f3 segments 107 entities 105 matched 32 unmatched 73 125s
+2360312c-4347-476a-990f-2633b489fa7a segments 83 entities 81 matched 55 unmatched 26 81s
+56c5af79-f9d4-478d-96ef-6d71e0bbbdfe segments 18 entities 16 matched 9 unmatched 7 91s
+6f80f9ae-c276-413f-accc-fad74efe8a95 segments 15 entities 15 matched 9 unmatched 6 41s
+8a409551-657a-48c0-8beb-056c228ebca5 segments 106 entities 106 matched 80 unmatched 26 86s
+c2413391-7c1b-4fd6-8b1d-98ee7888b9f8 segments 27 entities 27 matched 15 unmatched 12 81s
+fe69a78e-7773-45d1-9e0f-bacee52dac83 segments 32 entities 32 matched 17 unmatched 15 88s

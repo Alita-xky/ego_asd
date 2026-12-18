@@ -1,0 +1,7 @@
+M_none EGO4D_DER {"clips": 50, "DER_mean": 0.6132, "DER_pooled": 0.6151, "miss": 0.51, "fa": 0.0458, "conf": 0.0593}
+M_recency EGO4D_DER {"clips": 50, "DER_mean": 0.6064, "DER_pooled": 0.6057, "miss": 0.4828, "fa": 0.0484, "conf": 0.0745}
+M_voice_vlink EGO4D_DER {"clips": 50, "DER_mean": 0.615, "DER_pooled": 0.6157, "miss": 0.3975, "fa": 0.0742, "conf": 0.1439}
+M_voice_arc EGO4D_DER {"clips": 50, "DER_mean": 0.6006, "DER_pooled": 0.5993, "miss": 0.4087, "fa": 0.071, "conf": 0.1195}
+M_voice_arcvoice EGO4D_DER {"clips": 50, "DER_mean": 0.5966, "DER_pooled": 0.5969, "miss": 0.4087, "fa": 0.0715, "conf": 0.1167}
+M_voice_oracle EGO4D_DER {"clips": 50, "DER_mean": 0.5858, "DER_pooled": 0.584, "miss": 0.4154, "fa": 0.0692, "conf": 0.0994}
+M_voice_arcvoice_updoracle EGO4D_DER {"clips": 50, "DER_mean": 0.5996, "DER_pooled": 0.6012, "miss": 0.3958, "fa": 0.0743, "conf": 0.1312}

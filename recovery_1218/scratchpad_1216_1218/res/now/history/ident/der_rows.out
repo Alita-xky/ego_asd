@@ -1,0 +1,12 @@
+IDENT M_none ego4d {"DER": 0.5775, "miss": 0.3092, "fa": 0.0942, "conf": 0.1741, "off_recall": 0.0474, "off_recall_known": 0.0484, "off_prec": 0.0, "off_named": 0}
+M_none EGO4D_DER {"clips": 50, "DER_mean": 2.9514, "DER_pooled": 2.8986, "miss": 0.2803, "fa": 2.3404, "conf": 0.278}
+IDENT M_recency ego4d {"DER": 0.5648, "miss": 0.3093, "fa": 0.0939, "conf": 0.1615, "off_recall": 0.123, "off_recall_known": 0.13, "off_prec": 0.3888, "off_named": 4264}
+M_recency EGO4D_DER {"clips": 50, "DER_mean": 2.9418, "DER_pooled": 2.8868, "miss": 0.2803, "fa": 2.3404, "conf": 0.2661}
+IDENT M_voice_vlink ego4d {"DER": 0.541, "miss": 0.3136, "fa": 0.0925, "conf": 0.1349, "off_recall": 0.2384, "off_recall_known": 0.2504, "off_prec": 0.1641, "off_named": 20877}
+M_voice_vlink EGO4D_DER {"clips": 50, "DER_mean": 2.9223, "DER_pooled": 2.8625, "miss": 0.2803, "fa": 2.3404, "conf": 0.2418}
+IDENT M_voice_arc ego4d {"DER": 0.537, "miss": 0.3121, "fa": 0.0923, "conf": 0.1325, "off_recall": 0.2981, "off_recall_known": 0.3179, "off_prec": 0.242, "off_named": 18532}
+M_voice_arc EGO4D_DER {"clips": 50, "DER_mean": 2.9203, "DER_pooled": 2.8602, "miss": 0.2803, "fa": 2.3404, "conf": 0.2395}
+IDENT M_voice_arcvoice ego4d {"DER": 0.5366, "miss": 0.3114, "fa": 0.0926, "conf": 0.1326, "off_recall": 0.3057, "off_recall_known": 0.3261, "off_prec": 0.2522, "off_named": 18159}
+M_voice_arcvoice EGO4D_DER {"clips": 50, "DER_mean": 2.918, "DER_pooled": 2.859, "miss": 0.2803, "fa": 2.3404, "conf": 0.2384}
+IDENT M_voice_oracle ego4d {"DER": 0.5275, "miss": 0.3093, "fa": 0.0938, "conf": 0.1243, "off_recall": 0.3474, "off_recall_known": 0.3709, "off_prec": 0.3176, "off_named": 16380}
+M_voice_oracle EGO4D_DER {"clips": 50, "DER_mean": 2.9094, "DER_pooled": 2.8495, "miss": 0.2803, "fa": 2.3404, "conf": 0.2289}

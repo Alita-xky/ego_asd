@@ -1,0 +1,36 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+views 26
+1/26 day_1__con_4__part1 P1 skip 0s
+2/26 day_1__con_4__part4 P2 ok 40s
+3/26 day_1__con_4__part4 P1 ok 40s
+4/26 day_1__con_4__part2 P3 ok 40s
+5/26 day_1__con_4__part1 P3 ok 40s
+6/26 day_1__con_4__part1 P2 ok 40s
+7/26 day_1__con_4__part2 P1 ok 40s
+8/26 day_1__con_4__part2 P2 ok 42s
+9/26 day_1__con_4__part3 P3 ok 43s
+10/26 day_1__con_4__part4 P3 ok 43s
+11/26 day_1__con_4__part3 P2 ok 48s
+12/26 day_1__con_4__part3 P1 ok 50s
+13/26 day_6__con_4 P1 ok 124s
+14/26 day_6__con_4 P3 ok 127s
+15/26 day_6__con_4 P2 ok 137s
+16/26 day_5__con_7 P2 ok 139s
+17/26 day_5__con_4 P2 ok 142s
+18/26 day_5__con_7 P1 ok 143s
+19/26 day_4__con_5 P2 ok 149s
+20/26 day_4__con_5 P1 ok 149s
+21/26 day_5__con_4 P1 ok 149s
+22/26 day_5__con_7 P3 ok 155s
+23/26 day_4__con_5 P3 ok 156s
+24/26 day_5__con_4 P3 ok 157s
+25/26 day_5__con_1 P2 ok 212s
+26/26 day_5__con_1 P1 ok 219s
+ALL_DONE

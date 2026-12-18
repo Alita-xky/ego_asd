@@ -1,0 +1,13 @@
+{
+ "face_loss": 0.3632586598833366,
+ "cand_loss": 0.22538605627411273,
+ "samples": 296125,
+ "faces": 394126,
+ "sel_loss": 0.5886447161574493,
+ "loss": 0.5886447161574493,
+ "face_AP": 0.6594195701025618,
+ "wearer_AP": 0.918351245678653,
+ "off_AP": 0.27830660209063013,
+ "ckpt": "/home/ma-user/modelarts/user-job-dir/ego_asd/percep/P6/ckpt/best_ep07.pt",
+ "trained_on": true
+}

@@ -1,0 +1,115 @@
+### audio_only scripts
+DiariZen
+ao_run.sh
+ao_track.py
+clone.log
+diarize.py
+diarize_pya.py
+dl.log
+e4_any.py
+e4_diag.py
+e4_split.py
+eg_collar.json
+eg_collar.py
+eg_fa_check.json
+eg_fa_check.py
+export_wav.py
+install.log
+install.sh
+install_pya4.log
+install_pya4.sh
+logs
+out
+pipup.log
+req_trim.txt
+score_audio_only.py
+score_diarizen_v2.json
+score_pyannote_c1.json
+track_report.json
+track_report.py
+tracks
+
+268:def voice_tracker(d, rows, cal, yaw, offpred, t_f=0.5, off_dir='memory'):
+269-    """12-06 tracker. Every person seen on screen keeps the azimuth and wearer yaw of the last window they were visible.
+270-    Visible: a head with pf > t_f speaks. Off-screen: only in windows where run_view named an off-screen speaker (poff > t_off,
+271-    then voice memory / --mem recency picked a person not on screen); direction = their last azimuth moved by the wearer's
+272-    head turn since then (--off_dir memory) or the strongest unclaimed grid peak (--off_dir audio). No audio evidence, no output."""
+273-    last = {}; L = []; n_off = 0; lo, hi = sorted([cal['fov_left'], cal['fov_right']])
+274-    for idx, i in enumerate(rows):
+275-        k = int(d['k'][i]); y = yaw.get(k); dets = []
+276-        for s in range(K):
+277-            q = int(d['cid'][i, s])
+278-            if q < 0: continue
+279-            px = float(d['box'][i, s, 0] + d['box'][i, s, 2]) / 2 * cal['width']
+280-            az = cal['a'] * np.degrees(np.arctan((px - cal['cx']) / cal['f'])) + cal['b']
+281-            if y is not None: last[q] = (az, y)
+282-            if d['pf'][i, s] > t_f: dets.append([str(q), round(float(az), 2), 'face'])
+283-        op = offpred[idx]; az = None
+284-        if op not in (None, 'U'):
+285-            if off_dir == 'audio':
+286-                pk, p = grid_peaks(d['dr'][i], claimed_bins(d, i, cal, t_f))
+287-                it = pk[0] if pk else (int(np.argmax(p)) + 0.5) / len(p) * 2 * ITD_MAX - ITD_MAX
+288-                az = float(itd2deg(np.array([it]))[0])
+289-                if lo < az < hi: az = float(np.sign(az) * (180 - abs(az))) if az != 0 else 180.0
+290-            elif op in last and y is not None:
+291-                saz, sy = last[op]; az = (saz - ((y - sy + 180) % 360 - 180) + 180) % 360 - 180
+292-        if az is not None: dets.append([str(op), round(float(az), 2), 'off']); n_off += 1
+293-        L.append([k, dets])
+294-    print(f'VOICE_TRACKER {n_off} off-screen dets', flush=True)
+295-    return L
+296-
+297-
+298-def score_view(P, G, offpred, d, rows):
+299-    """Hungarian map pred clusters -> gt persons (W fixed to the wearer), then window-level DER parts and off-screen stats"""
+300-    w = int(d['wpid'][rows[0]])
+301-    cl = sorted({x for p in P for x in p if x not in ('W', 'U')} | {w}); gp = sorted({x for g in G for x in g})
+302-    C = np.zeros((len(cl), len(gp)))
+303-    for p, g in zip(P, G):
+304-        for x in p:
+305-            if x in ('W', 'U'): continue
+306-            for y in g: C[cl.index(x), gp.index(y)] += 1
+307-    mp = {}
+308-    if len(cl) and len(gp):
+309-        r, c = linear_sum_assignment(-C)
+310-        mp = {cl[i]: gp[j] for i, j in zip(r, c) if C[i, j] > 0}
+311-    mp['W'] = w
+312-    s = dict(gt=0, miss=0, fa=0, conf=0, off_gt=0, off_hit=0, off_known=0, off_known_hit=0, off_named=0, off_named_ok=0, windows=len(P))
+313-    seen_spk = set()
+314-    for p, g, op, i in zip(P, G, offpred, rows):
+315-        pm = {mp.get(x, ('?', x)) for x in p}                       # unmapped clusters / 'U' stay distinct wrong labels
+316-        hit = len(g & pm); s['gt'] += len(g); s['conf'] += min(len(g), len(pm)) - hit
+317-        s['miss'] += max(len(g) - len(pm), 0); s['fa'] += max(len(pm) - len(g), 0)
+318-        vis = {int(q) for q in d['pid'][i] if q >= 0}; off = g - vis - {w}
+319-        for q in off:
+320-            s['off_gt'] += 1; ok = q in pm; s['off_hit'] += ok
+321-            if q in seen_spk: s['off_known'] += 1; s['off_known_hit'] += ok
+322-        if op not in (None, 'U'):
+323-            s['off_named'] += 1; s['off_named_ok'] += mp.get(op, None) in off
+324-        seen_spk |= vis & g
+325-    return s
+326-
+327-
+328-def main():
+### ident argparse
+330:    a.add_argument('--srcs', default='egocom,easycom9,ego4d'); a.add_argument('--split', default='test')
+331:    a.add_argument('--s1', default=f'{R}/s1x/J4E9_W3_s1'); a.add_argument('--idx', default='')
+332:    a.add_argument('--s2', default='', help='temporal run dir with test_<src>/per_sample_test.npz')
+333:    a.add_argument('--proj', default='', help='avsl.ident_train proj.pt: learned voice identity space instead of raw WavLM-SV')
+334:    a.add_argument('--win', default='', help='temporal --targets win run dir: its wearer / off-screen scores replace the stage-1 state head')
+335:    a.add_argument('--mem', default='voice', choices=['voice', 'recency', 'none']); a.add_argument('--upd', default='pred', choices=['pred', 'oracle'])
+336:    a.add_argument('--link', default='oracle', choices=['oracle', 'arc', 'track', 'voice', 'arcvoice'], help='arc: automatic face linking (avsl.ident_link);
+337:    a.add_argument('--link_suffix', default='', help='read <src>_<split>_link_arc<suffix>.npz (ident_link --suffix)')
+338:    a.add_argument('--t_vlink', type=float, default=0.5, help='--link voice: cosine threshold for merging two tracks')
+339:    a.add_argument('--t_f', type=float, default=0.5); a.add_argument('--t_w', type=float, default=0.5); a.add_argument('--t_off', type=float, default=0.5)
+340:    a.add_argument('--t_sim', type=float, default=0.3); a.add_argument('--m_min', type=float, default=1.0); a.add_argument('--solo', type=int, default=0, he
+341:    a.add_argument('--sep_dir', default='', help='view dirs with spk_sep.npy (DOLPHIN-separated WavLM embeddings per face): prototypes built from separated 
+342:    a.add_argument('--out', default=f'{R}/ident/runs'); a.add_argument('--name', required=True); a.add_argument('--save_pred', type=int, default=0)
+343:    a.add_argument('--save_tracks', default='', help='12-04: head-box calibration json (avsl.ec_track_gt box2az.json) -> <out>/<name>_<src>_tracks.json for 
+344:    a.add_argument('--off_from', default='cand', choices=['cand', 'grid', 'max'], help='12-04 grid runs: off-screen probability from the cand head, the stro
+345:    a.add_argument('--spatial', default='none', choices=['none', 'oracle', 'video', 'static'], help='spatial tracker: per-person state with yaw-compensated 
+346:    a.add_argument('--video_yaw', default='', help='video_yaw.json for --spatial video')
+347:    a.add_argument('--decay', type=float, default=0.95, help='spatial tracker: confidence decay per 0.2s window when invisible')
+348:    a.add_argument('--tracker', default='persist', choices=['persist', 'voice'], help='12-06 voice: off-screen output only on off-screen speech, who = voice
+349:    a.add_argument('--off_dir', default='memory', choices=['memory', 'audio'], help='12-06 --tracker voice: off-screen direction from the last-seen azimuth 
+350:    a.add_argument('--t_det', type=float, default=0.3, help='spatial tracker: off-screen detection threshold on decayed confidence')
+351:    a.add_argument('--view_names', default='', help='json list of view names (bypasses base_of import when NPU is busy)')

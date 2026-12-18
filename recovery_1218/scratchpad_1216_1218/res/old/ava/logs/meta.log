@@ -1,0 +1,3 @@
+train: movies 120 rows 2676314 outside 0 tracks 29766 samples 357090 faces 518962 over_k8 2635 pos 654550 neg 1917514 kps fallback tracks 495 max faces 28
+test: movies 33 rows 768307 outside 0 tracks 8026 samples 489023 faces 730338 over_k8 2978 pos 184121 neg 546149 kps fallback tracks 59 max faces 17
+our val movies 12

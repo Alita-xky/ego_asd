@@ -1,0 +1,40 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+{"train_windows": 200789, "steps_per_epoch": 25098, "val_windows": {"egocom": 2159, "ego4d": 2063}, "params_M": 11.5, "trainable_M": 6.08, "args": {"srcs": "egocom,easycom9,ego4d", "val_srcs": "egocom,ego4d", "stride": 5, "val_stride": 20, "bs": 8, "workers": 8, "epochs": 1, "lr_enc": 1e-05, "lr_mid": 5e-05, "lr_head": 0.0005, "wd": 0.0001, "val_every": 1500, "max_steps": 0, "seed": 1234, "device": "npu:0", "out": "/home/ma-user/modelarts/user-job-dir/ego_asd/dft/smoke", "smoke": 30, "dolphin_dir": "/home/ma-user/modelarts/user-job-dir/ego_asd/third_party/dolphin"}}
+..ep 0 step 1/25098 loss 0.7484 faces/step 6.0 s/step 36.532 37s
+ep 0 step 2/25098 loss 0.6296 faces/step 10.5 s/step 18.441 37s
+ep 0 step 3/25098 loss 0.4632 faces/step 9.3 s/step 0.351 38s
+ep 0 step 4/25098 loss 0.5366 faces/step 10.2 s/step 0.335 38s
+ep 0 step 5/25098 loss 0.5853 faces/step 10.0 s/step 0.319 38s
+ep 0 step 6/25098 loss 0.6055 faces/step 10.2 s/step 0.301 39s
+ep 0 step 7/25098 loss 0.7503 faces/step 10.6 s/step 0.319 39s
+ep 0 step 8/25098 loss 0.8040 faces/step 10.4 s/step 0.301 39s
+ep 0 step 9/25098 loss 0.7907 faces/step 10.2 s/step 0.283 39s
+ep 0 step 10/25098 loss 0.8364 faces/step 10.0 s/step 0.274 40s
+ep 0 step 11/25098 loss 0.8387 faces/step 10.3 s/step 0.283 40s
+ep 0 step 12/25098 loss 0.8188 faces/step 10.2 s/step 0.274 40s
+ep 0 step 13/25098 loss 0.8165 faces/step 10.2 s/step 0.264 40s
+ep 0 step 14/25098 loss 0.8034 faces/step 10.4 s/step 0.274 41s
+ep 0 step 15/25098 loss 0.7946 faces/step 10.4 s/step 0.274 41s
+ep 0 step 16/25098 loss 0.7865 faces/step 10.3 s/step 0.269 41s
+ep 0 step 17/25098 loss 0.7821 faces/step 10.7 s/step 0.274 42s
+ep 0 step 18/25098 loss 0.7768 faces/step 10.5 s/step 0.269 42s
+ep 0 step 19/25098 loss 0.7685 faces/step 10.5 s/step 0.264 42s
+ep 0 step 20/25098 loss 0.7586 faces/step 10.4 s/step 0.264 42s
+ep 0 step 21/25098 loss 0.7497 faces/step 10.4 s/step 0.264 43s
+ep 0 step 22/25098 loss 0.7468 faces/step 10.5 s/step 0.264 43s
+ep 0 step 23/25098 loss 0.7407 faces/step 10.7 s/step 0.264 43s
+ep 0 step 24/25098 loss 0.7339 faces/step 10.8 s/step 0.269 44s
+ep 0 step 25/25098 loss 0.7231 faces/step 10.8 s/step 0.264 44s
+ep 0 step 26/25098 loss 0.7105 faces/step 10.6 s/step 0.264 44s
+ep 0 step 27/25098 loss 0.7033 faces/step 10.5 s/step 0.264 44s
+ep 0 step 28/25098 loss 0.7064 faces/step 10.6 s/step 0.264 45s
+ep 0 step 29/25098 loss 0.7008 faces/step 10.7 s/step 0.264 45s
+ep 0 step 30/25098 loss 0.6947 faces/step 10.6 s/step 0.260 45s
+SMOKE {"sec_per_step": 0.255, "faces_per_step": 10.6, "steps_per_epoch": 25098, "est_h_per_epoch": 1.78, "peak_mem_GB": 7.3, "train_windows": 200789, "loss": [0.7484152317047119, 0.5107197761535645, 0.1304071545600891, 0.7566697001457214, 0.7804103493690491, 0.7065487504005432, 1.619086742401123, 1.1795448064804077, 0.6841451525688171, 1.2479329109191895, 0.861518144607544, 0.6003545522689819, 0.7883338332176208, 0.6331193447113037, 0.6724706888198853, 0.6640101075172424, 0.7119311690330505, 0.6866464614868164, 0.6199830174446106, 0.5698176026344299, 0.5715333819389343, 0.6853747367858887, 0.606419563293457, 0.5785108804702759, 0.4624924659729004, 0.3964999318122864, 0.5154551863670349, 0.7910455465316772, 0.5434427261352539, 0.5194411277770996]}

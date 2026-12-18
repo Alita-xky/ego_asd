@@ -1,0 +1,33 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+Sing_A_6 P1 rows 1153 166s
+Xiangsheng_A_5-2 P1 rows 3767 540s
+anime_Conan_23 P1 rows 825 117s
+anime_Conan_52 P1 rows 398 57s
+chouxiang_A_17 P1 rows 2688 387s
+chouxiang_A_59 P1 rows 4009 579s
+chouxiang_A_92 P1 rows 1933 279s
+documentary_A_38 P1 rows 1289 188s
+explore_A_5 P1 rows 47 7s
+friends_37 P1 rows 1717 251s
+group_B_2 P1 rows 3182 453s
+narration_B_13 P1 rows 3333 478s
+office_A_1 P1 rows 1498 215s
+opera_A_4 P1 rows 3088 449s
+outdoor_C_16 P1 rows 1737 248s
+peakyblinders_1 P1 rows 1777 255s
+peakyblinders_9 P1 rows 1743 249s
+sherlock_24 P1 rows 1882 274s
+small_A_6 P1 rows 63214 8835s
+stage_C_6 P1 rows 3071 398s
+tokusatsu_Ace_7 P1 rows 3083 393s
+tokusatsu_Jinjia_36 P1 rows 4427 562s
+tokusatsu_Tiga_1 P1 rows 4936 630s
+tokusatsu_Tiga_39 P1 rows 3862 489s
+INFER_DONE talknet_ava 27

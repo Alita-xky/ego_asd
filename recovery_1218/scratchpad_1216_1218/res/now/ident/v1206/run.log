@@ -1,0 +1,37 @@
+IDENT FULL easycom9 {"DER": 0.23, "miss": 0.1391, "fa": 0.0621, "conf": 0.0288, "off_recall": 0.4447, "off_recall_known": 0.4518, "off_prec": 0.6873, "off_named": 825}
+TRACKEVAL /home/ma-user/modelarts/user-job-dir/ego_asd/ident/v1206/FULL_easycom9_tracks.json {"20": {"all": 74.35, "visible": 75.83, "offscreen": 43.93}}
+IDENT noS2 easycom9 {"DER": 0.2469, "miss": 0.1542, "fa": 0.0583, "conf": 0.0344, "off_recall": 0.3294, "off_recall_known": 0.3347, "off_prec": 0.6931, "off_named": 606}
+TRACKEVAL /home/ma-user/modelarts/user-job-dir/ego_asd/ident/v1206/noS2_easycom9_tracks.json {"20": {"all": 72.17, "visible": 73.63, "offscreen": 37.82}}
+IDENT noLink easycom9 {"DER": 0.6474, "miss": 0.146, "fa": 0.0579, "conf": 0.4436, "off_recall": 0.0227, "off_recall_known": 0.0231, "off_prec": 0.0342, "off_named": 849}
+TRACKEVAL /home/ma-user/modelarts/user-job-dir/ego_asd/ident/v1206/noLink_easycom9_tracks.json {"20": {"all": 30.35, "visible": 31.29, "offscreen": 9.02}}
+IDENT noVoice easycom9 {"DER": 0.2422, "miss": 0.1391, "fa": 0.0621, "conf": 0.0409, "off_recall": 0.2384, "off_recall_known": 0.2422, "off_prec": 0.8539, "off_named": 356}
+TRACKEVAL /home/ma-user/modelarts/user-job-dir/ego_asd/ident/v1206/noVoice_easycom9_tracks.json {"20": {"all": 74.43, "visible": 75.89, "offscreen": 35.59}}
+IDENT audioDir easycom9 {"DER": 0.23, "miss": 0.1391, "fa": 0.0621, "conf": 0.0288, "off_recall": 0.4447, "off_recall_known": 0.4518, "off_prec": 0.6873, "off_named": 825}
+TRACKEVAL /home/ma-user/modelarts/user-job-dir/ego_asd/ident/v1206/audioDir_easycom9_tracks.json {"20": {"all": 72.5, "visible": 74.87, "offscreen": 20.25}}
+IDENT noYaw easycom9 {"DER": 0.23, "miss": 0.1391, "fa": 0.0621, "conf": 0.0288, "off_recall": 0.4447, "off_recall_known": 0.4518, "off_prec": 0.6873, "off_named": 825}
+TRACKEVAL /home/ma-user/modelarts/user-job-dir/ego_asd/ident/v1206/noYaw_easycom9_tracks.json {"20": {"all": 72.31, "visible": 74.72, "offscreen": 18.11}}
+IDENT FULL egocom {"DER": 0.3637, "miss": 0.1348, "fa": 0.1316, "conf": 0.0973, "off_recall": 0.5877, "off_recall_known": 0.6026, "off_prec": 0.6723, "off_named": 14749}
+TRACKEVAL /home/ma-user/modelarts/user-job-dir/ego_asd/ident/v1206/FULL_egocom_tracks.json {"20": {"all": 65.8, "visible": 68.2, "offscreen": 0.0}}
+IDENT noS2 egocom {"DER": 0.3866, "miss": 0.1308, "fa": 0.1445, "conf": 0.1113, "off_recall": 0.6086, "off_recall_known": 0.6254, "off_prec": 0.6095, "off_named": 16870}
+TRACKEVAL /home/ma-user/modelarts/user-job-dir/ego_asd/ident/v1206/noS2_egocom_tracks.json {"20": {"all": 63.14, "visible": 66.48, "offscreen": 0.0}}
+IDENT noLink egocom {"DER": 0.7518, "miss": 0.1348, "fa": 0.1316, "conf": 0.4853, "off_recall": 0.0975, "off_recall_known": 0.1003, "off_prec": 0.107, "off_named": 14788}
+TRACKEVAL /home/ma-user/modelarts/user-job-dir/ego_asd/ident/v1206/noLink_egocom_tracks.json {"20": {"all": 19.0, "visible": 19.69, "offscreen": 0.0}}
+IDENT noVoice egocom {"DER": 0.4046, "miss": 0.1348, "fa": 0.1316, "conf": 0.1381, "off_recall": 0.4239, "off_recall_known": 0.4354, "off_prec": 0.523, "off_named": 13618}
+TRACKEVAL /home/ma-user/modelarts/user-job-dir/ego_asd/ident/v1206/noVoice_egocom_tracks.json {"20": {"all": 66.1, "visible": 68.27, "offscreen": 0.0}}
+IDENT audioDir egocom {"DER": 0.3637, "miss": 0.1348, "fa": 0.1316, "conf": 0.0973, "off_recall": 0.5877, "off_recall_known": 0.6026, "off_prec": 0.6723, "off_named": 14749}
+TRACKEVAL /home/ma-user/modelarts/user-job-dir/ego_asd/ident/v1206/audioDir_egocom_tracks.json {"20": {"all": 65.79, "visible": 68.2, "offscreen": 0.0}}
+IDENT noYaw egocom {"DER": 0.3637, "miss": 0.1348, "fa": 0.1316, "conf": 0.0973, "off_recall": 0.5877, "off_recall_known": 0.6026, "off_prec": 0.6723, "off_named": 14749}
+TRACKEVAL /home/ma-user/modelarts/user-job-dir/ego_asd/ident/v1206/noYaw_egocom_tracks.json {"20": {"all": 65.81, "visible": 68.2, "offscreen": 0.0}}
+IDENT oracleYaw easycom9 {"DER": 0.23, "miss": 0.1391, "fa": 0.0621, "conf": 0.0288, "off_recall": 0.4447, "off_recall_known": 0.4518, "off_prec": 0.6873, "off_named": 825}
+TRACKEVAL /home/ma-user/modelarts/user-job-dir/ego_asd/ident/v1206/oracleYaw_easycom9_tracks.json {"20": {"all": 73.86, "visible": 75.55, "offscreen": 38.43}}
+['IDENT ASD_talknet_ava egocom {"DER": 0.9983, "miss": 0.9971, "fa": 0.0007, "conf": 0.0005, "off_recall": 0.0, "off_recall_known": 0.0, "off_prec": 0.0, "off_named": 0}']
+['TRACKEVAL /home/ma-user/modelarts/user-job-dir/ego_asd/ident/v1206/ASD_talknet_ava_egocom_tracks.json {"20": {"all": 1.19, "visible": 1.19, "offscreen": 0.0}}']
+['IDENT ASD_lightasd_ava egocom {"DER": 0.9772, "miss": 0.9626, "fa": 0.0062, "conf": 0.0084, "off_recall": 0.0, "off_recall_known": 0.0, "off_prec": 0.0, "off_named": 0}']
+['TRACKEVAL /home/ma-user/modelarts/user-job-dir/ego_asd/ident/v1206/ASD_lightasd_ava_egocom_tracks.json {"20": {"all": 9.83, "visible": 9.83, "offscreen": 0.0}}']
+['IDENT ASD_loconet_ava egocom {"DER": 0.8196, "miss": 0.5477, "fa": 0.1101, "conf": 0.1618, "off_recall": 0.0067, "off_recall_known": 0.0069, "off_prec": 0.0, "off_named": 0}']
+['TRACKEVAL /home/ma-user/modelarts/user-job-dir/ego_asd/ident/v1206/ASD_loconet_ava_egocom_tracks.json {"20": {"all": 44.18, "visible": 44.18, "offscreen": 0.0}}']
+['IDENT ASD_talknet_ft_joint egocom {"DER": 0.7897, "miss": 0.6654, "fa": 0.0724, "conf": 0.0519, "off_recall": 0.0013, "off_recall_known": 0.0014, "off_prec": 0.0, "off_named": 0}']
+['TRACKEVAL /home/ma-user/modelarts/user-job-dir/ego_asd/ident/v1206/ASD_talknet_ft_joint_egocom_tracks.json {"20": {"all": 60.64, "visible": 60.64, "offscreen": 0.0}}']
+['IDENT ASD_lightasd_ft_joint egocom {"DER": 0.8018, "miss": 0.6556, "fa": 0.0874, "conf": 0.0588, "off_recall": 0.0016, "off_recall_known": 0.0016, "off_prec": 0.0, "off_named": 0}']
+['TRACKEVAL /home/ma-user/modelarts/user-job-dir/ego_asd/ident/v1206/ASD_lightasd_ft_joint_egocom_tracks.json {"20": {"all": 58.76, "visible": 58.76, "offscreen": 0.0}}']
+V1206_DONE

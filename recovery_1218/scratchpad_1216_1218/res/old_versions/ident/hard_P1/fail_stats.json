@@ -1,0 +1,202 @@
+{
+ "ours": {
+  "recall <0.5s": [
+   1803,
+   0.48
+  ],
+  "recall 0.5-1s": [
+   3967,
+   0.771
+  ],
+  "recall 1-2s": [
+   6173,
+   0.871
+  ],
+  "recall >2s": [
+   14975,
+   0.938
+  ],
+  "fa pause<0.5s": [
+   72,
+   0.417
+  ],
+  "fa elsewhere": [
+   49523,
+   0.046
+  ],
+  "fa when offscreen speaks": [
+   3589,
+   0.106
+  ],
+  "fa when wearer speaks": [
+   20692,
+   0.014
+  ],
+  "recall side": [
+   5051,
+   0.863
+  ],
+  "recall frontal": [
+   21867,
+   0.868
+  ],
+  "recall all": [
+   26918,
+   0.867
+  ],
+  "fa all": [
+   62730,
+   0.067
+  ]
+ },
+ "ours_win": {
+  "recall <0.5s": [
+   1803,
+   0.583
+  ],
+  "recall 0.5-1s": [
+   3967,
+   0.811
+  ],
+  "recall 1-2s": [
+   6173,
+   0.889
+  ],
+  "recall >2s": [
+   14975,
+   0.943
+  ],
+  "fa pause<0.5s": [
+   72,
+   0.417
+  ],
+  "fa elsewhere": [
+   49523,
+   0.061
+  ],
+  "fa when offscreen speaks": [
+   3589,
+   0.13
+  ],
+  "fa when wearer speaks": [
+   20692,
+   0.017
+  ],
+  "recall side": [
+   5051,
+   0.883
+  ],
+  "recall frontal": [
+   21867,
+   0.888
+  ],
+  "recall all": [
+   26918,
+   0.887
+  ],
+  "fa all": [
+   62730,
+   0.084
+  ]
+ },
+ "GF": {
+  "recall <0.5s": [
+   1803,
+   0.314
+  ],
+  "recall 0.5-1s": [
+   3967,
+   0.56
+  ],
+  "recall 1-2s": [
+   6173,
+   0.725
+  ],
+  "recall >2s": [
+   14975,
+   0.877
+  ],
+  "fa pause<0.5s": [
+   72,
+   0.264
+  ],
+  "fa elsewhere": [
+   49523,
+   0.041
+  ],
+  "fa when offscreen speaks": [
+   3589,
+   0.1
+  ],
+  "fa when wearer speaks": [
+   20692,
+   0.014
+  ],
+  "recall side": [
+   5051,
+   0.721
+  ],
+  "recall frontal": [
+   21867,
+   0.766
+  ],
+  "recall all": [
+   26918,
+   0.758
+  ],
+  "fa all": [
+   62730,
+   0.064
+  ]
+ },
+ "TalkNet": {
+  "recall <0.5s": [
+   1803,
+   0.192
+  ],
+  "recall 0.5-1s": [
+   3967,
+   0.407
+  ],
+  "recall 1-2s": [
+   6173,
+   0.568
+  ],
+  "recall >2s": [
+   14975,
+   0.741
+  ],
+  "fa pause<0.5s": [
+   72,
+   0.153
+  ],
+  "fa elsewhere": [
+   49523,
+   0.03
+  ],
+  "fa when offscreen speaks": [
+   3589,
+   0.095
+  ],
+  "fa when wearer speaks": [
+   20692,
+   0.011
+  ],
+  "recall side": [
+   5051,
+   0.571
+  ],
+  "recall frontal": [
+   21867,
+   0.625
+  ],
+  "recall all": [
+   26918,
+   0.615
+  ],
+  "fa all": [
+   62730,
+   0.044
+  ]
+ }
+}

@@ -1,0 +1,70 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+IDENT V3_win egocom {"DER": 0.3336, "miss": 0.1182, "fa": 0.1516, "conf": 0.0638, "off_recall": 0.6491, "off_recall_known": 0.6669, "off_prec": 0.6464, "off_named": 17174}
+IDENT V3_win easycom9 {"DER": 0.2374, "miss": 0.1343, "fa": 0.0738, "conf": 0.0293, "off_recall": 0.4533, "off_recall_known": 0.4606, "off_prec": 0.6667, "off_named": 867}
+IDENT V3_win ego4d {"DER": 0.5234, "miss": 0.2864, "fa": 0.1213, "conf": 0.1157, "off_recall": 0.386, "off_recall_known": 0.4149, "off_prec": 0.3091, "off_named": 16529}
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+Warning: The current version of the file storing weights is old, and it is relanded due to internal bug of torch and compatibility issue. We will deprecate the loading support for this type of file in the future, please use newer torch to re-store the weight file.
+IDENT V3_win_proj egocom {"DER": 0.3349, "miss": 0.1182, "fa": 0.1516, "conf": 0.0651, "off_recall": 0.644, "off_recall_known": 0.6618, "off_prec": 0.6938, "off_named": 15875}
+IDENT V3_win_proj easycom9 {"DER": 0.2409, "miss": 0.1343, "fa": 0.0738, "conf": 0.0328, "off_recall": 0.3945, "off_recall_known": 0.4008, "off_prec": 0.743, "off_named": 677}
+IDENT V3_win_proj ego4d {"DER": 0.5385, "miss": 0.2862, "fa": 0.122, "conf": 0.1303, "off_recall": 0.2872, "off_recall_known": 0.3096, "off_prec": 0.3438, "off_named": 10866}
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+Warning: The current version of the file storing weights is old, and it is relanded due to internal bug of torch and compatibility issue. We will deprecate the loading support for this type of file in the future, please use newer torch to re-store the weight file.
+IDENT V3_win_proj_always egocom {"DER": 0.3258, "miss": 0.1182, "fa": 0.1516, "conf": 0.056, "off_recall": 0.68, "off_recall_known": 0.6986, "off_prec": 0.6771, "off_named": 17174}
+IDENT V3_win_proj_always easycom9 {"DER": 0.2365, "miss": 0.1343, "fa": 0.0738, "conf": 0.0284, "off_recall": 0.469, "off_recall_known": 0.4765, "off_prec": 0.6897, "off_named": 867}
+IDENT V3_win_proj_always ego4d {"DER": 0.5233, "miss": 0.2864, "fa": 0.1213, "conf": 0.1156, "off_recall": 0.3875, "off_recall_known": 0.4166, "off_prec": 0.3107, "off_named": 16546}
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+IDENT V3_win_none egocom {"DER": 0.4972, "miss": 0.1182, "fa": 0.1516, "conf": 0.2274, "off_recall": 0.0, "off_recall_known": 0.0, "off_prec": 0.0, "off_named": 0}
+IDENT V3_win_none easycom9 {"DER": 0.2642, "miss": 0.1343, "fa": 0.0738, "conf": 0.0561, "off_recall": 0.0, "off_recall_known": 0.0, "off_prec": 0.0, "off_named": 0}
+IDENT V3_win_none ego4d {"DER": 0.5741, "miss": 0.2865, "fa": 0.1234, "conf": 0.1642, "off_recall": 0.0566, "off_recall_known": 0.061, "off_prec": 0.0, "off_named": 0}
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+IDENT V3_win_recency egocom {"DER": 0.3772, "miss": 0.1182, "fa": 0.1516, "conf": 0.1074, "off_recall": 0.4763, "off_recall_known": 0.4894, "off_prec": 0.5209, "off_named": 15636}
+IDENT V3_win_recency easycom9 {"DER": 0.2496, "miss": 0.1343, "fa": 0.0738, "conf": 0.0415, "off_recall": 0.2471, "off_recall_known": 0.251, "off_prec": 0.8607, "off_named": 366}
+IDENT V3_win_recency ego4d {"DER": 0.5634, "miss": 0.2861, "fa": 0.1227, "conf": 0.1546, "off_recall": 0.1744, "off_recall_known": 0.188, "off_prec": 0.4278, "off_named": 3205}
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+Warning: The current version of the file storing weights is old, and it is relanded due to internal bug of torch and compatibility issue. We will deprecate the loading support for this type of file in the future, please use newer torch to re-store the weight file.
+DIAG {"src": "egocom", "off_windows": 17102, "detect": 0.808, "inmem": 0.963, "overlap": 0.02, "name_by_ncand": {"1": [4257, 1.0], "2": [12209, 0.817]}, "name_all": 0.864, "oracle_by_ncand": {"1": [3512, 1.0], "2": [12954, 0.824]}, "oracle_segment": [3821, 0.818, 4.5]}
+DIAG {"src": "easycom9", "off_windows": 1275, "detect": 0.577, "inmem": 0.993, "overlap": 0.471, "name_by_ncand": {"1": [565, 1.0], "2": [551, 0.73], "3": [150, 0.513]}, "name_all": 0.825, "oracle_by_ncand": {"1": [418, 1.0], "2": [688, 0.815], "3": [160, 0.494]}, "oracle_segment": [274, 0.818, 4.7]}
+DIAG {"src": "ego4d", "off_windows": 20961, "detect": 0.4, "inmem": 0.835, "overlap": 0.368, "name_by_ncand": {"1": [16507, 1.0], "2": [181, 0.414], "3": [816, 0.341]}, "name_all": 0.963, "oracle_by_ncand": {"1": [16352, 1.0], "2": [192, 0.589], "3": [828, 0.442]}, "oracle_segment": [1069, 0.925, 19.2]}
+IDENT_V3_DONE

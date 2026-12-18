@@ -1,0 +1,15 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+{"params_M": 7.37, "train": {"egocom": 544708, "easycom9": 72306, "ava": 325910, "ego4d": 386937}, "val": {"egocom": 43179, "ava": 31180, "ego4d": 41241}, "start_epoch": 0}
+step 0 loss 2.0005 {'map': 0.7341123223304749, 'state': 2.488884687423706, 'face': 0.7627791166305542, 'dir': 2.5472910404205322} 12.05s
+step 1 loss 1.8055 {'map': 0.7229055166244507, 'state': 1.5680081844329834, 'face': 0.7144850492477417, 'dir': 2.1131606101989746} 0.14s
+step 2 loss 1.7240 {'map': 0.7165660262107849, 'state': 1.3078404664993286, 'face': 0.6474196910858154, 'dir': 2.2924888134002686} 0.07s
+step 3 loss 1.6136 {'map': 0.7082400321960449, 'state': 1.303600549697876, 'face': 0.6341652870178223, 'dir': 1.4082449674606323} 0.08s
+step 4 loss 1.5901 {'map': 0.6980926990509033, 'state': 1.4355089664459229, 'face': 0.5849243998527527, 'dir': 1.635497808456421} 0.07s
+SMOKE {"sec_per_step": 0.078, "steps_per_epoch": 20780, "est_min_per_epoch": 27.0, "val_smoke": {"egocom": 1.270058196783066, "ava": 1.215954351425171, "ego4d": 1.3218684077262879}}

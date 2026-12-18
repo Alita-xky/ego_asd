@@ -1,0 +1,73 @@
+{
+ "src": "easycom9",
+ "args": {
+  "srcs": "egocom,easycom9,ego4d",
+  "s1": "/home/ma-user/modelarts/user-job-dir/ego_asd/s1x/P1_s1",
+  "s2": "/home/ma-user/modelarts/user-job-dir/ego_asd/temporal/P1_ctx",
+  "win": "/home/ma-user/modelarts/user-job-dir/ego_asd/temporal/P1_ctx",
+  "proj": "",
+  "t": 0.5,
+  "thr": 0.14,
+  "device": "npu:0",
+  "out": "/home/ma-user/modelarts/user-job-dir/ego_asd/ident/runs_P1",
+  "limit": 0
+ },
+ "counts": {
+  "gt": 21596,
+  "miss": 3459,
+  "fa": 3540,
+  "conf": 3660,
+  "off_gt": 1275,
+  "off_hit": 499,
+  "off_known": 1255,
+  "off_known_hit": 488,
+  "off_named": 4900,
+  "off_named_ok": 187,
+  "windows": 23025
+ },
+ "views": {
+  "0": {
+   "chunks": 1490,
+   "faces": 1145,
+   "clusters": 10,
+   "crops_missing": 0,
+   "sec": 444
+  },
+  "1": {
+   "chunks": 854,
+   "faces": 582,
+   "clusters": 13,
+   "crops_missing": 0,
+   "sec": 202
+  },
+  "2": {
+   "chunks": 1013,
+   "faces": 930,
+   "clusters": 12,
+   "crops_missing": 0,
+   "sec": 247
+  },
+  "3": {
+   "chunks": 1861,
+   "faces": 1540,
+   "clusters": 17,
+   "crops_missing": 0,
+   "sec": 614
+  },
+  "4": {
+   "chunks": 2899,
+   "faces": 2123,
+   "clusters": 18,
+   "crops_missing": 0,
+   "sec": 1301
+  }
+ },
+ "DER": 0.4936,
+ "miss": 0.1602,
+ "fa": 0.1639,
+ "conf": 0.1695,
+ "off_recall": 0.3914,
+ "off_recall_known": 0.3888,
+ "off_prec": 0.0382,
+ "off_named": 4900
+}

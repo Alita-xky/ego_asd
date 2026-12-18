@@ -1,0 +1,27 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+Warning: The current version of the file storing weights is old, and it is relanded due to internal bug of torch and compatibility issue. We will deprecate the loading support for this type of file in the future, please use newer torch to re-store the weight file.
+OFF_FROM grid share > t_off 0.0154
+TRACKS /home/ma-user/modelarts/user-job-dir/ego_asd/ident/tracks/P7_main_easycom9_tracks.json
+IDENT P7_main easycom9 {"DER": 0.2627, "miss": 0.1701, "fa": 0.07, "conf": 0.0226, "off_recall": 0.0251, "off_recall_known": 0.0255, "off_prec": 0.1123, "off_named": 285}
+thr 20 deg   row           HOTA   DetA   AssA   LocA   IDF1     TP     FN     FP
+              all          72.44  71.89  73.01   1.54  83.59  11739   3036   1555
+              visible      74.97  76.98  73.01   1.54         11738   2300   1210
+              offscreen     0.05   0.09   0.03   9.84             1    736    345
+              on_and_off   48.16  34.92   66.4   2.36           256    407     70
+              multi        64.41  57.77  71.82   2.12          1625   1050    138
+              reentry      76.35   79.5  73.32   1.74          8545   2203      0
+thr 10 deg   row           HOTA   DetA   AssA   LocA   IDF1     TP     FN     FP
+              all           71.2  70.64  71.77   1.42  82.75  11620   3155   1674
+              visible      73.67  75.61  71.77   1.42         11619   2419   1329
+              offscreen     0.05   0.09   0.03   9.84             1    736    345
+              on_and_off   46.71  33.47  65.18   1.96           248    415     78
+              multi        62.81  55.88   70.6   1.89          1591   1084    172
+              reentry      75.09  78.52  71.81    1.6          8439   2309      0
+TRACKEVAL /home/ma-user/modelarts/user-job-dir/ego_asd/ident/tracks/P7_main_easycom9_tracks.json {"20": {"all": 72.44, "visible": 74.97, "offscreen": 0.05}, "10": {"all": 71.2, "visible": 73.67, "offscreen": 0.05}}

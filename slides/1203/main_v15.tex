@@ -1,0 +1,343 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+\usepackage[fontset=macnew]{ctex}
+\usepackage{booktabs,graphicx,tikz,xcolor,array,amssymb}
+\usetikzlibrary{arrows.meta,positioning,fit}
+
+% ---------- 简洁样式 ----------
+\definecolor{ink}{HTML}{0B0B0B}\definecolor{ink2}{HTML}{52514E}\definecolor{acc}{HTML}{2A78D6}
+\definecolor{cA}{HTML}{2A78D6}\definecolor{cB}{HTML}{EB6834}\definecolor{cC}{HTML}{1BAF7A}\definecolor{cD}{HTML}{EDA100}
+\definecolor{soft}{HTML}{F3F2EF}
+\setbeamertemplate{navigation symbols}{}
+\setbeamercolor{normal text}{fg=ink}\setbeamercolor{structure}{fg=acc}
+\setbeamercolor{frametitle}{fg=ink}\setbeamerfont{frametitle}{size=\large,series=\bfseries}
+\setbeamertemplate{frametitle}{\vspace*{0.6em}\insertframetitle\par\vspace{-0.35em}{\color{acc}\rule{\linewidth}{0.6pt}}}
+\setbeamertemplate{footline}{\hfill{\color{ink2}\scriptsize\insertframenumber\,/\,\inserttotalframenumber}\hspace*{1.2em}\vspace*{0.7em}}
+\setbeamertemplate{itemize items}{\color{acc}\textbullet}
+\setbeamertemplate{itemize subitem}{\color{ink2}--}
+\setlength{\leftmargini}{1.1em}
+\newcommand{\muted}[1]{{\color{ink2}#1}}
+\newcommand{\new}{{\color{cB}\scriptsize\bfseries 新}}
+\tikzset{box/.style={draw=ink2!60,rounded corners=2pt,fill=soft,align=center,font=\scriptsize,inner sep=4pt,minimum height=2.2em},
+         hl/.style={box,draw=acc,fill=acc!8},arr/.style={-{Stealth[length=4pt]},ink2,line width=0.6pt},
+         newtag/.style={font=\tiny\bfseries,text=cB,inner sep=1pt}}
+\newcommand{\dg}{$^\circ$}
+\newcommand{\sig}{$^{*}$}
+\newcommand{\why}[1]{\par\vspace{0.5em}\raggedright\small #1}
+
+\title{第一人称视角下：谁在说、在哪、是谁}
+\date{2026 年 12 月 3 日}
+
+\begin{document}
+
+\begin{frame}[plain]
+  \vspace{2.4em}
+  {\Large\bfseries 第一人称视角下：谁在说、在哪、是谁}\par\vspace{0.5em}
+  {\large 新叙事、方法、结果与下一步}\par
+  {\color{acc}\rule{0.55\linewidth}{0.6pt}}\par\vspace{1.2em}
+  {\small 2026 年 12 月 3 日}
+\end{frame}
+
+% =============================== 一、新叙事
+\begin{frame}{新叙事：一副眼镜回答三个问题，画面外的人也算}
+\vspace{0.3em}\small\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.13\linewidth}>{\raggedright\arraybackslash}p{0.38\linewidth}>{\raggedright\arraybackslash}p{0.43\linewidth}@{}}
+\toprule
+ & \textbf{上周的故事} & \textbf{现在的故事} \\ \midrule
+任务 & 复现 Zhao 的“说话人在画面哪里”，把看整帧换成看每张脸的嘴 & 谁在说、在哪、是谁，一起回答；画面外的人和戴眼镜的人也是候选 \\
+为什么 & 第一人称里嘴看不清，DOLPHIN 看嘴更准 & 第一人称对话里一半的说话不在画面里；画面外的人几乎都在画面里出现过，记住他就能认出来 \\
+线索 & 左右耳时间差 + 嘴 & 左右耳时间差 + 嘴 + 声音内容 + 每个人的脸和声音的记忆 \\
+数据 & EgoCom & EgoCom、EasyCom、Ego4D 合训一套模型 \\
+卖点 & 单卡能训；多人戴眼镜能自动标方向 & 三件事一套模型；画面外和佩戴者说话时不误报；只用两个耳麦就能分方向 \\
+\bottomrule
+\end{tabular}
+\why{\muted{三个测试集里有人说话的时间，35\% 到 45\% 是戴眼镜的人自己，7\% 到 25\% 是画面外的人；画面外说话的人 93\% 到 98\% 之前在画面里出现过。}}
+\end{frame}
+
+\begin{frame}{我们一次回答三个问题：谁在说、在哪、是谁}
+\vspace{0.6em}\centering\renewcommand{\arraystretch}{1.45}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+ & \textbf{画面里的人} & \textbf{画面外的人} & \textbf{戴眼镜的人} \\ \midrule
+\textbf{谁在说} & 每张脸一个分数 & 一个分数 & 一个分数 \\
+\textbf{在哪} & 脸的位置 & 左右偏多少度 & -- \\
+\textbf{是谁} & 认脸，同时记住声音 & 用记住的声音认 & -- \\
+\bottomrule
+\end{tabular}
+\why{\begin{itemize}
+\item 三个第一人称数据集：EgoCom（双耳麦，9 场对话测试）、EasyCom（双耳麦 + 动作捕捉，第 1--3 场测试）、Ego4D（单声道，官方验证集 50 段）
+\item 三个数据集合在一起，只训一套模型；谁在说用人脸 AP（Ego4D 用官方脚本），在哪用位置和角度误差，是谁用认错率 DER
+\end{itemize}}
+\end{frame}
+
+% =============================== 二、调研与对照
+\begin{frame}{调研：近两年的工作各管一件事；对照能重训的就重训}
+\scriptsize\renewcommand{\arraystretch}{1.0}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.08\linewidth}>{\raggedright\arraybackslash}p{0.2\linewidth}>{\raggedright\arraybackslash}p{0.41\linewidth}>{\raggedright\arraybackslash}p{0.22\linewidth}@{}}
+\toprule
+\textbf{问题} & \textbf{工作} & \textbf{做法} & \textbf{结果} \\ \midrule
+谁在说 & GateFusion（WACV 26）、PAIR-Net（25） & Whisper 听声音、AV-HuBERT 看嘴，整个唇读模型一起微调 & Ego4D 77.8 / 76.6，目前最好 \\
+ & SCAN、SL-ASD（ICASSP 25 等） & 脸看不清时，用“这张脸配不配这个声音”来补 & Ego4D 相对提高 10--15\% \\
+ & Online TTM、CCI、ProHear（MM / CVPR 26） & 任务改成“谁在跟我说话”；ProHear 用佩戴者的声音当锚 & Ego4D 等 \\
+在哪 & MuST（ECCV 24）、EgoAdapt（ICCV 25） & 眼镜上 6 个麦克风加头部姿态 & EasyCom 89.9，之后没再提高 \\
+ & Egomotion-SSL（CVPR 25）、HALo（Meta 26） & 用头的转动当标签学双声道方向；只用头朝向找对话对象 & 前后判断 69\%；F1 0.62 \\
+是谁 & Ego4D 基线、Intel（22）、EgoDiar（ICASSP 25） & 可见的人用脸，画面外的人靠声纹库；按视觉引导聚类 & Ego4D DER 73（基线）→ 66（Intel） \\
+主干 & DOLPHIN（25）、MuSED（24） & 分离模型；MuSED 先学分离再做检测（非第一人称） & AVA 95.6 \\
+\bottomrule
+\end{tabular}\par\vspace{0.3em}
+\muted{\small 没人做的：真实双耳录音上的视听定位；画面外和佩戴者当候选；用分离模型当检测主干；2025--26 年没有 EgoCom 上的工作。}\par\vspace{0.3em}
+\raggedright\small\textbf{选出的对照}：TalkNet、Light-ASD（代码公开，用我们的三个数据集重训）；LoCoNet（AVA 模型直接用）；GateFusion（Ego4D 最好，4.4 亿参数，官方配方在 EgoCom 上微调）；MuST、PAIR-Net 引用报的数；在哪对 Zhao 2023；是谁对 Ego4D 2022 基线、Intel、AVR-Net。SCAN、SL-ASD、EgoASD 没有可直接跑的发布模型，只引用。
+\end{frame}
+
+% =============================== 三、方法
+\begin{frame}{方法：感知块判断谁在说、在哪，记忆块认出是谁（红字为本周新加）}
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,scale=0.92,transform shape]
+\node[box,minimum width=2.6cm] (g) at (0,1.0) {左右耳的时间差};
+\node[box,minimum width=2.6cm] (w) at (0,0) {声音内容 {\color{cB}\bfseries 新}\\\muted{Whisper}};
+\node[box,minimum width=2.6cm] (f) at (0,-1.0) {每张脸的嘴\\\muted{DOLPHIN}};
+\node[hl,minimum width=2.1cm,minimum height=3.3cm] (p) at (3.55,0) {\textbf{感知块}\\[0.3em]一次注意力\\每 0.2 秒};
+\node[box,minimum width=2.9cm,minimum height=1.6em] (o1) at (7.0,1.2) {每张脸在说吗};
+\node[box,minimum width=2.9cm,minimum height=1.6em] (o2) at (7.0,0.4) {戴眼镜的人在说吗 {\color{cB}\bfseries 新}};
+\node[box,minimum width=2.9cm,minimum height=1.6em] (o3) at (7.0,-0.4) {画面外有人在说吗 {\color{cB}\bfseries 新}};
+\node[box,minimum width=2.9cm,minimum height=1.6em] (o4) at (7.0,-1.2) {偏左右多少度 {\color{cB}\bfseries 新}};
+\node[box,minimum width=2.2cm,minimum height=3.3cm] (c) at (10.55,0) {前后 3 秒\\重新打分 {\color{cB}\bfseries 新}};
+\node[hl,minimum width=3.0cm,minimum height=2.6em,draw=cB,fill=cB!8] (m) at (10.55,-2.75) {\textbf{记忆块} {\color{cB}\bfseries 新}\\每人一格：脸 + 声音};
+\node[box,minimum width=3.2cm,minimum height=2.6em] (r) at (6.2,-2.75) {谁在说、在哪、是谁};
+\foreach \s in {g,w,f} \draw[arr] (\s.east) -- (\s.east -| p.west);
+\foreach \s in {o1,o2,o3,o4} \draw[arr] (\s.west -| p.east) -- (\s.west);
+\foreach \s in {o1,o2,o3,o4} \draw[arr] (\s.east) -- (\s.east -| c.west);
+\draw[arr] (c) -- (m); \draw[arr] (m) -- (r);
+\node[newtag,below=1pt of p.south] {改：不再画位置图};
+\end{tikzpicture}
+\why{\begin{enumerate}\setlength{\itemsep}{0pt}
+\item 画面外的人、戴眼镜的人，和每张脸一样是要判断的候选；左右耳的时间差既帮判断谁在说，也直接给出方向
+\item 记忆块是规则，不训练：新脸和已有的人比脸归人；某张脸在说就把声音记进他的格子；画面外有人说就在不在画面里的人中找声音最像的
+\item 三个前端固定，能学的约 400 万参数，训练约 6 小时
+\end{enumerate}}
+\end{frame}
+
+\begin{frame}{和上周相比改了什么}
+\footnotesize\renewcommand{\arraystretch}{1.05}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.08\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.36\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}@{}}
+\toprule
+ & \textbf{上周} & \textbf{现在} & \textbf{为什么} \\ \midrule
+输出 & 说话人位置热图 & \new\ 每张脸、戴眼镜的人、画面外各一个分数；方向 8 档；位置取在说的脸的框 & 热图表示不了画面外；位置误差 89 像素降到 4 像素 \\
+输入 & 时间差图 + 每张脸的嘴 & \new\ 加 Whisper 的声音内容 & 有没有语音、是不是人声，嘴型和时间差都说不了 \\
+时间 & 单个 0.2 秒窗口 & \new\ 前后 3 秒重新打分（小模型，不动感知块） & 三个数据集各 +0.9 到 +3.4 \\
+记忆 & 无 & \new\ 记忆块：每人一格，脸 + 声音，规则不训练 & 回答“是谁”，画面外的人靠声音认 \\
+数据 & 只有 EgoCom & \new\ EgoCom + EasyCom（论文协议 9 场）+ Ego4D 合训一套 & 单声道的 Ego4D 时间差置零，一套模型通吃 \\
+评测 & 位置误差、人脸 AP & \new\ 加 Ego4D 官方 mAP 和 DER、EasyCom 真实角度；对手用同样数据重训 & 能和已发表的数直接比 \\
+方向标签 & 多人同时戴眼镜自动得到（上周的发现） & 用上了：EgoCom 的方向头靠它训练 & \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+% =============================== 四、结果
+\begin{frame}{谁在说：EgoCom、EasyCom 上最好，Ego4D 比最好低 3.6}
+\centering\vspace{0.2em}
+\begin{tikzpicture}[x=1cm,y=0.037cm]
+\foreach \y in {20,40,60,80,100} \draw[ink2!25,line width=0.3pt] (-0.5,\y) -- (12.3,\y) node[right,font=\tiny,text=ink2] {\y};
+\draw[ink2!60,line width=0.5pt] (-0.5,0) -- (12.3,0);
+\foreach \gx/\gname/\a/\b/\c/\d/\cn in {0/EgoCom/83.5/81.7/86.3/90.7/GateFusion（只微调 EgoCom）, 4.2/EasyCom/91.5/89.2/89.9/94.6/MuST（6 麦，报的数）, 8.4/Ego4D/66.2/63.6/77.8/74.2/GateFusion（报的数）} {
+  \fill[cA] (\gx,0) rectangle ++(0.72,\a); \node[above,font=\tiny] at (\gx+0.36,\a) {\a};
+  \fill[cD] (\gx+0.8,0) rectangle ++(0.72,\b); \node[above,font=\tiny] at (\gx+1.16,\b) {\b};
+  \fill[cB] (\gx+1.6,0) rectangle ++(0.72,\c); \node[above,font=\tiny] at (\gx+1.96,\c) {\c};
+  \fill[cC] (\gx+2.4,0) rectangle ++(0.72,\d); \node[above,font=\tiny\bfseries] at (\gx+2.76,\d) {\d};
+  \node[below,font=\small\bfseries] at (\gx+1.56,0) {\gname};
+  \node[below=9pt,font=\tiny,text=ink2] at (\gx+1.56,0) {\cn};
+}
+\foreach \lx/\lc/\lt in {-0.3/cA/TalkNet 合训, 2.4/cD/Light-ASD 合训, 5.3/cB/最强对手或已发表最好, 9.6/cC/我们} {
+  \fill[\lc] (\lx,-33) rectangle ++(0.3,6); \node[right,font=\scriptsize,text=ink2] at (\lx+0.32,-30) {\lt};
+}
+\end{tikzpicture}
+\why{\begin{itemize}\setlength{\itemsep}{0pt}
+\item 人脸 AP，三个测试集；“合训”= 用我们的三个数据集重训。AVA 模型直接用只有 34 到 68：戴眼镜的人自己的声音把它们骗了
+\item 对手重训后仍低 3 到 8 个点：差距不在训练数据。Ego4D 上领先的两个方法把唇读模型整个微调了，我们的是固定的（正在做）
+\end{itemize}}
+\end{frame}
+
+\begin{frame}{在哪：画面里几乎不偏；画面外也能分左右}
+\centering\vspace{0.3em}
+\begin{minipage}[t]{0.47\linewidth}\centering
+{\small\textbf{画面里}（EgoCom）}\par\vspace{0.3em}\small
+\begin{tabular}{@{}lcc@{}}
+\toprule
+ & Zhao 2023 & 我们 \\ \midrule
+位置误差 & 89 像素 & \textbf{4 像素} \\
+没人说却报了 & 50\% & \textbf{5\%} \\
+有人说一个没报 & \textbf{2\%} & 13\% \\
+\bottomrule
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.5\linewidth}\centering
+{\small\textbf{分左右}}\par\vspace{0.3em}\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & \multicolumn{2}{c}{EgoCom} & \multicolumn{2}{c}{EasyCom} \\
+ & 画面里 & 画面外 & 画面里 & 画面外 \\ \midrule
+直接算 & 71\% & 60\% & 83\% & 68\% \\
+我们 & \textbf{98\%} & \textbf{95\%} & \textbf{93\%} & \textbf{80\%} \\
+\bottomrule
+\end{tabular}
+\end{minipage}
+\why{\begin{itemize}\setlength{\itemsep}{0pt}
+\item 位置取“在说的那张脸”的框，所以几乎不偏；代价是漏报从 2\% 升到 13\%
+\item EasyCom 有动作捕捉：画面里角度平均差 6.5\dg；画面外差 55\dg。画面外的人几乎都坐在身旁（60 到 90\dg），时间差图只覆盖到 65\dg；加宽到 90\dg 重训后画面外降到 44\dg，其余各项持平或略低，所以主模型没换
+\item 两只耳朵分不出前后：在画面里就在前面；画面外但角度落在视野里，就在身后
+\end{itemize}}
+\end{frame}
+
+\begin{frame}{是谁：脸和声音一起记最好，比学出来的 AVR-Net 认错少 5 到 25 个点}
+\centering\small\renewcommand{\arraystretch}{1.05}
+\begin{tabular}{@{}lccc|ccc@{}}
+\toprule
+ & \multicolumn{3}{c|}{认错率 DER ↓} & \multicolumn{3}{c}{画面外被叫对名字 ↑} \\
+记忆方式 & EgoCom & EasyCom & Ego4D & EgoCom & EasyCom & Ego4D \\ \midrule
+不记 & 52.6 & 27.3 & 57.8 & 0\% & 0\% & 5\% \\
+记最近说话的人 & 42.2 & 25.9 & 56.5 & 42\% & 24\% & 12\% \\
+只记声音（Ego4D 2022 的做法） & 38.9 & 30.6 & 54.1 & 59\% & 30\% & 24\% \\
+AVR-Net 2022（学出来的） & 42.5 & 49.4 & 60.7 & 65\% & 39\% & 27\% \\
+只记脸 & 38.3 & 24.8 & 53.7 & 57\% & 42\% & 30\% \\
+\textbf{脸 + 声音} & \textbf{37.2} & \textbf{24.6} & \textbf{53.7} & \textbf{61\%} & \textbf{44\%} & \textbf{31\%} \\ \midrule
+\muted{上限：同一个人的脸都已归好} & \muted{32.3} & \muted{24.5} & \muted{52.8} & \muted{66\%} & \muted{45\%} & \muted{35\%} \\
+\bottomrule
+\end{tabular}
+\why{\begin{itemize}\setlength{\itemsep}{0pt}
+\item 所有行用同一个感知块，只换记忆；AVR-Net 用它发布的模型和阈值。它在 EgoCom 上叫对的看着多，但把大部分画面外语音硬归给某个人：精确率 20\% 对我们 64\%
+\item Ego4D 按官方口径（自己找脸、按段平均）：我们 52.6，Intel 2022 66.6，官方基线 79.3；错误大多是“有人说话没听出来”，不是认错人
+\end{itemize}}
+\end{frame}
+
+% =============================== 五、两次失败的尝试
+\begin{frame}{两次失败的尝试：AVA（电影）和 AVTrack（第三人称影视）}
+\centering\scriptsize\renewcommand{\arraystretch}{1.08}\setlength{\tabcolsep}{3pt}
+\begin{minipage}[t]{0.4\linewidth}\centering
+{\small\textbf{AVA 官方验证集 mAP}}\par\vspace{0.2em}
+\begin{tabular}{@{}lc@{}}
+\toprule
+已发表：TalkNet / Light-ASD / LoCoNet & 92.3 / 94.1 / 95.2 \\ \midrule
+我们，AVA 上训 & 89.1 \\
+我们，加三个第一人称集合训 & 89.4 \\
+我们，再加前后 3 秒 & 91.3 \\
+\bottomrule
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.58\linewidth}\centering
+{\small\textbf{AVTrack：871 段影视、戏曲、动画}}\par\vspace{0.2em}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+ & 人脸 AP & 跟踪 HOTA \\ \midrule
+TalkNet / Light-ASD（AVA 模型） & 54.1 / 59.7 & 25.3 / 26.3 \\
+我们，EgoCom 上训的 & 37--50 & -- \\
+我们，AVA 上训的 & \textbf{65--66} & \textbf{29.7--30.1} \\
+AVTracker（原论文，三个大模型串起来） & -- & 29.1 \\
+\muted{上限：标注的说话脸 + SAM3} & & \muted{50.0} \\
+\bottomrule
+\end{tabular}
+\end{minipage}
+\why{\begin{itemize}\setlength{\itemsep}{0pt}
+\item 为什么试：想证明“一套模型在主流数据集上也能打”，并把同一套模型延伸到最新的视听跟踪基准
+\item 为什么不行：两个数据都是第三人称、单声道，没有耳麦、没有佩戴者、很少画面外的人，我们的三个卖点一个都用不上，剩下的就是逐脸对口型，而对手的视觉编码器是端到端训的。AVTrack 上 AP 和 HOTA 虽然过了对手，但脸找不到的发声者占 21\%，“先找脸再抠人”封顶 50，还要接 SAM3，不是端到端
+\item 决定：两者都不进论文；合训里加 AVA 对三个第一人称集也没帮助，一并去掉。数据和代码留着
+\end{itemize}}
+\end{frame}
+
+% =============================== 六、困难样例分析
+\begin{frame}{困难样例：优势集中在嘴看不清的时候，来自左右耳的方向线索}
+\centering\small\renewcommand{\arraystretch}{1.05}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+EgoCom 测试集，人脸 AP & TalkNet 微调 & GateFusion & \textbf{我们} & 我们，拔掉耳麦 \\ \midrule
+全部 & 83.9 & 86.3 & \textbf{90.7}\sig & 72.7 \\
+头转得最快的 10\% & 65.5 & 71.2 & \textbf{83.6}\sig & 48.6 \\
+脸没检测到或不清楚 & 63.9 & 73.3 & \textbf{86.0}\sig & 56.2 \\
+脸碰到画面边缘 & 77.0 & 81.8 & \textbf{90.0}\sig & 62.1 \\
+两张脸互相挡 & 75.4 & 78.6 & \textbf{92.0}\sig & 58.9 \\
+侧脸 & 79.5 & 82.4 & \textbf{86.5}\sig & 65.1 \\
+几个人同时说 & 87.9 & \textbf{91.2} & 90.5 & 88.2 \\ \midrule
+画面外有人说时的误报 ↓ & 31.7\% & 24.7\% & \textbf{13.6\%}\sig & 76.0\% \\
+\bottomrule
+\end{tabular}\par
+\muted{\scriptsize \sig：按 9 场对话重采样 1000 次，相对 GateFusion 的 95\% 置信区间不过 0。\par 误报：召回 90\% 时，不说话的脸被报出的比例。}
+\why{\begin{itemize}\setlength{\itemsep}{0pt}
+\item 拔掉耳麦后，这几类情况全部掉到 TalkNet 以下：优势来自方向线索，不是嘴型
+\item 几个人同时说时没有优势（下两页）
+\end{itemize}}
+\end{frame}
+
+\begin{frame}{成功的例子：嘴看不清，我们仍判对，GateFusion 判错}
+\centering\vspace{0.2em}
+\begin{minipage}[t]{0.32\linewidth}\centering
+\includegraphics[width=\linewidth]{figs/examples/win_motion_0.jpg}\par\vspace{0.2em}
+{\scriptsize 头转得快，画面糊了}\par{\scriptsize 我们 0.97，GateFusion 0.02}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.32\linewidth}\centering
+\includegraphics[width=\linewidth]{figs/examples/win_occluded_0.jpg}\par\vspace{0.2em}
+{\scriptsize 说话人几乎出了画面（右上角）}\par{\scriptsize 我们 0.98，GateFusion 0.00}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.32\linewidth}\centering
+\includegraphics[width=\linewidth]{figs/examples/win_occluded_1.jpg}\par\vspace{0.2em}
+{\scriptsize 低头，脸被画面切掉一半}\par{\scriptsize 我们 0.96，GateFusion 0.01}
+\end{minipage}\par\vspace{0.5em}
+\muted{\scriptsize 绿框：标注为在说；红框：没在说。}
+\why{\begin{itemize}\setlength{\itemsep}{0pt}
+\item 三例只看单个窗口就已判对（0.92--0.98），不是前后文的功劳
+\item 共同点：嘴型不可靠，但声音的左右方向和脸的位置对得上
+\end{itemize}}
+\end{frame}
+
+\begin{frame}{复杂情况拆开看：赢在声音来源判得清，输在两个声音同时来}
+\centering\footnotesize\renewcommand{\arraystretch}{0.95}
+\begin{tabular}{@{}l cc cc cc@{}}
+\toprule
+人脸 AP，测试集 & \multicolumn{2}{c}{EgoCom} & \multicolumn{2}{c}{EasyCom} & \multicolumn{2}{c}{Ego4D} \\
+ & TalkNet 合训 & 我们 & TalkNet 合训 & 我们 & TalkNet 合训 & 我们 \\ \midrule
+全部 & 83.5 & \textbf{90.7} & 91.5 & \textbf{94.6} & 66.2 & \textbf{74.2} \\
+没人说话时的脸（只看误报） & 87.4 & \textbf{93.3} & 96.3 & \textbf{97.9} & 80.5 & \textbf{90.3} \\
+只有佩戴者或画面外的人在说 & 95.5 & \textbf{97.1} & 96.9 & \textbf{98.5} & 81.9 & \textbf{86.2} \\
+佩戴者同时在说 & — & — & 75.4 & \textbf{81.4} & 39.4 & \textbf{58.8} \\
+画面外有人同时在说 & — & — & \textbf{76.6} & 73.8 & \textbf{53.7} & 35.8 \\
+几个人同时说 & 86.8 & \textbf{92.6} & \textbf{92.8} & 90.8 & 81.7 & \textbf{84.6} \\
+画面里有两张脸 & 79.0 & \textbf{87.8} & 92.4 & \textbf{95.3} & 60.4 & \textbf{64.6} \\
+脸不到画面高的 8\% & — & — & 74.0 & \textbf{78.1} & 46.4 & \textbf{53.7} \\
+检测不到关键点（背对、侧脸、模糊） & & & & & 18.4 & \textbf{41.5} \\
+\bottomrule
+\end{tabular}\par
+\muted{\scriptsize 同一批有标注的脸，按窗口里的情况分组。“—”：正例不到 150 个，数字不稳。换成只用 EgoCom 微调的 TalkNet、GateFusion 结论相同。}
+\why{\begin{itemize}\setlength{\itemsep}{0pt}
+\item 赢的几行都是“有声音，但不是画面里这张嘴发的”：我们有佩戴者和画面外两个专门的出口，声音有地方去；对手只能把声音往脸上贴
+\item 输的两行都是“两个声音同时来”：对手逐张脸对口型，我们的语音和时间差线索整个窗口共用，分不开两个声音。画面外有人说的 AP 也随之掉一半（EasyCom 90 → 46，Ego4D 69 → 24）；方向误差翻倍（6\dg → 13\dg）
+\item 短插话：所有方法都差，我们差得少（0.6--2 秒的话报出 67\% 对 39\%）；重打分对最短的话没帮助
+\end{itemize}}
+\end{frame}
+
+% =============================== 七、下一步
+\begin{frame}{下一步：消融和微调}
+\small\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.2\linewidth}>{\raggedright\arraybackslash}p{0.52\linewidth}>{\raggedright\arraybackslash}p{0.22\linewidth}@{}}
+\toprule
+\textbf{要做} & \textbf{怎么做} & \textbf{时间} \\ \midrule
+消融：每个输入各起多大作用 & 去掉声音内容 / 去掉时间差 / 去掉嘴，各训一次，配置和主模型一样，每次 8 小时 & 本周，两张卡并行 \\
+微调唇读模型 & 两步：先只调唇读那一支（目标“这张脸说没说”，3.5 小时），再用它重算特征、重训主模型（12 小时）。已在跑 & 明早出 \\
+微调唇读模型（一起调） & 从主模型出发，唇读那一支放开，整个系统一起调；约 12 小时 & 两步法有用再做 \\
+同时说话时的短板 & 给每张脸单独算一份“口型对声音”的匹配，不再整窗共用 & 待定 \\
+论文 & Interspeech 2027，2 月 9 日截稿；12 月中定方法，1 月补实验 & \\
+\bottomrule
+\end{tabular}
+\why{\muted{本周试过、没换掉主模型的：训练时随机拔耳麦（拔耳麦 72.7 → 77.3，其余低 1 个点）；时间差图加宽（画面外 55\dg → 44\dg，其余持平或略低）；Ego4D 损失加权（74.2 → 68.7）；嘴裁得更准（同一批脸 74.4 对 73.6，不是裁剪的问题）。判断标准固定：Ego4D 能涨多少，EgoCom 90.7、EasyCom 94.6 不能掉。}}
+\end{frame}
+
+% =============================== 八、扩展
+\begin{frame}{最值得做的两个扩展}
+\vspace{0.3em}\small\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.18\linewidth}>{\raggedright\arraybackslash}p{0.4\linewidth}>{\raggedright\arraybackslash}p{0.36\linewidth}@{}}
+\toprule
+ & \textbf{做什么} & \textbf{为什么值} \\ \midrule
+谁说了什么 & Whisper 已经在输入里，接上转写，按“谁在说、是谁”把文字分到每个人名下，画面外的人也有一份 & 三个问题的直接产物：戴眼镜的会议记录。只加一个转写头，现有数据就能评（EgoCom 有逐句转写） \\
+跨场合的记忆 & 记忆块里每人的脸和声音存到下一次，再见面直接认出“昨天见过的人”；把这份记忆开放给别的系统 & 记忆块现在只活一场对话；存下来就从“一场对话里是谁”变成“这个人是谁”，和外部系统对接 \\
+\bottomrule
+\end{tabular}
+\why{\muted{其它可选但先不做：谁在跟我说话（加一个输出）、分前后（头部转动或 6 麦眼镜）、多副眼镜互相当标签、流式部署。}}
+\end{frame}
+
+\end{document}

@@ -1,0 +1,26 @@
+{
+ "easycom9": {
+  "views": 5,
+  "DER": 0.3195,
+  "miss": 0.1761,
+  "fa": 0.054,
+  "conf": 0.0894,
+  "off_recall": 0.5216
+ },
+ "egocom": {
+  "views": 26,
+  "DER": 0.6833,
+  "miss": 0.0294,
+  "fa": 0.5655,
+  "conf": 0.0885,
+  "off_recall": 0.7619
+ },
+ "ego4d": {
+  "clips": 50,
+  "DER_mean": 0.4806,
+  "DER_pooled": 0.4719,
+  "miss": 0.2943,
+  "fa": 0.0605,
+  "conf": 0.1171
+ }
+}

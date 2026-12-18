@@ -1,0 +1,22 @@
+11-22_01:37 waiting for download
+11-22_02:41 download: 11-22 02:41:15 DONE parts=59/59 spot_ok=59 unverified=[] extract={'egocom_audio_only': 'ok files=176', 'egocom720p': 'ok files=175'} repo=ok fails=[]
+11-22_02:41 batch start
+11-22_02:41 batch end: BATCH_DONE ok=0 fail=['day_3__con_2', 'day_3__con_4', 'day_3__con_3', 'day_6__con_1', 'day_4__con_5', 'day_5__con_5', 'day_6__con_5', 'day_4__con_1', 'day_6__con_6', 'day_4__con_3', 'day_6__con_2', 'day_2__con_4', 'day_2__con_5', 'day_2__con_6', 'day_3__con_5', 'day_6__con_3', 'day_4__con_6', 'day_5__con_7', 'day_3__con_1', 'day_5__con_3', 'day_5__con_4', 'day_4__con_4', 'day_5__con_6', 'day_4__con_2', 'day_5__con_8', 'day_3__con_6', 'day_6__con_4', 'day_5__con_1', 'day_2__con_7', 'day_5__con_2', 'day_1__con_4__part2', 'day_2__con_3', 'day_1__con_4__part3', 'day_2__con_1__part2', 'day_2__con_1__part3', 'day_2__con_1__part4', 'day_1__con_3__part3', 'day_1__con_3__part2', 'day_1__con_1__part3', 'day_1__con_2__part4', 'day_1__con_1__part2', 'day_1__con_2__part2', 'day_1__con_2__part3', 'day_1__con_1__part4', 'day_1__con_4__part1', 'day_1__con_1__part1', 'day_1__con_3__part1', 'day_1__con_2__part1', 'day_2__con_1__part5', 'day_1__con_4__part4', 'day_2__con_1__part1', 'day_1__con_5__part2', 'day_1__con_5__part3', 'day_1__con_5__part4', 'day_2__con_2__part2', 'day_1__con_5__part1', 'day_2__con_2__part3', 'day_2__con_2__part1', 'day_2__con_2__part4', 'day_1__con_3__part4', 'day_1__con_1__part5', 'day_1__con_2__part5', 'day_1__con_5__part5'] copied=0 copy_fail=[] prep_fail=[] minutes=0
+11-22_02:58 audio wavs were nested one folder deeper (egocom_audio_only/egocom_audio_only) -> moved up; batch restart
+11-22_06:04 batch end: BATCH_DONE ok=63 fail=[] copied=63 copy_fail=[] prep_fail=[] minutes=186
+11-22_06:59 audio_swap.json written (9 convs); old labels -> labels_out/_audio_swapped_v1; relabel start
+11-22_07:18 fix9 batch end: BATCH_DONE ok=9 fail=[] copied=9 copy_fail=[] prep_fail=[] minutes=19
+11-22_07:19 FIX9_END
+11-22_16:59 dfeat_pre complete -> start B (npu:1) and D (npu:3)
+11-22_17:03 B restarted on npu:1 after Conv2D exec error at step 0 (card shared with feature extraction)
+11-22_17:23 dfeat_rand complete -> start C (npu:2)
+11-23_04:39 B_dolphin per-sample done
+11-23_06:36 D_dolphin_sep per-sample done
+11-23_08:23 B C D finished
+11-23_08:29 C_dolphin_rand per-sample done
+11-23_08:29 FINAL_READY
+11-23_14:27 start E (npu:0) F (npu:1) B re-eval (npu:2)
+11-23_15:01 resume E (npu:0) F (npu:1) with 36 workers
+11-23_17:06 start E_l01 (npu:3) F_l01 (npu:4), lam 0.1
+11-23_21:47 E F finished
+11-23_23:55 E_l01 F_l01 finished

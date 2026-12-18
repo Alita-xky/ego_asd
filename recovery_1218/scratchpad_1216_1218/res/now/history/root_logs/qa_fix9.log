@@ -1,0 +1,6 @@
+convs 63  face_hours 33.5  diag_mean median 0.73 (min 0.612)  unknown_frac median 0.006 max 0.233  flags 5
+day_1__con_4__part1: person 3 lip-sync own 0.526 <= other 0.639 (identity or sync worth a look)
+day_1__con_5__part5: unknown faces 2.7 s = 23% of face time
+day_3__con_2: person 3 lip-sync own 0.617 <= other 0.62 (identity or sync worth a look)
+day_4__con_5: unknown faces 122.3 s = 12% of face time
+day_5__con_5: person 2 lip-sync own 0.466 <= other 0.675 (identity or sync worth a look)

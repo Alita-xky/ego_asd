@@ -1,0 +1,15 @@
+IDENT Vl_0.3 egocom {"DER": 0.2674, "miss": 0.0825, "fa": 0.1186, "conf": 0.0664, "off_recall": 0.6323, "off_recall_known": 0.6415, "off_prec": 0.6487, "off_named": 4156}
+IDENT Vl_0.3 ego4d {"DER": 0.5733, "miss": 0.3685, "fa": 0.0689, "conf": 0.1359, "off_recall": 0.2516, "off_recall_known": 0.2762, "off_prec": 0.4063, "off_named": 4258}
+IDENT Vl_0.4 egocom {"DER": 0.2671, "miss": 0.0825, "fa": 0.1186, "conf": 0.066, "off_recall": 0.619, "off_recall_known": 0.628, "off_prec": 0.6364, "off_named": 4156}
+IDENT Vl_0.4 ego4d {"DER": 0.5788, "miss": 0.3692, "fa": 0.068, "conf": 0.1416, "off_recall": 0.2654, "off_recall_known": 0.2909, "off_prec": 0.3648, "off_named": 4416}
+IDENT Vl_0.5 egocom {"DER": 0.2773, "miss": 0.0825, "fa": 0.1186, "conf": 0.0762, "off_recall": 0.5826, "off_recall_known": 0.5911, "off_prec": 0.5999, "off_named": 4156}
+IDENT Vl_0.5 ego4d {"DER": 0.5838, "miss": 0.3684, "fa": 0.0689, "conf": 0.1465, "off_recall": 0.2664, "off_recall_known": 0.286, "off_prec": 0.3129, "off_named": 4928}
+IDENT Vl_0.6 egocom {"DER": 0.3137, "miss": 0.0825, "fa": 0.1186, "conf": 0.1126, "off_recall": 0.5046, "off_recall_known": 0.512, "off_prec": 0.5205, "off_named": 4156}
+IDENT Vl_0.6 ego4d {"DER": 0.5951, "miss": 0.3688, "fa": 0.0679, "conf": 0.1584, "off_recall": 0.253, "off_recall_known": 0.2722, "off_prec": 0.2924, "off_named": 4966}
+IDENT Vl_0.7 egocom {"DER": 0.3904, "miss": 0.0825, "fa": 0.1186, "conf": 0.1893, "off_recall": 0.3572, "off_recall_known": 0.3624, "off_prec": 0.371, "off_named": 4156}
+IDENT Vl_0.7 ego4d {"DER": 0.6185, "miss": 0.3685, "fa": 0.0681, "conf": 0.1819, "off_recall": 0.2047, "off_recall_known": 0.2115, "off_prec": 0.2742, "off_named": 4993}
+IDENT Vl_0.8 egocom {"DER": 0.4267, "miss": 0.0825, "fa": 0.1186, "conf": 0.2256, "off_recall": 0.3146, "off_recall_known": 0.319, "off_prec": 0.3272, "off_named": 4157}
+IDENT Vl_0.8 ego4d {"DER": 0.639, "miss": 0.3683, "fa": 0.0682, "conf": 0.2025, "off_recall": 0.1977, "off_recall_known": 0.2041, "off_prec": 0.2666, "off_named": 4993}
+IDENT M_voice_vlink egocom {"DER": 0.3888, "miss": 0.1058, "fa": 0.161, "conf": 0.122, "off_recall": 0.5893, "off_recall_known": 0.6016, "off_prec": 0.6137, "off_named": 16080}
+IDENT M_voice_vlink easycom9 {"DER": 0.3056, "miss": 0.1621, "fa": 0.0573, "conf": 0.0862, "off_recall": 0.2996, "off_recall_known": 0.3036, "off_prec": 0.3968, "off_named": 824}
+IDENT M_voice_vlink ego4d {"DER": 0.541, "miss": 0.3136, "fa": 0.0925, "conf": 0.1349, "off_recall": 0.2384, "off_recall_known": 0.2504, "off_prec": 0.1641, "off_named": 20877}

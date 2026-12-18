@@ -1,0 +1,69 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+{"train_targets": {"egocom": 1007337, "easycom9": 233458, "ego4d": 1151102}, "val_targets": {"egocom": 88365, "ego4d": 118734}, "index_seconds": 2}
+ep 0 step 0/2343 loss 0.6278 3s
+ep 0 step 500/2343 loss 0.2107 26s
+ep 0 step 1000/2343 loss 0.1963 47s
+ep 0 step 1500/2343 loss 0.1902 70s
+ep 0 step 2000/2343 loss 0.1867 91s
+[W1203 05:17:01.050604189 compiler_depend.ts:250] Warning: CAUTION: The operator 'aten::_transformer_encoder_layer_fwd' is not currently supported on the NPU backend and will fall back to run on the CPU. This may have performance implications. (function npu_cpu_fallback)
+EPOCH {"epoch": 0, "train_loss": 0.18497, "loss": 0.20829499999999998, "val": {"egocom": {"face_AP": 0.9489, "wearer_AP": 0.9495, "off_AP": 0.87, "bce": 0.11599}, "ego4d": {"face_AP": 0.6958, "wearer_AP": 0.9413, "off_AP": 0.6722, "bce": 0.3006}}, "minutes": 6.5}
+ep 1 step 0/2343 loss 0.1605 1s
+ep 1 step 500/2343 loss 0.1728 24s
+ep 1 step 1000/2343 loss 0.1719 47s
+ep 1 step 1500/2343 loss 0.1718 69s
+ep 1 step 2000/2343 loss 0.1712 90s
+EPOCH {"epoch": 1, "train_loss": 0.17059, "loss": 0.204135, "val": {"egocom": {"face_AP": 0.9497, "wearer_AP": 0.9506, "off_AP": 0.8758, "bce": 0.11867}, "ego4d": {"face_AP": 0.7027, "wearer_AP": 0.945, "off_AP": 0.6967, "bce": 0.2896}}, "minutes": 6.4}
+ep 2 step 0/2343 loss 0.1670 1s
+ep 2 step 500/2343 loss 0.1687 24s
+ep 2 step 1000/2343 loss 0.1686 48s
+ep 2 step 1500/2343 loss 0.1682 71s
+ep 2 step 2000/2343 loss 0.1673 93s
+EPOCH {"epoch": 2, "train_loss": 0.16727, "loss": 0.20375000000000001, "val": {"egocom": {"face_AP": 0.9485, "wearer_AP": 0.9509, "off_AP": 0.8759, "bce": 0.11408}, "ego4d": {"face_AP": 0.7018, "wearer_AP": 0.9457, "off_AP": 0.6837, "bce": 0.29342}}, "minutes": 6.5}
+ep 3 step 0/2343 loss 0.1740 1s
+ep 3 step 500/2343 loss 0.1643 25s
+ep 3 step 1000/2343 loss 0.1646 48s
+ep 3 step 1500/2343 loss 0.1642 71s
+ep 3 step 2000/2343 loss 0.1637 93s
+EPOCH {"epoch": 3, "train_loss": 0.16356, "loss": 0.20316, "val": {"egocom": {"face_AP": 0.9489, "wearer_AP": 0.9505, "off_AP": 0.881, "bce": 0.11265}, "ego4d": {"face_AP": 0.7049, "wearer_AP": 0.945, "off_AP": 0.6858, "bce": 0.29367}}, "minutes": 7.3}
+ep 4 step 0/2343 loss 0.1343 1s
+ep 4 step 500/2343 loss 0.1601 26s
+ep 4 step 1000/2343 loss 0.1611 49s
+ep 4 step 1500/2343 loss 0.1606 73s
+ep 4 step 2000/2343 loss 0.1604 97s
+EPOCH {"epoch": 4, "train_loss": 0.16016, "loss": 0.206545, "val": {"egocom": {"face_AP": 0.948, "wearer_AP": 0.9509, "off_AP": 0.8805, "bce": 0.11318}, "ego4d": {"face_AP": 0.7024, "wearer_AP": 0.9446, "off_AP": 0.6711, "bce": 0.29991}}, "minutes": 7.4}
+ep 5 step 0/2343 loss 0.1567 2s
+ep 5 step 500/2343 loss 0.1587 25s
+ep 5 step 1000/2343 loss 0.1586 48s
+ep 5 step 1500/2343 loss 0.1587 73s
+ep 5 step 2000/2343 loss 0.1585 97s
+EPOCH {"epoch": 5, "train_loss": 0.1585, "loss": 0.20047, "val": {"egocom": {"face_AP": 0.9485, "wearer_AP": 0.9517, "off_AP": 0.88, "bce": 0.11225}, "ego4d": {"face_AP": 0.7044, "wearer_AP": 0.9463, "off_AP": 0.6896, "bce": 0.28869}}, "minutes": 7.4}
+ep 6 step 0/2343 loss 0.1499 1s
+ep 6 step 500/2343 loss 0.1560 29s
+ep 6 step 1000/2343 loss 0.1561 53s
+ep 6 step 1500/2343 loss 0.1560 77s
+ep 6 step 2000/2343 loss 0.1555 101s
+EPOCH {"epoch": 6, "train_loss": 0.15561, "loss": 0.20423000000000002, "val": {"egocom": {"face_AP": 0.9475, "wearer_AP": 0.951, "off_AP": 0.8765, "bce": 0.1121}, "ego4d": {"face_AP": 0.7038, "wearer_AP": 0.9458, "off_AP": 0.6842, "bce": 0.29636}}, "minutes": 7.5}
+ep 7 step 0/2343 loss 0.1519 1s
+ep 7 step 500/2343 loss 0.1539 25s
+ep 7 step 1000/2343 loss 0.1534 49s
+ep 7 step 1500/2343 loss 0.1530 73s
+ep 7 step 2000/2343 loss 0.1537 97s
+EPOCH {"epoch": 7, "train_loss": 0.15355, "loss": 0.20899, "val": {"egocom": {"face_AP": 0.9491, "wearer_AP": 0.9521, "off_AP": 0.8817, "bce": 0.11245}, "ego4d": {"face_AP": 0.6984, "wearer_AP": 0.9447, "off_AP": 0.6875, "bce": 0.30553}}, "minutes": 7.4}
+ep 8 step 0/2343 loss 0.1844 2s
+ep 8 step 500/2343 loss 0.1516 27s
+ep 8 step 1000/2343 loss 0.1515 51s
+ep 8 step 1500/2343 loss 0.1514 74s
+ep 8 step 2000/2343 loss 0.1515 98s
+EPOCH {"epoch": 8, "train_loss": 0.15122, "loss": 0.21067, "val": {"egocom": {"face_AP": 0.9489, "wearer_AP": 0.9515, "off_AP": 0.8802, "bce": 0.11167}, "ego4d": {"face_AP": 0.7054, "wearer_AP": 0.9427, "off_AP": 0.6797, "bce": 0.30967}}, "minutes": 7.4}
+EARLY_STOP 8
+Warning: The current version of the file storing weights is old, and it is relanded due to internal bug of torch and compatibility issue. We will deprecate the loading support for this type of file in the future, please use newer torch to re-store the weight file.
+TEST egocom {"face_AP": 0.9066, "wearer_AP": 0.9112, "off_AP": 0.8631, "bce": 0.16718, "trained_on": true, "face_AP_stage1": 0.8974, "targets": 89648, "wearer_AP_stage1": 0.9076, "off_AP_stage1": 0.8579, "windows": 104783}
+TEST easycom9 {"face_AP": 0.945, "wearer_AP": 0.9664, "off_AP": 0.7317, "bce": 0.13812, "trained_on": true, "face_AP_stage1": 0.9287, "targets": 47518, "wearer_AP_stage1": 0.962, "off_AP_stage1": 0.6681, "windows": 23025}
+TEST ego4d {"face_AP": 0.6873, "wearer_AP": 0.9172, "off_AP": 0.3046, "bce": 0.2599, "trained_on": true, "face_AP_stage1": 0.7003, "targets": 394126, "wearer_AP_stage1": 0.916, "off_AP_stage1": 0.3414, "windows": 296125}

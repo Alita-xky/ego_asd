@@ -1,0 +1,17 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+W3_ava_s1      AP_all 0.647  AP_k8 0.652  unscored 26516
+W3_ava_s2      AP_all 0.650  AP_k8 0.655  unscored 26516
+G3_ava_s1      AP_all 0.645  AP_k8 0.650  unscored 26516
+G3_ava_s2      AP_all 0.656  AP_k8 0.661  unscored 26516
+W3_s1_nogcc    AP_all 0.331  AP_k8 0.332  unscored 26516
+G3_nogcc       AP_all 0.430  AP_k8 0.432  unscored 26516
+talknet_ava    AP_all 0.476  AP_k8 0.541  unscored 0
+lightasd_ava   AP_all 0.545  AP_k8 0.597  unscored 0
+faces 118238 pos 28964 (chance 0.245) k8 91722 pos 28586 (chance 0.312)

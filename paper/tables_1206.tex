@@ -1,0 +1,58 @@
+% Results tables, 2026-12-06. Source numbers: summary_1206.json + map_1206.json (server ident/v1206/).
+% HOTA = Angle-HOTA@20deg; DER = window DER (0.2 s) on EasyCom / EgoCom, official-style per-clip DER on Ego4D; mAP = visible ASD.
+% 12-16: AVTracker EgoCom / Ego4D filled in (ec/trackeval/v1206_AVTracker_egocom.json, ident/v1206_ego4d/AVTracker_ego4d_pred.der.json).
+% Still single seed and without the audio-only rows; 3-seed means and DiariZen / pyannote are in docs/项目总览.md section 3.
+% Requires \usepackage{booktabs,multirow}
+
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{l cccc ccc cc}
+\toprule
+ & \multicolumn{4}{c}{EasyCom} & \multicolumn{3}{c}{EgoCom} & \multicolumn{2}{c}{Ego4D} \\
+\cmidrule(lr){2-5} \cmidrule(lr){6-8} \cmidrule(lr){9-10}
+Method & HOTA$\uparrow$ & HOTA$_\text{off}\uparrow$ & DER$\downarrow$ & mAP$\uparrow$ & HOTA$\uparrow$ & DER$\downarrow$ & mAP$\uparrow$ & DER$\downarrow$ & mAP$\uparrow$ \\
+\midrule
+TalkNet (AVA)            & 0.0  & 0.0  & 100.0 & 30.3 & 1.2  & 99.8 & 33.7 & 99.8 & 41.1 \\
+Light-ASD (AVA)          & 0.0  & 0.0  & 100.0 & 30.0 & 9.8  & 97.7 & 42.1 & 98.8 & 45.2 \\
+LoCoNet (AVA)            & 38.6 & 0.0  & 73.7  & 75.6 & 44.2 & 82.0 & 68.2 & 88.9 & 51.3 \\
+Light-ASD (ft)           & 57.5 & 0.0  & 61.1  & 89.2 & 58.8 & 80.2 & 81.4 & 91.5 & 63.5 \\
+TalkNet (ft)             & 64.4 & 0.0  & 55.8  & 91.6 & 60.6 & 79.0 & 83.3 & 91.4 & 66.2 \\
+TalkNet (ft) + wearer    & 64.4 & 0.0  & 32.4  & 91.6 & 60.6 & 53.6 & 83.3 & 68.3 & 66.2 \\
+AVTracker                & 21.8 & 6.6  & --    & --   & 20.6 & --   & --   & 118.3 & --   \\
+\midrule
+Ours                     & \textbf{74.4} & \textbf{43.9} & \textbf{23.0} & \textbf{94.8} & \textbf{65.8} & \textbf{36.4} & \textbf{90.2} & \textbf{59.9} & \textbf{69.9} \\
+\bottomrule
+\end{tabular}
+\caption{Comparison on three egocentric conversation datasets. HOTA: Angle-HOTA at $20^\circ$ over all sounding people
+(HOTA$_\text{off}$: off-screen people only; EgoCom has no off-screen angle annotation, so off-screen windows are not scored).
+DER: diarization error rate including the camera wearer (0.2\,s windows on EasyCom/EgoCom; per-clip DER on Ego4D, as in the
+Ego4D audio-visual baseline). mAP: visible active speaker detection. ``+ wearer'': the ASD model's visible speakers plus our
+wearer-speech head. ASD baselines use our face linking for identities. Single run per entry.}
+\label{tab:main}
+\end{table*}
+
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{l ccc cc c}
+\toprule
+ & \multicolumn{3}{c}{EasyCom} & \multicolumn{2}{c}{EgoCom} & Ego4D \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-6} \cmidrule(lr){7-7}
+ & HOTA & HOTA$_\text{off}$ & DER & HOTA & DER & DER \\
+\midrule
+Ours (full)                  & 74.4 & 43.9 & 23.0 & 65.8 & 36.4 & 59.9 \\
+w/o temporal context (S2)    & 72.2 & 37.8 & 24.7 & 63.1 & 38.7 & 62.7 \\
+w/o face linking             & 30.4 & 9.0  & 64.7 & 19.0 & 75.2 & 68.3 \\
+w/o voice memory$^\dagger$   & 74.4 & 35.6 & 24.2 & 66.1 & 40.5 & 60.4 \\
+w/o position memory$^\ddagger$ & 72.5 & 20.3 & -- & -- & -- & -- \\
+w/o head-turn compensation$^\ddagger$ & 72.3 & 18.1 & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\caption{Ablations, one component removed at a time. $^\dagger$The off-screen speaker is the person who spoke on screen
+most recently and left. $^\ddagger$Only changes off-screen directions: measurable on EasyCom only (DER does not use
+directions; EgoCom has no off-screen angles). w/o position memory takes the direction from the audio grid peak.}
+\label{tab:ablation}
+\end{table}

@@ -1,0 +1,220 @@
+{
+ "src": "egocom",
+ "args": {
+  "srcs": "egocom,easycom9,ego4d",
+  "s1": "/home/ma-user/modelarts/user-job-dir/ego_asd/s1x/P1_s1",
+  "s2": "/home/ma-user/modelarts/user-job-dir/ego_asd/temporal/P1_ctx",
+  "win": "/home/ma-user/modelarts/user-job-dir/ego_asd/temporal/P1_ctx",
+  "proj": "",
+  "t": 0.5,
+  "thr": 0.14,
+  "device": "npu:0",
+  "out": "/home/ma-user/modelarts/user-job-dir/ego_asd/ident/runs_P1",
+  "limit": 0
+ },
+ "counts": {
+  "gt": 67872,
+  "miss": 7425,
+  "fa": 15041,
+  "conf": 6399,
+  "off_gt": 17102,
+  "off_hit": 11179,
+  "off_known": 16638,
+  "off_known_hit": 10983,
+  "off_named": 40148,
+  "off_named_ok": 8024,
+  "windows": 104783
+ },
+ "views": {
+  "0": {
+   "chunks": 456,
+   "faces": 92,
+   "clusters": 12,
+   "crops_missing": 0,
+   "sec": 82
+  },
+  "1": {
+   "chunks": 490,
+   "faces": 330,
+   "clusters": 9,
+   "crops_missing": 0,
+   "sec": 68
+  },
+  "2": {
+   "chunks": 478,
+   "faces": 247,
+   "clusters": 9,
+   "crops_missing": 0,
+   "sec": 67
+  },
+  "3": {
+   "chunks": 460,
+   "faces": 143,
+   "clusters": 12,
+   "crops_missing": 0,
+   "sec": 63
+  },
+  "4": {
+   "chunks": 463,
+   "faces": 302,
+   "clusters": 14,
+   "crops_missing": 0,
+   "sec": 62
+  },
+  "5": {
+   "chunks": 483,
+   "faces": 253,
+   "clusters": 15,
+   "crops_missing": 0,
+   "sec": 65
+  },
+  "6": {
+   "chunks": 424,
+   "faces": 205,
+   "clusters": 9,
+   "crops_missing": 0,
+   "sec": 57
+  },
+  "7": {
+   "chunks": 450,
+   "faces": 275,
+   "clusters": 12,
+   "crops_missing": 0,
+   "sec": 60
+  },
+  "8": {
+   "chunks": 452,
+   "faces": 279,
+   "clusters": 11,
+   "crops_missing": 0,
+   "sec": 63
+  },
+  "9": {
+   "chunks": 431,
+   "faces": 152,
+   "clusters": 13,
+   "crops_missing": 0,
+   "sec": 56
+  },
+  "10": {
+   "chunks": 435,
+   "faces": 300,
+   "clusters": 10,
+   "crops_missing": 0,
+   "sec": 58
+  },
+  "11": {
+   "chunks": 435,
+   "faces": 338,
+   "clusters": 8,
+   "crops_missing": 0,
+   "sec": 60
+  },
+  "12": {
+   "chunks": 1717,
+   "faces": 247,
+   "clusters": 56,
+   "crops_missing": 0,
+   "sec": 437
+  },
+  "13": {
+   "chunks": 1774,
+   "faces": 453,
+   "clusters": 48,
+   "crops_missing": 0,
+   "sec": 444
+  },
+  "14": {
+   "chunks": 1719,
+   "faces": 291,
+   "clusters": 48,
+   "crops_missing": 0,
+   "sec": 440
+  },
+  "15": {
+   "chunks": 3120,
+   "faces": 1434,
+   "clusters": 29,
+   "crops_missing": 0,
+   "sec": 1375
+  },
+  "16": {
+   "chunks": 3162,
+   "faces": 2273,
+   "clusters": 21,
+   "crops_missing": 0,
+   "sec": 1385
+  },
+  "17": {
+   "chunks": 1864,
+   "faces": 432,
+   "clusters": 37,
+   "crops_missing": 0,
+   "sec": 547
+  },
+  "18": {
+   "chunks": 1866,
+   "faces": 848,
+   "clusters": 36,
+   "crops_missing": 0,
+   "sec": 544
+  },
+  "19": {
+   "chunks": 1987,
+   "faces": 969,
+   "clusters": 47,
+   "crops_missing": 0,
+   "sec": 590
+  },
+  "20": {
+   "chunks": 1455,
+   "faces": 683,
+   "clusters": 21,
+   "crops_missing": 0,
+   "sec": 362
+  },
+  "21": {
+   "chunks": 1530,
+   "faces": 1034,
+   "clusters": 26,
+   "crops_missing": 0,
+   "sec": 384
+  },
+  "22": {
+   "chunks": 1459,
+   "faces": 756,
+   "clusters": 37,
+   "crops_missing": 0,
+   "sec": 359
+  },
+  "23": {
+   "chunks": 1141,
+   "faces": 416,
+   "clusters": 28,
+   "crops_missing": 0,
+   "sec": 239
+  },
+  "24": {
+   "chunks": 1168,
+   "faces": 573,
+   "clusters": 33,
+   "crops_missing": 0,
+   "sec": 240
+  },
+  "25": {
+   "chunks": 1091,
+   "faces": 777,
+   "clusters": 14,
+   "crops_missing": 0,
+   "sec": 232
+  }
+ },
+ "DER": 0.4253,
+ "miss": 0.1094,
+ "fa": 0.2216,
+ "conf": 0.0943,
+ "off_recall": 0.6537,
+ "off_recall_known": 0.6601,
+ "off_prec": 0.1999,
+ "off_named": 40148
+}

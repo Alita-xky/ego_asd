@@ -1,0 +1,137 @@
++ R=/home/ma-user/modelarts/user-job-dir/ego_asd
++ BASE=/home/ma-user/miniconda3/envs/Pytorch-2.7.1
++ AL=https://mirrors.aliyun.com/pypi/simple/
++ export HF_HOME=/home/ma-user/modelarts/user-job-dir/ego_asd/hf HF_ENDPOINT=https://hf-mirror.com
++ HF_HOME=/home/ma-user/modelarts/user-job-dir/ego_asd/hf
++ HF_ENDPOINT=https://hf-mirror.com
++ '[' -x /home/ma-user/modelarts/user-job-dir/ego_asd/venv/bin/python ']'
++ /home/ma-user/miniconda3/envs/Pytorch-2.7.1/bin/python -m venv --system-site-packages /home/ma-user/modelarts/user-job-dir/ego_asd/venv
++ . /home/ma-user/modelarts/user-job-dir/ego_asd/venv/bin/activate
+++ deactivate nondestructive
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ '[' -n /usr/bin/bash -o -n '' ']'
+++ hash -r
+++ '[' -n '' ']'
+++ unset VIRTUAL_ENV
+++ unset VIRTUAL_ENV_PROMPT
+++ '[' '!' nondestructive = nondestructive ']'
+++ VIRTUAL_ENV=/home/ma-user/modelarts/user-job-dir/ego_asd/venv
+++ export VIRTUAL_ENV
+++ _OLD_VIRTUAL_PATH=/home/ma-user/miniconda3/envs/Pytorch-2.7.1/bin:/home/ma-user/miniconda3/condabin:/usr/local/Ascend/nnal/atb/latest/atb/cxx_abi_0/bin:/usr/local/Ascend/ascend-toolkit/latest/bin:/usr/local/Ascend/ascend-toolkit/latest/compiler/ccec_compiler/bin:/usr/local/Ascend/ascend-toolkit/latest/tools/ccec_compiler/bin:/usr/local/python3.11.13/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ PATH=/home/ma-user/modelarts/user-job-dir/ego_asd/venv/bin:/home/ma-user/miniconda3/envs/Pytorch-2.7.1/bin:/home/ma-user/miniconda3/condabin:/usr/local/Ascend/nnal/atb/latest/atb/cxx_abi_0/bin:/usr/local/Ascend/ascend-toolkit/latest/bin:/usr/local/Ascend/ascend-toolkit/latest/compiler/ccec_compiler/bin:/usr/local/Ascend/ascend-toolkit/latest/tools/ccec_compiler/bin:/usr/local/python3.11.13/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ export PATH
+++ '[' -n '' ']'
+++ '[' -z '' ']'
+++ _OLD_VIRTUAL_PS1=
+++ PS1='(venv) '
+++ export PS1
+++ VIRTUAL_ENV_PROMPT='(venv) '
+++ export VIRTUAL_ENV_PROMPT
+++ '[' -n /usr/bin/bash -o -n '' ']'
+++ hash -r
++ /home/ma-user/miniconda3/envs/Pytorch-2.7.1/bin/pip freeze
++ grep -v ' @ '
++ grep -viE '^(transformers|tokenizers|huggingface.hub|safetensors)='
++ pip install -q --timeout 20 --retries 20 -i https://mirrors.aliyun.com/pypi/simple/ -c /home/ma-user/modelarts/user-job-dir/ego_asd/base_constraints.txt onnx onnx2torch opencv-python-headless soundfile scipy python_speech_features scikit-learn pandas tqdm transformers==4.46.3 einops beartype vector_quantize_pytorch taylor_series_linear_attention huggingface_hub safetensors
+WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/te-0.4.0.dist-info due to invalid metadata entry 'name'
+WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/hccl-0.1.0.dist-info due to invalid metadata entry 'name'
+WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/te-0.4.0.dist-info due to invalid metadata entry 'name'
+WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/hccl-0.1.0.dist-info due to invalid metadata entry 'name'
+WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/te-0.4.0.dist-info due to invalid metadata entry 'name'
+WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/hccl-0.1.0.dist-info due to invalid metadata entry 'name'
+    WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/te-0.4.0.dist-info due to invalid metadata entry 'name'
+    WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/hccl-0.1.0.dist-info due to invalid metadata entry 'name'
+    WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/te-0.4.0.dist-info due to invalid metadata entry 'name'
+    WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/hccl-0.1.0.dist-info due to invalid metadata entry 'name'
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+vllm 0.11.0+empty requires tokenizers>=0.21.1, but you have tokenizers 0.20.3 which is incompatible.
+vllm 0.11.0+empty requires transformers>=4.55.2, but you have transformers 4.46.3 which is incompatible.
+WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/te-0.4.0.dist-info due to invalid metadata entry 'name'
+WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/hccl-0.1.0.dist-info due to invalid metadata entry 'name'
+WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/te-0.4.0.dist-info due to invalid metadata entry 'name'
+WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/hccl-0.1.0.dist-info due to invalid metadata entry 'name'
+WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/te-0.4.0.dist-info due to invalid metadata entry 'name'
+WARNING: Skipping /usr/local/Ascend/ascend-toolkit/latest/python/site-packages/hccl-0.1.0.dist-info due to invalid metadata entry 'name'
+
+[notice] A new release of pip is available: 23.2.1 -> 26.3
+[notice] To update, run: pip install --upgrade pip
++ mkdir -p /home/ma-user/modelarts/user-job-dir/ego_asd/models /home/ma-user/modelarts/user-job-dir/ego_asd/third_party
++ cd /home/ma-user/modelarts/user-job-dir/ego_asd/models
++ '[' -s w600k_r50.onnx ']'
++ fetch https://cdn.gh-proxy.com/https://github.com/deepinsight/insightface/releases/download/v0.7/buffalo_l.zip buffalo_l.zip
+++ seq 1 20
++ for i in $(seq 1 20)
++ curl -sL -C - --speed-limit 50000 --speed-time 20 -m 1200 -o buffalo_l.zip https://cdn.gh-proxy.com/https://github.com/deepinsight/insightface/releases/download/v0.7/buffalo_l.zip
++ '[' -s buffalo_l.zip ']'
++ return 0
++ python -c 'import zipfile;z=zipfile.ZipFile('\''buffalo_l.zip'\'');[open(n.split('\''/'\'')[-1],'\''wb'\'').write(z.read(n)) for n in z.namelist() if n.endswith(('\''det_10g.onnx'\'','\''w600k_r50.onnx'\''))]'
+++ stat -c %s det_10g.onnx
++ '[' 16923827 -eq 16923827 ']'
+++ stat -c %s w600k_r50.onnx
++ '[' 174383860 -eq 174383860 ']'
++ echo MODELS_OK
+MODELS_OK
++ ls -d 'Light-ASD*'
++ fetch https://cdn.gh-proxy.com/https://github.com/Junhua-Liao/Light-ASD/archive/refs/heads/main.tar.gz lightasd.tgz
+++ seq 1 20
++ for i in $(seq 1 20)
++ curl -sL -C - --speed-limit 50000 --speed-time 20 -m 1200 -o lightasd.tgz https://cdn.gh-proxy.com/https://github.com/Junhua-Liao/Light-ASD/archive/refs/heads/main.tar.gz
++ '[' -s lightasd.tgz ']'
++ return 0
++ tar xzf lightasd.tgz
++ ls Light-ASD-main/weight
+finetuning_TalkSet.model
+pretrain_AVA_CVPR.model
++ cd /home/ma-user/modelarts/user-job-dir/ego_asd/third_party
++ for r in zhao:KawhiZhao/Egocentric-Audio-Visual-Speaker-Localization dolphin:JusperLee/Dolphin
++ d=zhao
++ u=KawhiZhao/Egocentric-Audio-Visual-Speaker-Localization
++ '[' -d zhao/.ok ']'
++ fetch https://cdn.gh-proxy.com/https://github.com/KawhiZhao/Egocentric-Audio-Visual-Speaker-Localization/archive/refs/heads/main.tar.gz zhao.tgz
+++ seq 1 20
++ for i in $(seq 1 20)
++ curl -sL -C - --speed-limit 50000 --speed-time 20 -m 1200 -o zhao.tgz https://cdn.gh-proxy.com/https://github.com/KawhiZhao/Egocentric-Audio-Visual-Speaker-Localization/archive/refs/heads/main.tar.gz
++ '[' -s zhao.tgz ']'
++ return 0
++ mkdir -p zhao
++ tar xzf zhao.tgz -C zhao --strip-components=1
++ mkdir -p zhao/.ok
++ for r in zhao:KawhiZhao/Egocentric-Audio-Visual-Speaker-Localization dolphin:JusperLee/Dolphin
++ d=dolphin
++ u=JusperLee/Dolphin
++ '[' -d dolphin/.ok ']'
++ fetch https://cdn.gh-proxy.com/https://github.com/JusperLee/Dolphin/archive/refs/heads/main.tar.gz dolphin.tgz
+++ seq 1 20
++ for i in $(seq 1 20)
++ curl -sL -C - --speed-limit 50000 --speed-time 20 -m 1200 -o dolphin.tgz https://cdn.gh-proxy.com/https://github.com/JusperLee/Dolphin/archive/refs/heads/main.tar.gz
++ '[' -s dolphin.tgz ']'
++ return 0
++ mkdir -p dolphin
++ tar xzf dolphin.tgz -C dolphin --strip-components=1
+
+gzip: stdin: unexpected end of file
+tar: Unexpected EOF in archive
+tar: Unexpected EOF in archive
+tar: Error is not recoverable: exiting now
++ python -c 'from huggingface_hub import hf_hub_download as h; [print('\''HF'\'', f, h('\''JusperLee/Dolphin'\'', f)) for f in ('\''config.json'\'', '\''model.safetensors'\'')]'
+HF config.json /home/ma-user/modelarts/user-job-dir/ego_asd/hf/hub/models--JusperLee--Dolphin/snapshots/348a88fb05fc2953ee585d5ab7a7f27f1efb9c13/config.json
+HF model.safetensors /home/ma-user/modelarts/user-job-dir/ego_asd/hf/hub/models--JusperLee--Dolphin/snapshots/348a88fb05fc2953ee585d5ab7a7f27f1efb9c13/model.safetensors
++ . /usr/local/Ascend/ascend-toolkit/set_env.sh
++ python -c 'import torch, torch_npu, onnx2torch, cv2, transformers; x = torch.randn(512, 512).npu(); print('\''NPU_OK'\'', torch.__version__, torch_npu.__version__, transformers.__version__, float((x @ x).sum().cpu()))'
++ tail -2
+0it [00:00, ?it/s]0it [00:00, ?it/s]
+NPU_OK 2.7.1+cpu 2.7.1 4.46.3 -4268.748046875
++ cd /home/ma-user/modelarts/user-job-dir/ego_asd/code
++ PYTHONPATH=/home/ma-user/modelarts/user-job-dir/ego_asd/code
++ ZHAO_DIR=/home/ma-user/modelarts/user-job-dir/ego_asd/third_party/zhao
++ python -c '
+import sys; sys.path.insert(0, '\''/home/ma-user/modelarts/user-job-dir/ego_asd/third_party/dolphin'\'')
+import avsl.models as M; from look2hear.models.dolphin import Dolphin
+m = Dolphin.from_pretrained('\''JusperLee/Dolphin'\''); print('\''IMPORTS_OK dolphin params'\'', sum(p.numel() for p in m.parameters()))'
++ grep -v -i warn
++ tail -2
+IMPORTS_OK dolphin params 11102898
++ ls /home/ma-user/modelarts/user-job-dir/ego_asd/hf/hub/models--JusperLee--Dolphin/snapshots/348a88fb05fc2953ee585d5ab7a7f27f1efb9c13/model.safetensors
++ echo NPU_SETUP_DONE
+NPU_SETUP_DONE

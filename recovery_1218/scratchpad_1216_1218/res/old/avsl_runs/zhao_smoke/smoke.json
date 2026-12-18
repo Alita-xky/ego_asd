@@ -1,0 +1,25 @@
+{
+ "sec_per_step_compute": 0.063,
+ "sec_per_step_data": 0.029,
+ "steps_per_epoch": 8512,
+ "est_min_per_epoch": 9.0,
+ "peak_mem_GB": 2.29,
+ "eval_smoke": {
+  "loss": 0.4211108565330505,
+  "samples": 640,
+  "E1_mean": 59.64249180454864,
+  "E1_std": 6.60675460700974,
+  "E2_mean": 8.096226381355208,
+  "E2_std": 3.857173194000318,
+  "scored_samples": 75,
+  "invalid": 0,
+  "true_speakers": 75,
+  "samples_with_speaker": 75,
+  "invalid_rate": 0.0,
+  "false_alarm_rate": 1.0,
+  "samples_without_speaker": 565,
+  "face_AP": 0.246333831539309,
+  "E1_px": 450.63216030103416,
+  "E2_px": 61.1714882146838
+ }
+}

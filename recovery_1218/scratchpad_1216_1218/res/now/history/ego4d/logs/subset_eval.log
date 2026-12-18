@@ -1,0 +1,14 @@
+J4E9_W3_s1     kps    rows  443867 pos  22.0% tracks  1437 mAP 68.7
+J4E9_W3_s1     nokps  rows   28469 pos   9.6% tracks   987 mAP 45.4
+J4E9_W3_s2     kps    rows  443867 pos  22.0% tracks  1437 mAP 70.92
+J4E9_W3_s2     nokps  rows   28469 pos   9.6% tracks   987 mAP 38.96
+J4_W3_s1       kps    rows  443867 pos  22.0% tracks  1437 mAP 68.73
+J4_W3_s1       nokps  rows   28469 pos   9.6% tracks   987 mAP 41.73
+J4_W3_s2       kps    rows  443867 pos  22.0% tracks  1437 mAP 70.72
+J4_W3_s2       nokps  rows   28469 pos   9.6% tracks   987 mAP 42.61
+J_W3_s1        kps    rows  443867 pos  22.0% tracks  1437 mAP 48.25
+J_W3_s1        nokps  rows   28469 pos   9.6% tracks   987 mAP 21.17
+lightasd_ava   kps    rows  443867 pos  22.0% tracks  1437 mAP 46.12
+lightasd_ava   nokps  rows   28469 pos   9.6% tracks   987 mAP 16.09
+talknet_ava    kps    rows  443867 pos  22.0% tracks  1437 mAP 42.28
+talknet_ava    nokps  rows   28469 pos   9.6% tracks   987 mAP 14.15

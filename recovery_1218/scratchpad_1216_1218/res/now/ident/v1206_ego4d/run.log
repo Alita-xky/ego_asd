@@ -1,0 +1,41 @@
+ASD_TO_S1 talknet_ava missing views: 0
+ASD_TO_S1 lightasd_ava missing views: 0
+ASD_TO_S1 loconet_ava missing views: 0
+ASD_TO_S1 talknet_ft_joint missing views: 0
+ASD_TO_S1 lightasd_ft_joint missing views: 0
+IDENT FULL ego4d {"DER": 0.541, "miss": 0.3455, "fa": 0.0641, "conf": 0.1314, "off_recall": 0.2598, "off_recall_known": 0.2799, "off_prec": 0.2706, "off_named": 15738}
+EGO4D_DER {"clips": 50, "DER_mean": 0.5993, "DER_pooled": 0.6002, "miss": 0.4718, "fa": 0.0471, "conf": 0.0813}
+IDENT noS2 ego4d {"DER": 0.5693, "miss": 0.4107, "fa": 0.048, "conf": 0.1106, "off_recall": 0.2653, "off_recall_known": 0.2835, "off_prec": 0.2474, "off_named": 13873}
+EGO4D_DER {"clips": 50, "DER_mean": 0.6266, "DER_pooled": 0.6296, "miss": 0.5138, "fa": 0.0373, "conf": 0.0786}
+IDENT noLink ego4d {"DER": 0.6381, "miss": 0.3484, "fa": 0.0637, "conf": 0.226, "off_recall": 0.1357, "off_recall_known": 0.1394, "off_prec": 0.0743, "off_named": 21853}
+EGO4D_DER {"clips": 50, "DER_mean": 0.683, "DER_pooled": 0.6943, "miss": 0.4473, "fa": 0.0537, "conf": 0.1933}
+IDENT noVoice ego4d {"DER": 0.5646, "miss": 0.3442, "fa": 0.0649, "conf": 0.1555, "off_recall": 0.1707, "off_recall_known": 0.1839, "off_prec": 0.3702, "off_named": 4508}
+EGO4D_DER {"clips": 50, "DER_mean": 0.6035, "DER_pooled": 0.6053, "miss": 0.5146, "fa": 0.033, "conf": 0.0576}
+IDENT ASD_talknet_ava ego4d {"DER": 0.9979, "miss": 0.9977, "fa": 0.0001, "conf": 0.0001, "off_recall": 0.0, "off_recall_known": 0.0, "off_prec": 0.0, "off_named": 0}
+EGO4D_DER {"clips": 50, "DER_mean": 0.9982, "DER_pooled": 0.9982, "miss": 0.998, "fa": 0.0001, "conf": 0.0001}
+IDENT ASD_lightasd_ava ego4d {"DER": 0.9833, "miss": 0.9803, "fa": 0.0003, "conf": 0.0028, "off_recall": 0.0004, "off_recall_known": 0.0, "off_prec": 0.0, "off_named": 0}
+EGO4D_DER {"clips": 50, "DER_mean": 0.9879, "DER_pooled": 0.9857, "miss": 0.9831, "fa": 0.0003, "conf": 0.0024}
+IDENT ASD_loconet_ava ego4d {"DER": 0.8596, "miss": 0.7967, "fa": 0.0085, "conf": 0.0544, "off_recall": 0.0368, "off_recall_known": 0.0397, "off_prec": 0.0, "off_named": 0}
+EGO4D_DER {"clips": 50, "DER_mean": 0.889, "DER_pooled": 0.88, "miss": 0.8261, "fa": 0.0074, "conf": 0.0465}
+IDENT ASD_talknet_ft_joint ego4d {"DER": 0.8893, "miss": 0.8677, "fa": 0.0091, "conf": 0.0125, "off_recall": 0.0017, "off_recall_known": 0.0018, "off_prec": 0.0, "off_named": 0}
+EGO4D_DER {"clips": 50, "DER_mean": 0.9142, "DER_pooled": 0.9052, "miss": 0.8867, "fa": 0.0078, "conf": 0.0108}
+IDENT ASD_lightasd_ft_joint ego4d {"DER": 0.8953, "miss": 0.8629, "fa": 0.0141, "conf": 0.0184, "off_recall": 0.0002, "off_recall_known": 0.0003, "off_prec": 0.0, "off_named": 0}
+EGO4D_DER {"clips": 50, "DER_mean": 0.9146, "DER_pooled": 0.9102, "miss": 0.8825, "fa": 0.012, "conf": 0.0157}
+IDENT ASD_talknet_ft_joint_W ego4d {"DER": 0.6472, "miss": 0.4918, "fa": 0.0498, "conf": 0.1056, "off_recall": 0.0017, "off_recall_known": 0.0018, "off_prec": 0.0, "off_named": 0}
+EGO4D_DER {"clips": 50, "DER_mean": 0.6831, "DER_pooled": 0.68, "miss": 0.6405, "fa": 0.0244, "conf": 0.0152}
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+MAP ours (S1+S2) 0.6992
+MAP P7_s1 0.6788
+MAP ASD_talknet_ava 0.4112
+MAP ASD_lightasd_ava 0.452
+MAP ASD_loconet_ava 0.5129
+MAP ASD_talknet_ft_joint 0.6616
+MAP ASD_lightasd_ft_joint 0.6354
+EGO4D_DONE

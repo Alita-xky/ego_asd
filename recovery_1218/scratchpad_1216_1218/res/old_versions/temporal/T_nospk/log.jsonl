@@ -1,0 +1,4 @@
+{"epoch": 0, "train_loss": 0.1768, "loss": 0.24511666666666668, "val": {"egocom": {"bce": 0.19858, "AP": 0.9436}, "ava": {"bce": 0.1829, "AP": 0.9302}, "ego4d": {"bce": 0.35387, "AP": 0.6964}}, "minutes": 11.8}
+{"epoch": 1, "train_loss": 0.16255, "loss": 0.26, "val": {"egocom": {"bce": 0.20764, "AP": 0.9441}, "ava": {"bce": 0.19006, "AP": 0.9324}, "ego4d": {"bce": 0.3823, "AP": 0.6886}}, "minutes": 10.1}
+{"epoch": 2, "train_loss": 0.15322, "loss": 0.2652933333333333, "val": {"egocom": {"bce": 0.19936, "AP": 0.9444}, "ava": {"bce": 0.20614, "AP": 0.9276}, "ego4d": {"bce": 0.39038, "AP": 0.6859}}, "minutes": 10.1}
+{"epoch": 3, "train_loss": 0.14558, "loss": 0.29046, "val": {"egocom": {"bce": 0.21064, "AP": 0.9419}, "ava": {"bce": 0.2321, "AP": 0.921}, "ego4d": {"bce": 0.42864, "AP": 0.663}}, "minutes": 11.4}

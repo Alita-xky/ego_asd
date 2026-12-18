@@ -1,0 +1,1 @@
+{"conv": "iK4Y-JKRRAc", "split": "train", "duration": 910.0, "W": 640, "H": 360, "rows": 22938, "rows_outside": 0, "tracks": 313, "track_rows": 22938, "samples": 3458, "faces_at_samples": 4580, "max_faces": 6, "over_k8": 0, "labelled_pos": 6281, "labelled_neg": 16657, "det_frames": 8642, "kps_matched": 11412, "kps_fallback_tracks": 1, "seconds": 313}

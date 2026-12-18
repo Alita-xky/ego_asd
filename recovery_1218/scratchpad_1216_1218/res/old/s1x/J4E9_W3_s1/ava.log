@@ -1,0 +1,26 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+ava train 51200/325910 47s
+ava train 102400/325910 81s
+ava train 153600/325910 113s
+ava train 204800/325910 148s
+ava train 256000/325910 182s
+ava train 307200/325910 221s
+EXPORT_DONE ava train 325910 235
+EXPORT_DONE ava val 31180 21
+ava test 51200/489023 34s
+ava test 102400/489023 68s
+ava test 153600/489023 102s
+ava test 204800/489023 136s
+ava test 256000/489023 170s
+ava test 307200/489023 204s
+ava test 358400/489023 239s
+ava test 409600/489023 275s
+ava test 460800/489023 309s
+EXPORT_DONE ava test 489023 328

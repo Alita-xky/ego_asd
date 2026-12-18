@@ -1,0 +1,48 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+Loading weights:   0%|          | 0/1797 [00:00<?, ?it/s]Loading weights:   5%|▍         | 85/1797 [00:00<00:02, 841.71it/s]Loading weights:  10%|▉         | 177/1797 [00:00<00:01, 883.17it/s]Loading weights:  17%|█▋        | 302/1797 [00:00<00:01, 1044.99it/s]Loading weights:  69%|██████▉   | 1237/1797 [00:00<00:00, 4303.60it/s]Loading weights: 100%|██████████| 1797/1797 [00:00<00:00, 3914.88it/s]
+NPU fp32 hf32-off attn=eager logits top5 [4.116000175476074, 3.9700000286102295, -2.496999979019165, -2.5910000801086426, -2.6589999198913574]
+Loading weights:   0%|          | 0/1797 [00:00<?, ?it/s]Loading weights:  10%|▉         | 177/1797 [00:00<00:00, 1750.90it/s]Loading weights:  20%|█▉        | 353/1797 [00:00<00:00, 1730.00it/s]Loading weights:  58%|█████▊    | 1042/1797 [00:00<00:00, 4060.37it/s]Loading weights: 100%|██████████| 1797/1797 [00:00<00:00, 4696.81it/s]
+NPU fp32 hf32-off attn=sdpa logits top5 [-3.0940001010894775, -3.0980000495910645, -3.1530001163482666, -3.187000036239624, -3.197999954223633]
+Loading weights:   0%|          | 0/1797 [00:00<?, ?it/s]Loading weights:  10%|▉         | 173/1797 [00:00<00:00, 1721.60it/s]Loading weights:  32%|███▏      | 570/1797 [00:00<00:00, 3040.45it/s]Loading weights:  84%|████████▍ | 1507/1797 [00:00<00:00, 5925.92it/s]Loading weights: 100%|██████████| 1797/1797 [00:00<00:00, 5456.79it/s]
+Loading weights:   0%|          | 0/1797 [00:00<?, ?it/s]Loading weights:  12%|█▏        | 221/1797 [00:00<00:00, 2203.58it/s]Loading weights:  25%|██▍       | 444/1797 [00:00<00:00, 2212.65it/s]Loading weights:  39%|███▉      | 706/1797 [00:00<00:00, 2397.49it/s]Loading weights:  92%|█████████▏| 1653/1797 [00:00<00:00, 5183.65it/s]Loading weights: 100%|██████████| 1797/1797 [00:00<00:00, 4327.08it/s]
+vision encoder outputs ['last_hidden_state', 'fpn_hidden_states', 'fpn_position_encoding']
+  last_hidden_state: rel err 0.0057  cpu max 215.953
+  fpn_hidden_states[0]: rel err 0.0024  cpu max 0.231
+  fpn_hidden_states[1]: rel err 0.0036  cpu max 13.294
+  fpn_hidden_states[2]: rel err 0.0043  cpu max 6.612
+  fpn_hidden_states[3]: rel err 0.0051  cpu max 2.278
+  fpn_position_encoding[0]: rel err 0.0000  cpu max 1.000
+  fpn_position_encoding[1]: rel err 0.0000  cpu max 1.000
+  fpn_position_encoding[2]: rel err 0.0000  cpu max 1.000
+  fpn_position_encoding[3]: rel err 0.0000  cpu max 1.000
+backbone outputs ['last_hidden_state']
+  backbone.last_hidden_state: rel err 0.0057  cpu max 215.953
+  embeddings: rel err 0.0000  cpu max 6.760
+Traceback (most recent call last):
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/avtracker/sam3_diag_npu2.py", line 41, in <module>
+    h_c = mc.detector_model.vision_encoder.backbone.layers[0](emb_c)[0] if isinstance(mc.detector_model.vision_encoder.backbone.layers[0](emb_c), tuple) else mc.detector_model.vision_encoder.backbone.layers[0](emb_c)
+                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/avtracker/venv/lib/python3.11/site-packages/transformers/modeling_layers.py", line 124, in forward_with_checkpointing
+    return forward(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/avtracker/venv/lib/python3.11/site-packages/transformers/models/sam3/modeling_sam3.py", line 788, in forward
+    hidden_states, pad_height_width = window_partition(hidden_states, self.window_size)
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/modelarts/user-job-dir/ego_asd/avtracker/venv/lib/python3.11/site-packages/transformers/models/sam3/modeling_sam3.py", line 678, in window_partition
+    batch_size, height, width, num_channels = hidden_state.shape
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 3)
+SAM3_DIAG_NPU2_DONE

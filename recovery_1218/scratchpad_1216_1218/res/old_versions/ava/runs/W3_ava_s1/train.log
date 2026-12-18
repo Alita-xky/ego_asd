@@ -1,0 +1,215 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+{"params_M": 7.37, "train_samples": 325910, "val_samples": 31180, "device": "npu:0", "start_epoch": 0}
+ep 0 step 0/5093 loss 0.7354 12s
+ep 0 step 500/5093 loss 0.2863 48s
+ep 0 step 1000/5093 loss 0.2454 85s
+ep 0 step 1500/5093 loss 0.2276 121s
+ep 0 step 2000/5093 loss 0.2180 157s
+ep 0 step 2500/5093 loss 0.2118 193s
+ep 0 step 3000/5093 loss 0.2075 230s
+ep 0 step 3500/5093 loss 0.2042 266s
+ep 0 step 4000/5093 loss 0.2013 303s
+ep 0 step 4500/5093 loss 0.1986 341s
+ep 0 step 5000/5093 loss 0.1964 379s
+EPOCH {"loss": 0.16497214169070037, "samples": 31180, "E1_mean": 32.53246221705387, "E1_std": 12.270155445273021, "E2_mean": 8.265166338643592, "E2_std": 6.349317014924358, "scored_samples": 10610, "invalid": 252, "true_speakers": 10914, "samples_with_speaker": 10862, "face_loss": 0.20805470196505133, "sel_loss": 0.37302684365575167, "epoch": 0, "train_loss": 0.19603905456346898, "minutes": 7.2, "train_parts": {"map": 0.19603905456346898, "state": 0.26701653386067825, "face": 0.2500967482951492, "dir": 0.0}, "wait": 0}
+ep 1 step 0/5093 loss 0.1860 0s
+ep 1 step 500/5093 loss 0.1738 37s
+ep 1 step 1000/5093 loss 0.1721 75s
+ep 1 step 1500/5093 loss 0.1698 112s
+ep 1 step 2000/5093 loss 0.1673 150s
+ep 1 step 2500/5093 loss 0.1636 187s
+ep 1 step 3000/5093 loss 0.1600 226s
+ep 1 step 3500/5093 loss 0.1563 264s
+ep 1 step 4000/5093 loss 0.1530 303s
+ep 1 step 4500/5093 loss 0.1498 342s
+ep 1 step 5000/5093 loss 0.1470 381s
+EPOCH {"loss": 0.1090981665524374, "samples": 31180, "E1_mean": 21.162324278613344, "E1_std": 11.145261463242452, "E2_mean": 6.8710412669487, "E2_std": 5.960096167643383, "scored_samples": 10767, "invalid": 95, "true_speakers": 10914, "samples_with_speaker": 10862, "face_loss": 0.1927351298469589, "sel_loss": 0.30183329639939627, "epoch": 1, "train_loss": 0.14647162467317185, "minutes": 7.3, "train_parts": {"map": 0.14647162467317185, "state": 0.23282628374656658, "face": 0.2133800678555705, "dir": 0.0}, "wait": 0}
+ep 2 step 0/5093 loss 0.1039 0s
+ep 2 step 500/5093 loss 0.1180 38s
+ep 2 step 1000/5093 loss 0.1170 75s
+ep 2 step 1500/5093 loss 0.1165 114s
+ep 2 step 2000/5093 loss 0.1156 153s
+ep 2 step 2500/5093 loss 0.1149 191s
+ep 2 step 3000/5093 loss 0.1145 230s
+ep 2 step 3500/5093 loss 0.1138 269s
+ep 2 step 4000/5093 loss 0.1132 308s
+ep 2 step 4500/5093 loss 0.1128 347s
+ep 2 step 5000/5093 loss 0.1121 387s
+EPOCH {"loss": 0.09858239785833206, "samples": 31180, "E1_mean": 19.27890256243345, "E1_std": 11.478417425048471, "E2_mean": 6.958847449470484, "E2_std": 7.06499115703867, "scored_samples": 10790, "invalid": 72, "true_speakers": 10914, "samples_with_speaker": 10862, "face_loss": 0.20104928753342338, "sel_loss": 0.29963168539175544, "epoch": 2, "train_loss": 0.11202312136754594, "minutes": 7.4, "train_parts": {"map": 0.11202312136754594, "state": 0.21877879180949827, "face": 0.20043418804304594, "dir": 0.0}, "wait": 0}
+ep 3 step 0/5093 loss 0.1073 0s
+ep 3 step 500/5093 loss 0.1042 38s
+ep 3 step 1000/5093 loss 0.1037 76s
+ep 3 step 1500/5093 loss 0.1030 114s
+ep 3 step 2000/5093 loss 0.1018 152s
+ep 3 step 2500/5093 loss 0.1009 190s
+ep 3 step 3000/5093 loss 0.1003 229s
+ep 3 step 3500/5093 loss 0.0999 269s
+ep 3 step 4000/5093 loss 0.0995 308s
+ep 3 step 4500/5093 loss 0.0989 348s
+ep 3 step 5000/5093 loss 0.0986 387s
+EPOCH {"loss": 0.08668179400647542, "samples": 31180, "E1_mean": 17.496790523806705, "E1_std": 13.007657079989386, "E2_mean": 6.111983289561328, "E2_std": 6.49372024174188, "scored_samples": 10728, "invalid": 134, "true_speakers": 10914, "samples_with_speaker": 10862, "face_loss": 0.18899468546624984, "sel_loss": 0.2756764794727253, "epoch": 3, "train_loss": 0.09853342544169824, "minutes": 7.4, "train_parts": {"map": 0.09853342544169824, "state": 0.20930916677966913, "face": 0.19059549770527578, "dir": 0.0}, "wait": 0}
+ep 4 step 0/5093 loss 0.0977 0s
+ep 4 step 500/5093 loss 0.0921 38s
+ep 4 step 1000/5093 loss 0.0924 77s
+ep 4 step 1500/5093 loss 0.0921 116s
+ep 4 step 2000/5093 loss 0.0914 155s
+ep 4 step 2500/5093 loss 0.0909 194s
+ep 4 step 3000/5093 loss 0.0906 233s
+ep 4 step 3500/5093 loss 0.0903 272s
+ep 4 step 4000/5093 loss 0.0899 312s
+ep 4 step 4500/5093 loss 0.0895 351s
+ep 4 step 5000/5093 loss 0.0893 390s
+EPOCH {"loss": 0.08217361481899707, "samples": 31180, "E1_mean": 15.840598617403147, "E1_std": 12.556746591207144, "E2_mean": 6.4812756768614985, "E2_std": 6.930193710155374, "scored_samples": 10778, "invalid": 84, "true_speakers": 10914, "samples_with_speaker": 10862, "face_loss": 0.19672075702518022, "sel_loss": 0.2788943718441773, "epoch": 4, "train_loss": 0.08918941366859426, "minutes": 7.4, "train_parts": {"map": 0.08918941366859426, "state": 0.2009638527634393, "face": 0.18133804712992405, "dir": 0.0}, "wait": 1}
+ep 5 step 0/5093 loss 0.0728 0s
+ep 5 step 500/5093 loss 0.0838 38s
+ep 5 step 1000/5093 loss 0.0842 76s
+ep 5 step 1500/5093 loss 0.0843 114s
+ep 5 step 2000/5093 loss 0.0843 152s
+ep 5 step 2500/5093 loss 0.0842 190s
+ep 5 step 3000/5093 loss 0.0841 229s
+ep 5 step 3500/5093 loss 0.0841 268s
+ep 5 step 4000/5093 loss 0.0837 307s
+ep 5 step 4500/5093 loss 0.0837 346s
+ep 5 step 5000/5093 loss 0.0833 384s
+EPOCH {"loss": 0.07638485224970101, "samples": 31180, "E1_mean": 14.819408502578096, "E1_std": 13.154939733780735, "E2_mean": 6.037263454920679, "E2_std": 6.401737857769847, "scored_samples": 10807, "invalid": 55, "true_speakers": 10914, "samples_with_speaker": 10862, "face_loss": 0.20141013818462944, "sel_loss": 0.2777949904343304, "epoch": 5, "train_loss": 0.08329376913798009, "minutes": 7.3, "train_parts": {"map": 0.08329376913798009, "state": 0.19254310708195232, "face": 0.17224010248414423, "dir": 0.0}, "wait": 2}
+ep 6 step 0/5093 loss 0.0657 0s
+ep 6 step 500/5093 loss 0.0806 38s
+ep 6 step 1000/5093 loss 0.0795 75s
+ep 6 step 1500/5093 loss 0.0793 114s
+ep 6 step 2000/5093 loss 0.0790 153s
+ep 6 step 2500/5093 loss 0.0791 192s
+ep 6 step 3000/5093 loss 0.0789 231s
+ep 6 step 3500/5093 loss 0.0788 270s
+ep 6 step 4000/5093 loss 0.0787 309s
+ep 6 step 4500/5093 loss 0.0786 348s
+ep 6 step 5000/5093 loss 0.0786 387s
+EPOCH {"loss": 0.07412805236784013, "samples": 31180, "E1_mean": 14.71350416771395, "E1_std": 13.553909024092972, "E2_mean": 5.797604150672262, "E2_std": 6.264960025202599, "scored_samples": 10773, "invalid": 89, "true_speakers": 10914, "samples_with_speaker": 10862, "face_loss": 0.19980964234177648, "sel_loss": 0.2739376947096166, "epoch": 6, "train_loss": 0.07863953982208884, "minutes": 7.4, "train_parts": {"map": 0.07863953982208884, "state": 0.1837038012056, "face": 0.16351267516618492, "dir": 0.0}, "wait": 0}
+ep 7 step 0/5093 loss 0.0589 0s
+ep 7 step 500/5093 loss 0.0759 38s
+ep 7 step 1000/5093 loss 0.0756 76s
+ep 7 step 1500/5093 loss 0.0754 114s
+ep 7 step 2000/5093 loss 0.0752 153s
+ep 7 step 2500/5093 loss 0.0752 191s
+ep 7 step 3000/5093 loss 0.0752 230s
+ep 7 step 3500/5093 loss 0.0751 269s
+ep 7 step 4000/5093 loss 0.0749 308s
+ep 7 step 4500/5093 loss 0.0749 348s
+ep 7 step 5000/5093 loss 0.0748 387s
+EPOCH {"loss": 0.07482377811435985, "samples": 31180, "E1_mean": 13.761705582544215, "E1_std": 14.04682468567449, "E2_mean": 5.904934965052337, "E2_std": 6.765531724368783, "scored_samples": 10648, "invalid": 214, "true_speakers": 10914, "samples_with_speaker": 10862, "face_loss": 0.2218927773831504, "sel_loss": 0.29671655549751025, "epoch": 7, "train_loss": 0.0748343359869529, "minutes": 7.4, "train_parts": {"map": 0.0748343359869529, "state": 0.17555959277948427, "face": 0.15489248715528323, "dir": 0.0}, "wait": 1}
+ep 8 step 0/5093 loss 0.0552 0s
+ep 8 step 500/5093 loss 0.0719 38s
+ep 8 step 1000/5093 loss 0.0718 77s
+ep 8 step 1500/5093 loss 0.0718 115s
+ep 8 step 2000/5093 loss 0.0716 155s
+ep 8 step 2500/5093 loss 0.0718 194s
+ep 8 step 3000/5093 loss 0.0718 233s
+ep 8 step 3500/5093 loss 0.0718 272s
+ep 8 step 4000/5093 loss 0.0716 311s
+ep 8 step 4500/5093 loss 0.0715 350s
+ep 8 step 5000/5093 loss 0.0713 389s
+EPOCH {"loss": 0.07306728041470958, "samples": 31180, "E1_mean": 13.36002204125163, "E1_std": 14.117424465879045, "E2_mean": 5.488673479531627, "E2_std": 6.301042279888405, "scored_samples": 10650, "invalid": 212, "true_speakers": 10914, "samples_with_speaker": 10862, "face_loss": 0.2510619259284565, "sel_loss": 0.3241292063431661, "epoch": 8, "train_loss": 0.07128329301934043, "minutes": 7.4, "train_parts": {"map": 0.07128329301934043, "state": 0.16686411517662267, "face": 0.1464259563272639, "dir": 0.0}, "wait": 2}
+ep 9 step 0/5093 loss 0.0620 0s
+ep 9 step 500/5093 loss 0.0684 39s
+ep 9 step 1000/5093 loss 0.0685 77s
+ep 9 step 1500/5093 loss 0.0687 116s
+ep 9 step 2000/5093 loss 0.0683 155s
+ep 9 step 2500/5093 loss 0.0683 193s
+ep 9 step 3000/5093 loss 0.0682 233s
+ep 9 step 3500/5093 loss 0.0681 272s
+ep 9 step 4000/5093 loss 0.0681 312s
+ep 9 step 4500/5093 loss 0.0681 351s
+ep 9 step 5000/5093 loss 0.0681 391s
+EPOCH {"loss": 0.06824314424569758, "samples": 31180, "E1_mean": 13.128567674328197, "E1_std": 14.137944386634521, "E2_mean": 5.257714984377383, "E2_std": 6.3360432536998745, "scored_samples": 10729, "invalid": 133, "true_speakers": 10914, "samples_with_speaker": 10862, "face_loss": 0.22605215356051675, "sel_loss": 0.29429529780621433, "epoch": 9, "train_loss": 0.06806485831786897, "minutes": 7.4, "train_parts": {"map": 0.06806485831786897, "state": 0.1587878462080229, "face": 0.1383825349308824, "dir": 0.0}, "wait": 3}
+ep 10 step 0/5093 loss 0.0811 0s
+ep 10 step 500/5093 loss 0.0659 38s
+ep 10 step 1000/5093 loss 0.0659 77s
+ep 10 step 1500/5093 loss 0.0660 116s
+ep 10 step 2000/5093 loss 0.0659 156s
+ep 10 step 2500/5093 loss 0.0659 196s
+ep 10 step 3000/5093 loss 0.0656 235s
+ep 10 step 3500/5093 loss 0.0655 275s
+ep 10 step 4000/5093 loss 0.0655 314s
+ep 10 step 4500/5093 loss 0.0655 354s
+ep 10 step 5000/5093 loss 0.0655 394s
+EPOCH {"loss": 0.06541672310791312, "samples": 31180, "E1_mean": 13.471794566443084, "E1_std": 14.50540999064371, "E2_mean": 5.2963929620115815, "E2_std": 6.31426855420502, "scored_samples": 10730, "invalid": 132, "true_speakers": 10914, "samples_with_speaker": 10862, "face_loss": 0.23113834316019324, "sel_loss": 0.29655506626810635, "epoch": 10, "train_loss": 0.06546413810333714, "minutes": 7.5, "train_parts": {"map": 0.06546413810333714, "state": 0.15038411834381715, "face": 0.13016650716898387, "dir": 0.0}, "wait": 4}
+ep 11 step 0/5093 loss 0.0537 0s
+ep 11 step 500/5093 loss 0.0640 39s
+ep 11 step 1000/5093 loss 0.0640 77s
+ep 11 step 1500/5093 loss 0.0635 115s
+ep 11 step 2000/5093 loss 0.0635 153s
+ep 11 step 2500/5093 loss 0.0633 191s
+ep 11 step 3000/5093 loss 0.0633 230s
+ep 11 step 3500/5093 loss 0.0633 269s
+ep 11 step 4000/5093 loss 0.0633 308s
+ep 11 step 4500/5093 loss 0.0634 347s
+ep 11 step 5000/5093 loss 0.0634 386s
+EPOCH {"loss": 0.07140184084295204, "samples": 31180, "E1_mean": 12.08056718521836, "E1_std": 14.0468156250998, "E2_mean": 5.658670668148625, "E2_std": 7.656223298186711, "scored_samples": 10596, "invalid": 266, "true_speakers": 10914, "samples_with_speaker": 10862, "face_loss": 0.2655261509998973, "sel_loss": 0.33692799184284933, "epoch": 11, "train_loss": 0.0633247157978467, "minutes": 7.3, "train_parts": {"map": 0.0633247157978467, "state": 0.14297720209234552, "face": 0.12254152073210299, "dir": 0.0}, "wait": 5}
+ep 12 step 0/5093 loss 0.0396 0s
+ep 12 step 500/5093 loss 0.0613 38s
+ep 12 step 1000/5093 loss 0.0618 76s
+ep 12 step 1500/5093 loss 0.0618 114s
+ep 12 step 2000/5093 loss 0.0618 153s
+ep 12 step 2500/5093 loss 0.0618 192s
+ep 12 step 3000/5093 loss 0.0618 231s
+ep 12 step 3500/5093 loss 0.0617 270s
+ep 12 step 4000/5093 loss 0.0617 308s
+ep 12 step 4500/5093 loss 0.0616 347s
+ep 12 step 5000/5093 loss 0.0616 386s
+EPOCH {"loss": 0.06803522224372553, "samples": 31180, "E1_mean": 12.25055093598216, "E1_std": 14.496315278494134, "E2_mean": 5.082508277737847, "E2_std": 6.712221249845915, "scored_samples": 10631, "invalid": 233, "true_speakers": 10914, "samples_with_speaker": 10862, "face_loss": 0.25598064953965877, "sel_loss": 0.3240158717833843, "epoch": 12, "train_loss": 0.061590269247663705, "minutes": 7.4, "train_parts": {"map": 0.061590269247663705, "state": 0.13706465814551705, "face": 0.11566463981447514, "dir": 0.0}, "wait": 6}
+ep 13 step 0/5093 loss 0.0671 0s
+ep 13 step 500/5093 loss 0.0581 39s
+ep 13 step 1000/5093 loss 0.0587 77s
+ep 13 step 1500/5093 loss 0.0593 116s
+ep 13 step 2000/5093 loss 0.0595 154s
+ep 13 step 2500/5093 loss 0.0596 193s
+ep 13 step 3000/5093 loss 0.0596 231s
+ep 13 step 3500/5093 loss 0.0596 270s
+ep 13 step 4000/5093 loss 0.0598 309s
+ep 13 step 4500/5093 loss 0.0599 349s
+ep 13 step 5000/5093 loss 0.0599 388s
+EPOCH {"loss": 0.06736472093848472, "samples": 31180, "E1_mean": 12.812951957110839, "E1_std": 14.872057318053812, "E2_mean": 4.864088577953682, "E2_std": 6.349790230113697, "scored_samples": 10636, "invalid": 226, "true_speakers": 10914, "samples_with_speaker": 10862, "face_loss": 0.28290468134259106, "sel_loss": 0.3502694022810758, "epoch": 13, "train_loss": 0.05992062517478187, "minutes": 7.4, "train_parts": {"map": 0.05992062517478187, "state": 0.12979618596981626, "face": 0.10841284446130925, "dir": 0.0}, "wait": 7}
+ep 14 step 0/5093 loss 0.0498 0s
+ep 14 step 500/5093 loss 0.0581 38s
+ep 14 step 1000/5093 loss 0.0587 77s
+ep 14 step 1500/5093 loss 0.0587 115s
+ep 14 step 2000/5093 loss 0.0588 153s
+ep 14 step 2500/5093 loss 0.0586 193s
+ep 14 step 3000/5093 loss 0.0587 232s
+ep 14 step 3500/5093 loss 0.0586 271s
+ep 14 step 4000/5093 loss 0.0586 311s
+ep 14 step 4500/5093 loss 0.0586 350s
+ep 14 step 5000/5093 loss 0.0586 389s
+EPOCH {"loss": 0.06582272796335464, "samples": 31180, "E1_mean": 12.102375197766587, "E1_std": 14.606016811856628, "E2_mean": 5.098342370822988, "E2_std": 6.527721140401374, "scored_samples": 10648, "invalid": 214, "true_speakers": 10914, "samples_with_speaker": 10862, "face_loss": 0.27354856175206166, "sel_loss": 0.3393712897154163, "epoch": 14, "train_loss": 0.05861191411529321, "minutes": 7.4, "train_parts": {"map": 0.05861191411529321, "state": 0.12307074321478195, "face": 0.10211006924818623, "dir": 0.0}, "wait": 8}
+ep 15 step 0/5093 loss 0.0507 0s
+ep 15 step 500/5093 loss 0.0562 39s
+ep 15 step 1000/5093 loss 0.0566 78s
+ep 15 step 1500/5093 loss 0.0568 117s
+ep 15 step 2000/5093 loss 0.0570 156s
+ep 15 step 2500/5093 loss 0.0571 194s
+ep 15 step 3000/5093 loss 0.0573 233s
+ep 15 step 3500/5093 loss 0.0575 272s
+ep 15 step 4000/5093 loss 0.0574 312s
+ep 15 step 4500/5093 loss 0.0575 352s
+ep 15 step 5000/5093 loss 0.0575 391s
+EPOCH {"loss": 0.06933612792473107, "samples": 31180, "E1_mean": 11.657509931922363, "E1_std": 13.960557411665048, "E2_mean": 4.963974027426389, "E2_std": 6.661264632047819, "scored_samples": 10557, "invalid": 307, "true_speakers": 10914, "samples_with_speaker": 10862, "face_loss": 0.30361605301945344, "sel_loss": 0.3729521809441845, "epoch": 15, "train_loss": 0.057501658865709494, "minutes": 7.4, "train_parts": {"map": 0.057501658865709494, "state": 0.11796456538157919, "face": 0.09595011479199081, "dir": 0.0}, "wait": 9}
+ep 16 step 0/5093 loss 0.0434 0s
+ep 16 step 500/5093 loss 0.0558 38s
+ep 16 step 1000/5093 loss 0.0559 76s
+ep 16 step 1500/5093 loss 0.0560 115s
+ep 16 step 2000/5093 loss 0.0559 153s
+ep 16 step 2500/5093 loss 0.0561 192s
+ep 16 step 3000/5093 loss 0.0561 232s
+ep 16 step 3500/5093 loss 0.0562 271s
+ep 16 step 4000/5093 loss 0.0563 310s
+ep 16 step 4500/5093 loss 0.0562 350s
+ep 16 step 5000/5093 loss 0.0563 389s
+EPOCH {"loss": 0.06704426219354123, "samples": 31180, "E1_mean": 11.959175434798253, "E1_std": 14.610592588096791, "E2_mean": 4.79759129924329, "E2_std": 6.371185431073419, "scored_samples": 10571, "invalid": 291, "true_speakers": 10914, "samples_with_speaker": 10862, "face_loss": 0.2974115170731655, "sel_loss": 0.3644557792667067, "epoch": 16, "train_loss": 0.05629179378682439, "minutes": 7.4, "train_parts": {"map": 0.05629179378682439, "state": 0.11257180039076531, "face": 0.09070320645226818, "dir": 0.0}, "wait": 10}
+EARLY_STOP 16
+TEST {"loss": 0.08268197329273659, "samples": 489023, "E1_mean": 14.955715528400471, "E1_std": 13.721502428583213, "E2_mean": 6.142114146666843, "E2_std": 6.9658008839368355, "scored_samples": 179445, "invalid": 1798, "true_speakers": 184007, "samples_with_speaker": 181239, "face_loss": 0.2393878737191703, "sel_loss": 0.3220698470119069, "face_AP_map": 0.7586744384278483, "invalid_rate": 0.009771367393631764, "false_alarm_rate": 0.2792705273828399, "samples_without_speaker": 307784, "face_AP": 0.8913363154131735, "E1_px": 112.99873954791467, "E2_px": 46.407084663705035, "breakdown": {"fa_faces": 0.2793, "fa_nofaces": null, "fa_wearer": null, "fa_outside": null, "fa_nobody": 0.2793}, "breakdown_n": {"fa_faces": 307784, "fa_nofaces": 0, "fa_wearer": 0, "fa_outside": 0, "fa_nobody": 307784}, "state_acc": 0.8925, "gated": {"fa_faces": 0.0967, "fa_wearer": null, "fa_outside": null, "fa_nobody": 0.0967, "miss": 0.1252, "face_AP": 0.8845443526261692}, "ckpt": "/home/ma-user/modelarts/user-job-dir/ego_asd/ava/runs/W3_ava_s1/ckpt/best_ep06.pt"}

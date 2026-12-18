@@ -1,0 +1,23 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+ego4d train 51200/386937 49s
+ego4d train 102400/386937 87s
+ego4d train 153600/386937 124s
+ego4d train 204800/386937 162s
+ego4d train 256000/386937 203s
+ego4d train 307200/386937 244s
+ego4d train 358400/386937 281s
+EXPORT_DONE ego4d train 386937 303
+EXPORT_DONE ego4d val 41241 28
+ego4d test 51200/296125 34s
+ego4d test 102400/296125 66s
+ego4d test 153600/296125 99s
+ego4d test 204800/296125 131s
+ego4d test 256000/296125 166s
+EXPORT_DONE ego4d test 296125 192

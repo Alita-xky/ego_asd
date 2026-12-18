@@ -1,0 +1,22 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+day_1__con_4__part1 P2 rows 4940 30s
+day_1__con_4__part2 P1 rows 5761 19s
+day_1__con_4__part2 P3 rows 4349 14s
+day_1__con_4__part3 P2 rows 6868 19s
+day_1__con_4__part4 P1 rows 5646 16s
+day_1__con_4__part4 P3 rows 6040 18s
+day_4__con_5 P2 rows 10295 37s
+day_5__con_1 P1 rows 76622 193s
+day_5__con_4 P1 rows 13959 47s
+day_5__con_4 P3 rows 22425 73s
+day_5__con_7 P2 rows 34858 99s
+day_6__con_4 P1 rows 20784 55s
+day_6__con_4 P3 rows 43738 102s
+INFER_DONE talknet_ft_ego4d 13

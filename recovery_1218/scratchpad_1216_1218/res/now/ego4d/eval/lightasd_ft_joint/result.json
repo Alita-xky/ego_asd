@@ -1,0 +1,9 @@
+{
+ "name": "lightasd_ft_joint",
+ "run": "",
+ "rows": 472336,
+ "positives": 100448,
+ "unscored_rows": 0,
+ "mAP": 63.57,
+ "plain_AP": 63.56
+}

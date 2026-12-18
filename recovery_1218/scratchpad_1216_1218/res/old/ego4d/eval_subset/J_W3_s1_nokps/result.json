@@ -1,0 +1,10 @@
+{
+ "name": "J_W3_s1",
+ "subset": "nokps",
+ "rows": 28469,
+ "positives": 2723,
+ "chance": 9.6,
+ "tracks": 987,
+ "rows_without_flag": 0,
+ "mAP": 21.17
+}

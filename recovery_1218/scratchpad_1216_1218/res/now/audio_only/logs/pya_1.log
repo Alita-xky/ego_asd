@@ -1,0 +1,9 @@
+/home/ma-user/modelarts/user-job-dir/ego_asd/audio_only/venv_pya4/lib/python3.11/site-packages/pyannote/audio/models/blocks/pooling.py:102: UserWarning: std(): degrees of freedom is <= 0. Correction should be strictly less than the reduction factor (input numel divided by output numel). (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/ReduceOps.cpp:1927.)
+  std = sequences.std(dim=-1, correction=1)
+DIAR pyannote_c1 easycom9 0 1016.3 s
+DIAR pyannote_c1 ego4d 11 381.8 s
+DIAR pyannote_c1 ego4d 27 384.6 s
+DIAR pyannote_c1 ego4d 43 383.5 s
+DIAR pyannote_c1 egocom 9 330.4 s
+DIAR pyannote_c1 egocom 25 1268.2 s
+DIAR_PART_DONE 1

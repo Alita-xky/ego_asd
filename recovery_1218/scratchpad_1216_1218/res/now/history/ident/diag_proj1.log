@@ -1,0 +1,12 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+Warning: The current version of the file storing weights is old, and it is relanded due to internal bug of torch and compatibility issue. We will deprecate the loading support for this type of file in the future, please use newer torch to re-store the weight file.
+DIAG {"src": "egocom", "off_windows": 17102, "detect": 0.759, "inmem": 0.963, "overlap": 0.02, "name_by_ncand": {"1": [4257, 1.0], "2": [12209, 0.817]}, "name_all": 0.864, "oracle_window": [16466, 0.861], "oracle_segment": [3821, 0.818, 4.5]}
+DIAG {"src": "easycom9", "off_windows": 1275, "detect": 0.384, "inmem": 0.993, "overlap": 0.471, "name_by_ncand": {"1": [565, 1.0], "2": [551, 0.73], "3": [150, 0.513]}, "name_all": 0.825, "oracle_window": [1266, 0.836], "oracle_segment": [274, 0.818, 4.7]}
+DIAG {"src": "ego4d", "off_windows": 20961, "detect": 0.173, "inmem": 0.835, "overlap": 0.368, "name_by_ncand": {"1": [16507, 1.0], "2": [181, 0.414], "3": [816, 0.341]}, "name_all": 0.963, "oracle_window": [17372, 0.969], "oracle_segment": [1069, 0.925, 19.2]}

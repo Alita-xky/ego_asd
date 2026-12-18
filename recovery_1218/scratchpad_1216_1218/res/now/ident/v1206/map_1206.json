@@ -1,0 +1,29 @@
+{
+ "easycom9": {
+  "FULL": 94.82,
+  "P7_s1": 93.83,
+  "ASD_talknet_ava": 30.31,
+  "ASD_lightasd_ava": 29.96,
+  "ASD_loconet_ava": 75.6,
+  "ASD_talknet_ft_joint": 91.58,
+  "ASD_lightasd_ft_joint": 89.18
+ },
+ "egocom": {
+  "FULL": 90.22,
+  "P7_s1": 88.69,
+  "ASD_talknet_ava": 33.69,
+  "ASD_lightasd_ava": 42.08,
+  "ASD_loconet_ava": 68.19,
+  "ASD_talknet_ft_joint": 83.28,
+  "ASD_lightasd_ft_joint": 81.4
+ },
+ "ego4d": {
+  "FULL": 69.92,
+  "P7_s1": 67.88,
+  "ASD_talknet_ava": 41.12,
+  "ASD_lightasd_ava": 45.2,
+  "ASD_loconet_ava": 51.29,
+  "ASD_talknet_ft_joint": 66.16,
+  "ASD_lightasd_ft_joint": 63.54
+ }
+}

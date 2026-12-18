@@ -1,0 +1,1 @@
+{"conv": "2DUITARAsWQ", "split": "test", "duration": 910.0, "W": 640, "H": 480, "rows": 28575, "rows_outside": 0, "tracks": 262, "track_rows": 23836, "samples": 16526, "faces_at_samples": 22508, "max_faces": 4, "over_k8": 0, "labelled_pos": 3441, "labelled_neg": 19067, "det_frames": 8403, "kps_matched": 11306, "kps_fallback_tracks": 5, "seconds": 319}

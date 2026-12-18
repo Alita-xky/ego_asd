@@ -1,0 +1,34 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+076bdb81-5c75-4282-9f3a-a387624575f3 P1 rows 5397 31s
+08742cb7-bb6d-47ae-af5e-3f1f306ccda6 P1 rows 6784 19s
+0d4efcc9-a336-46f9-a1db-0623b5be2869 P1 rows 5526 12s
+1c5c0b52-1287-4df3-aa75-8ccc916b1c10 P1 rows 7035 18s
+2360312c-4347-476a-990f-2633b489fa7a P1 rows 7301 19s
+33365c93-7f1d-4a7d-a9bc-b33010aeafbd P1 rows 9875 24s
+3b79017c-4d42-40fc-a1bb-4a20bc8ebca7 P1 rows 8581 18s
+4ea88cb9-bff8-49e0-a855-cc1902db9a99 P1 rows 4029 17s
+56c5af79-f9d4-478d-96ef-6d71e0bbbdfe P1 rows 7757 16s
+5e965191-bcd1-491a-a9ce-e014e970020b P1 rows 9431 31s
+66ddb7ae-90d6-4a58-9f3c-7f1d2604ecb0 P1 rows 13163 27s
+6edb7036-3369-4c03-8e3a-439ffbeb4724 P1 rows 2416 6s
+6f80f9ae-c276-413f-accc-fad74efe8a95 P1 rows 485 2s
+7a6576d8-007c-4ee9-b7cc-8cc2d020e1bf P1 rows 5983 13s
+7f566780-4ed2-41c5-9faa-06759495faab P1 rows 8954 21s
+8324c0ba-7a10-42e1-90fd-afb4d3afa789 P1 rows 12255 26s
+8a409551-657a-48c0-8beb-056c228ebca5 P1 rows 11328 28s
+aabeb7f9-5ada-425a-9545-c98dc443887a P1 rows 9180 23s
+b4f650b4-53d6-4069-a55f-43f2de7ff47b P1 rows 10259 23s
+b95bd349-11bb-4ade-9cc6-3be8dcea06dd P1 rows 9778 24s
+c2413391-7c1b-4fd6-8b1d-98ee7888b9f8 P1 rows 2056 6s
+d97bedc8-72df-43be-a55b-4da1ae42dfd1 P1 rows 7431 15s
+e7086057-b5f7-4286-87c6-ab110072c5b0 P1 rows 11608 25s
+f0445727-2729-4a76-9434-fb081a14cd9d P1 rows 6760 17s
+fe69a78e-7773-45d1-9e0f-bacee52dac83 P1 rows 3386 8s
+INFER_DONE talknet_ava 25

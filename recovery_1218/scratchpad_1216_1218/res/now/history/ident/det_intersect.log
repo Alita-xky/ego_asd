@@ -1,0 +1,11 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+ego4d faces with score 394126 frames 296125
+ego4d_det faces with score 55820 frames 46233
+INTERSECT {"annotated_faces": 394126, "annotated_pos": 83799, "paired": 55820, "paired_pos": 12609, "AP_annot_all": 0.7085, "AP_annot_paired": 0.7439, "AP_annot_unpaired": 0.7018, "AP_det_on_pairs": 0.7364, "AP_annot_on_pairs": 0.7438, "unpaired_pos_share": 0.8498, "unpaired_kps_share": 0.9295, "paired_kps_share": 0.9998, "pairs_kps": {"n": 55811, "pos": 12605, "AP_annot": 0.7438, "AP_det": 0.7362}, "height_paired": {"n": 55777, "median": 0.159, "p25": 0.124, "under6pct": 0.003}, "height_unpaired": {"n": 338349, "median": 0.148, "p25": 0.107, "under6pct": 0.076}, "height_kps": {"n": 370248, "median": 0.152, "p25": 0.113, "under6pct": 0.04}, "height_nokps": {"n": 23878, "median": 0.067, "p25": 0.03, "under6pct": 0.463}}

@@ -1,0 +1,9 @@
+{
+ "name": "T_T_noctx",
+ "subset": "kps",
+ "rows": 443867,
+ "positives": 97725,
+ "chance": 22.0,
+ "tracks": 1437,
+ "mAP": 71.97
+}

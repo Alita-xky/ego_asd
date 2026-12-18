@@ -1,0 +1,40 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+{"params_M": 7.37, "train_samples": 325910, "val_samples": 31180, "device": "npu:0", "start_epoch": 0}
+step 0 loss 1.7100 {'map': 0.7353794574737549, 'state': 2.3041036128997803, 'face': 0.7442539930343628, 'dir': 0.0} data 0.61s compute 10.12s
+step 1 loss 1.5347 {'map': 0.7254107594490051, 'state': 1.0903350114822388, 'face': 0.7002423405647278, 'dir': 0.0} data 0.03s compute 0.04s
+step 2 loss 1.4524 {'map': 0.7144274711608887, 'state': 0.8395146727561951, 'face': 0.653998851776123, 'dir': 0.0} data 0.03s compute 0.04s
+step 3 loss 1.4200 {'map': 0.7130429148674011, 'state': 0.8558185696601868, 'face': 0.6213877201080322, 'dir': 0.0} data 0.03s compute 0.04s
+step 4 loss 1.3969 {'map': 0.6998276114463806, 'state': 0.9537137746810913, 'face': 0.6016706824302673, 'dir': 0.0} data 0.04s compute 0.04s
+step 5 loss 1.2947 {'map': 0.6911255717277527, 'state': 0.6691282391548157, 'face': 0.5366255044937134, 'dir': 0.0} data 0.04s compute 0.04s
+step 6 loss 1.3762 {'map': 0.6853176355361938, 'state': 0.9000295996665955, 'face': 0.6008480191230774, 'dir': 0.0} data 0.04s compute 0.04s
+step 7 loss 1.3042 {'map': 0.6762143969535828, 'state': 0.7287448644638062, 'face': 0.5551100969314575, 'dir': 0.0} data 0.03s compute 0.04s
+step 8 loss 1.3694 {'map': 0.6672976613044739, 'state': 0.6808978319168091, 'face': 0.6340357661247253, 'dir': 0.0} data 0.03s compute 0.04s
+step 9 loss 1.3558 {'map': 0.6604986786842346, 'state': 0.825758159160614, 'face': 0.6126852035522461, 'dir': 0.0} data 0.03s compute 0.04s
+step 10 loss 1.3322 {'map': 0.6456342935562134, 'state': 0.8154197335243225, 'face': 0.6050671935081482, 'dir': 0.0} data 0.03s compute 0.04s
+step 11 loss 1.4091 {'map': 0.6483258008956909, 'state': 0.7703868746757507, 'face': 0.6837093830108643, 'dir': 0.0} data 0.02s compute 0.04s
+step 12 loss 1.3567 {'map': 0.6371269226074219, 'state': 0.7098645567893982, 'face': 0.6485565900802612, 'dir': 0.0} data 0.03s compute 0.04s
+step 13 loss 1.2114 {'map': 0.6176466941833496, 'state': 0.7091895341873169, 'face': 0.5228185653686523, 'dir': 0.0} data 0.04s compute 0.04s
+step 14 loss 1.2801 {'map': 0.6200111508369446, 'state': 0.695786714553833, 'face': 0.5904946327209473, 'dir': 0.0} data 0.03s compute 0.04s
+step 15 loss 1.2573 {'map': 0.6066171526908875, 'state': 0.7158581018447876, 'face': 0.5790593028068542, 'dir': 0.0} data 0.04s compute 0.04s
+step 16 loss 1.2451 {'map': 0.5978769063949585, 'state': 0.6719385981559753, 'face': 0.5799880027770996, 'dir': 0.0} data 0.05s compute 0.04s
+step 17 loss 1.1066 {'map': 0.5784343481063843, 'state': 0.6722210049629211, 'face': 0.4609505832195282, 'dir': 0.0} data 0.03s compute 0.04s
+step 18 loss 1.2237 {'map': 0.5875716209411621, 'state': 0.7094239592552185, 'face': 0.5652110576629639, 'dir': 0.0} data 0.03s compute 0.04s
+step 19 loss 1.1298 {'map': 0.5672242641448975, 'state': 0.6286200284957886, 'face': 0.4997345805168152, 'dir': 0.0} data 0.03s compute 0.04s
+step 20 loss 1.2406 {'map': 0.5773230195045471, 'state': 0.6909186840057373, 'face': 0.5941464304924011, 'dir': 0.0} data 0.03s compute 0.04s
+step 21 loss 1.2375 {'map': 0.5577594041824341, 'state': 0.7224845886230469, 'face': 0.6075258255004883, 'dir': 0.0} data 0.03s compute 0.04s
+step 22 loss 1.2678 {'map': 0.565178394317627, 'state': 0.679800271987915, 'face': 0.6346338987350464, 'dir': 0.0} data 0.03s compute 0.04s
+step 23 loss 1.1554 {'map': 0.5429821610450745, 'state': 0.5801563858985901, 'face': 0.5544013977050781, 'dir': 0.0} data 0.02s compute 0.04s
+step 24 loss 1.1415 {'map': 0.5290969610214233, 'state': 0.6443386077880859, 'face': 0.5479621887207031, 'dir': 0.0} data 0.04s compute 0.04s
+step 25 loss 1.1042 {'map': 0.5189517736434937, 'state': 0.6812743544578552, 'face': 0.5171224474906921, 'dir': 0.0} data 0.05s compute 0.04s
+step 26 loss 1.1687 {'map': 0.5312016010284424, 'state': 0.6395956873893738, 'face': 0.5735441446304321, 'dir': 0.0} data 0.03s compute 0.04s
+step 27 loss 1.1325 {'map': 0.5210204720497131, 'state': 0.5671491026878357, 'face': 0.5547394156455994, 'dir': 0.0} data 0.04s compute 0.04s
+step 28 loss 1.0276 {'map': 0.4926525056362152, 'state': 0.5737622976303101, 'face': 0.4775821268558502, 'dir': 0.0} data 0.03s compute 0.04s
+step 29 loss 1.1134 {'map': 0.49581024050712585, 'state': 0.5730663537979126, 'face': 0.560261070728302, 'dir': 0.0} data 0.04s compute 0.05s
+SMOKE {"sec_per_step_compute": 0.043, "sec_per_step_data": 0.03, "steps_per_epoch": 5093, "est_min_per_epoch": 3.6, "peak_mem_GB": 1.25, "eval_smoke": {"loss": 0.4617450922727585, "samples": 640, "E1_mean": 63.93145700577895, "E1_std": 5.308497250276976, "E2_mean": 4.74665162404552, "E2_std": 2.360417566283296, "scored_samples": 88, "invalid": 0, "true_speakers": 88, "samples_with_speaker": 88, "face_loss": 0.437806636095047, "sel_loss": 0.8995517283678055, "face_AP_map": 0.23491813470756567, "invalid_rate": 0.0, "false_alarm_rate": 1.0, "samples_without_speaker": 552, "face_AP": 0.3213510995885183, "E1_px": 483.0376751547743, "E2_px": 35.86359004834393, "breakdown": {"fa_faces": 1.0, "fa_nofaces": null, "fa_wearer": null, "fa_outside": null, "fa_nobody": 1.0}, "breakdown_n": {"fa_faces": 552, "fa_nofaces": 0, "fa_wearer": 0, "fa_outside": 0, "fa_nobody": 552}, "state_acc": 0.8531, "gated": {"fa_faces": 0.0217, "fa_wearer": null, "fa_outside": null, "fa_nobody": 0.0217, "miss": 0.9318, "face_AP": 0.27789587410357713}}}

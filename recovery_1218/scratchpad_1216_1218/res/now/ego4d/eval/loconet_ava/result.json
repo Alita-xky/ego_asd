@@ -1,0 +1,9 @@
+{
+ "name": "loconet_ava",
+ "run": "",
+ "rows": 472336,
+ "positives": 100448,
+ "unscored_rows": 0,
+ "mAP": 51.31,
+ "plain_AP": 51.3
+}

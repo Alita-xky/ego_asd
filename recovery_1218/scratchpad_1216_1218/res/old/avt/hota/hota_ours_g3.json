@@ -1,0 +1,6157 @@
+{
+ "method": "ours_g3",
+ "clips": 871,
+ "mean": {
+  "HOTA": 0.04,
+  "DetA": 0.03,
+  "AssA": 0.07,
+  "IDF1": 0.05,
+  "MOTA": 0.02
+ },
+ "pred_masks": 25,
+ "by_category_HOTA": {
+  "BulletsFly_A": 0.0,
+  "ChineseOpera_A": 0.07,
+  "DoubleAct_A": 0.29,
+  "Putin_A": 0.0,
+  "Sing_A": 0.0,
+  "Xiangsheng_A": 0.0,
+  "Xiaopin_A": 0.0,
+  "anime_Conan": 0.0,
+  "anime_Shin": 0.0,
+  "chouxiang_A": 0.2,
+  "documentary_A": 0.0,
+  "explore_A": 0.0,
+  "friends": 0.08,
+  "group_A": 0.0,
+  "group_B": 0.0,
+  "interview_B": 0.0,
+  "interview_Z": 0.0,
+  "interview_korea": 0.0,
+  "narration_A": 0.0,
+  "narration_B": 0.0,
+  "narration_C": 0.0,
+  "narration_D": 0.0,
+  "office_A": 0.0,
+  "opera_A": 0.0,
+  "outdoor_A": 0.0,
+  "outdoor_C": 0.0,
+  "outdoor_D": 0.0,
+  "party_B": 0.0,
+  "peakyblinders": 0.0,
+  "rap_replica": 0.0,
+  "sherlock": 0.0,
+  "shipindao": 0.0,
+  "small_A": 0.39,
+  "special_test": 0.0,
+  "stage_A": 0.0,
+  "stage_B": 0.0,
+  "stage_C": 0.0,
+  "stage_D": 0.0,
+  "stage_E": 0.0,
+  "tokusatsu_Ace": 0.0,
+  "tokusatsu_Jinjia": 0.0,
+  "tokusatsu_Seven": 0.0,
+  "tokusatsu_Taro": 0.0,
+  "tokusatsu_Tiga": 0.0
+ },
+ "per_clip": {
+  "BulletsFly_A_11": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "BulletsFly_A_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_15": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_16": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_19": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_34": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_36": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_37": {
+   "HOTA": 4.166666666666666,
+   "DetA": 4.166666666666666,
+   "AssA": 4.166666666666666,
+   "IDF1": 4.0,
+   "MOTA": 2.083333333333333
+  },
+  "ChineseOpera_A_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_40": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_42": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_47": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_48": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_50": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_51": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_57": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_58": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "DoubleAct_A_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "DoubleAct_A_11": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "DoubleAct_A_19": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "DoubleAct_A_20": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "DoubleAct_A_23": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "DoubleAct_A_28": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "DoubleAct_A_29": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "DoubleAct_A_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "DoubleAct_A_6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Putin_A_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Putin_A_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Sing_A_9": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_1-14": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_1-2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_1-3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_1-7": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_2-2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_3-5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_5-4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiaopin_A_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiaopin_A_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_10": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_14": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_15": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_25": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_30": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_37": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_41": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_48": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_49": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_52": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Shin_18": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Shin_19": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Shin_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Shin_20": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Shin_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_18": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_35": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_50": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_51": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_66": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_76": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_85": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_87": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_12": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_15": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_24": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_28": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_29": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_30": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_33": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_34": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_37": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_39": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_43": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_47": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_53": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_59": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "explore_A_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "explore_A_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "explore_A_8": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_10": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_15": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_17": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_19": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_28": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_31": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_33": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_49": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_50": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_51": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_9": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "group_A_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "interview_Z_12": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "interview_Z_13": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "interview_Z_17": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "interview_Z_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "interview_Z_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "interview_Z_8": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "interview_korea_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_A_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_A_6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_B_12": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_B_14": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_B_18": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_C_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_D_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "office_A_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_13": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_7": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_A_13": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_A_16": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_A_17": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_A_18": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_A_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_A_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_A_6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_C_19": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_C_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_C_7": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_D_10": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_D_7": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "party_B_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "party_B_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_11": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_14": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_16": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_20": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_27": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_9": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "rap_replica_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "rap_replica_7": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "rap_replica_8": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_10": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_14": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_28": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_29": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_7": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "small_A_11": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "small_A_14": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "small_A_18": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "special_test_6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "stage_A_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "stage_B_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "stage_B_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "stage_B_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "stage_D_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "stage_E_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "stage_E_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Ace_17": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Ace_18": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Ace_22": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Ace_7": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_24": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_31": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_35": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_9": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Seven_10": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Seven_11": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Seven_15": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Seven_17": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Seven_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Seven_8": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Taro_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_11": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_13": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_21": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_23": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_45": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_52": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_53": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_7": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_9": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "BulletsFly_A_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "BulletsFly_A_10": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "BulletsFly_A_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "BulletsFly_A_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "BulletsFly_A_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "BulletsFly_A_7": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "BulletsFly_A_8": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "BulletsFly_A_9": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_10": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_11": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_13": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_14": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_17": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_18": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_20": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_21": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_23": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_24": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_25": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_26": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_27": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_28": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_30": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_31": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_32": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_33": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_35": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_38": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_39": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_43": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_44": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_46": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_52": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_55": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_56": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_59": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_7": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_8": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "DoubleAct_A_10": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "DoubleAct_A_12": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "DoubleAct_A_13": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "DoubleAct_A_14": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "DoubleAct_A_15": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "DoubleAct_A_18": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "DoubleAct_A_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "DoubleAct_A_22": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "DoubleAct_A_24": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "DoubleAct_A_25": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "DoubleAct_A_26": {
+   "HOTA": 4.800397147483622,
+   "DetA": 4.1012909632572,
+   "AssA": 5.795190809041225,
+   "IDF1": 7.2727272727272725,
+   "MOTA": 0.0
+  },
+  "DoubleAct_A_27": {
+   "HOTA": 4.2601432284230505,
+   "DetA": 3.448275862068965,
+   "AssA": 5.263157894736841,
+   "IDF1": 6.666666666666667,
+   "MOTA": 0.0
+  },
+  "DoubleAct_A_30": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "DoubleAct_A_32": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "DoubleAct_A_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "DoubleAct_A_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "DoubleAct_A_8": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "DoubleAct_A_9": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Putin_A_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Putin_A_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Putin_A_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Putin_A_6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Putin_A_7": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Putin_A_8": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Sing_A_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Sing_A_10": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Sing_A_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Sing_A_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Sing_A_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Sing_A_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Sing_A_6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Sing_A_7": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Sing_A_8": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_1-10": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_1-12": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_1-13": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_1-4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_1-5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_1-6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_1-8": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_1-9": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_2-1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_3-1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_3-10": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_3-2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_3-3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_3-8": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_4-1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_4_5-1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_5-1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_5-2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_5-3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_5_1-1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_6-1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_6-2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_6-3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_6-4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_6-5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_6-7": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiaopin_A_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiaopin_A_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiaopin_A_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_11": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_12": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_13": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_16": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_17": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_18": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_19": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_20": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_21": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_22": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_23": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_24": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_26": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_29": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_31": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_32": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_33": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_35": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_36": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_38": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_39": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_42": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_43": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_44": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_45": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_47": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_50": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_51": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_7": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_8": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_9": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Shin_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Shin_11": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Shin_12": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Shin_14": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Shin_15": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Shin_16": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Shin_17": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Shin_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Shin_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Shin_6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Shin_7": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Shin_8": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_10": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_12": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_13": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_14": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_15": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_16": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_17": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_30": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_31": {
+   "HOTA": 7.352146220938076,
+   "DetA": 2.702702702702703,
+   "AssA": 20.000000000000004,
+   "IDF1": 5.263157894736842,
+   "MOTA": 2.7027027027027026
+  },
+  "chouxiang_A_32": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_33": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_34": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_37": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_38": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_39": {
+   "HOTA": 2.5490637096729087,
+   "DetA": 1.7543859649122806,
+   "AssA": 3.703703703703703,
+   "IDF1": 3.4482758620689653,
+   "MOTA": 1.7543859649122806
+  },
+  "chouxiang_A_40": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_42": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_44": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_45": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_46": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_48": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_49": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_54": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_55": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_58": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_59": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_60": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_63": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_64": {
+   "HOTA": 2.21562813435255,
+   "DetA": 0.9327115256495668,
+   "AssA": 5.263157894736842,
+   "IDF1": 2.5,
+   "MOTA": 1.2658227848101267
+  },
+  "chouxiang_A_65": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_67": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_68": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_70": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_71": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_72": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_74": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_75": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_77": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_78": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_79": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_80": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_81": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_83": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_86": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_88": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_89": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_90": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_91": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_13": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_14": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_16": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_17": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_18": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_19": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_20": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_21": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_22": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_23": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_26": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_27": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_31": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_32": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_35": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_36": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_38": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_41": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_42": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_44": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_45": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_46": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_48": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_49": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_50": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_52": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_54": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_55": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_56": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_57": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_58": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_7": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_8": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_9": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "explore_A_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "explore_A_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "explore_A_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "explore_A_6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "explore_A_7": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "explore_A_9": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_11": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_12": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_14": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_16": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_18": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_21": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_22": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_23": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_24": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_25": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_27": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_29": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_30": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_38": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_39": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_40": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_41": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_42": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_45": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_47": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_52": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_53": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_56": {
+   "HOTA": 3.9840953644479793,
+   "DetA": 2.222222222222222,
+   "AssA": 7.142857142857142,
+   "IDF1": 4.3478260869565215,
+   "MOTA": 2.2222222222222223
+  },
+  "friends_57": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_58": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_59": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_60": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_8": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "group_A_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "group_A_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "group_A_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "group_B_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "group_B_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "interview_B_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "interview_B_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "interview_Z_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "interview_Z_10": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "interview_Z_11": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "interview_Z_14": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "interview_Z_16": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "interview_Z_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "interview_Z_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "interview_Z_7": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "interview_Z_9": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "interview_korea_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "interview_korea_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_A_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_A_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_A_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_A_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_B_10": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_B_11": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_B_13": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_B_15": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_B_17": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_B_19": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_B_21": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_B_22": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_B_23": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_B_24": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_B_7": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_B_9": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_C_12": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_C_13": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_C_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_C_6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_C_7": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_D_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_D_10": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_D_11": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_D_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_D_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_D_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_D_7": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_D_8": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_D_9": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "office_A_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "office_A_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_14": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_15": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_16": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_17": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_18": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_20": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_21": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_22": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_23": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_24": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_25": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_26": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_27": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_28": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_29": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_30": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_31": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_33": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_34": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_9": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_A_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_A_10": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_A_11": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_A_12": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_A_14": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_A_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_A_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_A_7": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_A_8": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_A_9": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_C_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_C_11": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_C_12": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_C_13": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_C_14": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_C_15": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_C_17": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_C_18": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_C_20": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_C_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_C_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_C_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_C_6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_C_8": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_C_9": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_D_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_D_11": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_D_12": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_D_13": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_D_14": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_D_15": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_D_17": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_D_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_D_6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_D_8": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_D_9": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "party_B_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_10": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_12": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_13": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_15": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_17": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_18": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_19": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_22": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_23": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_24": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_25": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_26": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_28": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_30": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_31": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_32": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_33": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "rap_replica_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "rap_replica_10": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "rap_replica_11": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "rap_replica_13": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "rap_replica_15": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "rap_replica_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "rap_replica_9": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_12": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_15": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_18": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_19": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_21": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_22": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_24": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_25": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_26": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_27": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_30": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_32": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_33": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_8": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_9": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "shipindao_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "shipindao_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "shipindao_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "small_A_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "small_A_12": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "small_A_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "small_A_5": {
+   "HOTA": 2.507849312877596,
+   "DetA": 1.8867924528301887,
+   "AssA": 3.3333333333333335,
+   "IDF1": 3.7037037037037033,
+   "MOTA": 1.8867924528301887
+  },
+  "small_A_6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "small_A_7": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "small_A_8": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "special_test_10": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "special_test_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "special_test_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "special_test_7": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "special_test_8": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "special_test_9": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "stage_A_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "stage_A_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "stage_A_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "stage_A_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "stage_A_6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "stage_A_7": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "stage_A_8": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "stage_B_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "stage_B_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "stage_C_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "stage_C_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "stage_C_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "stage_C_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "stage_C_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "stage_C_6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "stage_D_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "stage_D_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "stage_D_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "stage_D_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "stage_E_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "stage_E_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "stage_E_6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "stage_E_7": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Ace_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Ace_10": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Ace_12": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Ace_13": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Ace_14": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Ace_19": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Ace_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Ace_20": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Ace_21": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Ace_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Ace_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Ace_6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Ace_8": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Ace_9": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_10": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_11": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_12": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_13": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_14": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_15": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_16": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_17": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_18": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_20": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_22": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_23": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_25": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_26": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_27": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_28": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_29": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_30": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_32": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_33": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_34": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_36": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_7": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_8": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Seven_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Seven_12": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Seven_13": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Seven_14": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Seven_16": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Seven_18": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Seven_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Seven_20": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Seven_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Seven_6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Seven_7": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Seven_9": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Taro_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Taro_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Taro_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_10": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_12": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_14": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_16": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_17": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_18": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_19": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_20": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_22": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_24": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_25": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_26": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_27": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_29": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_30": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_31": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_32": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_33": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_34": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_35": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_36": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_37": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_38": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_39": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_43": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_44": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_46": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_47": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_48": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_49": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_51": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_8": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "BulletsFly_A_6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_12": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_29": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_41": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_45": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_49": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_53": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_54": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "ChineseOpera_A_9": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "DoubleAct_A_16": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "DoubleAct_A_17": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "DoubleAct_A_21": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "DoubleAct_A_7": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_1-1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_1-11": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_3-4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_3-6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_3-9": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_6-6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "Xiangsheng_A_8-1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_27": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_28": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_34": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_40": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_46": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Conan_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Shin_10": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Shin_13": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "anime_Shin_9": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_11": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_19": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_36": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_41": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_43": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_47": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_52": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_53": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_56": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_57": {
+   "HOTA": 2.279211529192759,
+   "DetA": 1.2987012987012987,
+   "AssA": 4.000000000000001,
+   "IDF1": 2.564102564102564,
+   "MOTA": 1.2987012987012987
+  },
+  "chouxiang_A_61": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_62": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_69": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_73": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_82": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "chouxiang_A_92": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_10": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_11": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_25": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_40": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "documentary_A_51": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_13": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_20": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_26": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_34": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_37": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_54": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_55": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "friends_7": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "group_A_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "interview_Z_15": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "interview_Z_6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_B_16": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_B_8": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_C_11": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "narration_C_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "office_A_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_10": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_11": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_12": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_32": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_35": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "opera_A_8": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_A_15": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_A_19": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_C_10": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_C_16": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_D_16": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_D_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "outdoor_D_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_21": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_29": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_7": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "peakyblinders_8": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "rap_replica_12": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "rap_replica_14": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "rap_replica_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "rap_replica_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "rap_replica_6": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_11": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_13": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_16": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_17": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_20": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_23": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "sherlock_31": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "shipindao_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "shipindao_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "small_A_10": {
+   "HOTA": 2.886751345948128,
+   "DetA": 2.0000000000000004,
+   "AssA": 4.166666666666666,
+   "IDF1": 3.9215686274509802,
+   "MOTA": 2.0
+  },
+  "small_A_17": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "small_A_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "small_A_9": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "special_test_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "special_test_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "special_test_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "stage_E_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Ace_11": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Ace_15": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Ace_16": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Ace_3": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_19": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_2": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Jinjia_21": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Seven_19": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Seven_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Taro_5": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_1": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_15": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_28": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_4": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_40": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_41": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_42": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  },
+  "tokusatsu_Tiga_50": {
+   "HOTA": 0.0,
+   "DetA": 0.0,
+   "AssA": 0.0,
+   "IDF1": 0.0,
+   "MOTA": 0.0
+  }
+ }
+}

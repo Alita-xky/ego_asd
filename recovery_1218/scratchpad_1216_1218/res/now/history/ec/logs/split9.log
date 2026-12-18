@@ -1,0 +1,15 @@
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/miniconda3/envs/Pytorch-2.7.1/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+old train ['EC_S05_R0', 'EC_S05_R1', 'EC_S06_R0', 'EC_S07_R0', 'EC_S07_R1', 'EC_S08_R0', 'EC_S08_R1', 'EC_S09_R0', 'EC_S09_R1', 'EC_S10_R0', 'EC_S10_R1', 'EC_S10_R2', 'EC_S11_R0', 'EC_S11_R1', 'EC_S11_R2', 'EC_S11_R3'] 
+old val ['EC_S04_R0', 'EC_S04_R1', 'EC_S12_R0'] 
+new train ['EC_S04_R0', 'EC_S04_R1', 'EC_S05_R0', 'EC_S05_R1', 'EC_S06_R0', 'EC_S07_R0', 'EC_S07_R1', 'EC_S08_R0', 'EC_S08_R1', 'EC_S09_R0', 'EC_S09_R1', 'EC_S10_R0', 'EC_S10_R1', 'EC_S10_R2', 'EC_S11_R0', 'EC_S11_R1', 'EC_S11_R2', 'EC_S11_R3', 'EC_S12_R0']
+feats train rows 72306 (72306, 5, 1536) float16
+fvalid train rows 72306 (72306, 5) bool
+speech train rows 72306 (72306, 8, 2560) float16
+SPLIT9 OK train samples 72306 (old train 54767 + val 17539 )
