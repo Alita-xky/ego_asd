@@ -32,10 +32,15 @@ ec() {
          HF_HOME=$R/hf HF_HUB_OFFLINE=1 OMP_NUM_THREADS=2
   waitp "avsl.easycom_prep --session"
   n=$(grep -l SESSION_DONE $E/logs/prep_*.log | wc -l); [ "$n" = 12 ] || { log "ec: prep only $n/12 sessions, stop"; return 1; }
-  python -m avsl.easycom_prep --meta > $E/logs/meta.log 2>&1 || { log "ec: meta failed, stop"; return 1; }
-  log "ec: EC_STAGE6_DONE 12/12 + meta"
-  m=$(feats $E/dfeat $E/wfeat $E/logs "train val test" --dolphin_dir $DOLPHIN_DIR) || { log "ec: stage 7 $m, stop"; return 1; }
-  log "ec: EC_STAGE7_DONE $m"
+  if [ "$(ls $E/dfeat/*_done_* 2>/dev/null | wc -l)" = $((3 * NS)) ] && [ "$(ls $E/wfeat/*_done_* 2>/dev/null | wc -l)" = $((3 * NS)) ]; then
+    log "ec: stage 6 meta + stage 7 already done, resume at split9"     # never rebuild the meta under finished features
+  else
+    python -m avsl.easycom_prep --meta > $E/logs/meta.log 2>&1 || { log "ec: meta failed, stop"; return 1; }
+    log "ec: EC_STAGE6_DONE 12/12 + meta"
+    m=$(feats $E/dfeat $E/wfeat $E/logs "train val test" --dolphin_dir $DOLPHIN_DIR) || { log "ec: stage 7 $m, stop"; return 1; }
+    log "ec: EC_STAGE7_DONE $m"
+  fi
+  export E    # ec_split9 reads $E
   EGO_META=$E/meta python -m avsl.ec_split9 > $E/logs/split9.log 2>&1
   grep -q "SPLIT9 OK" $E/logs/split9.log || { log "ec: split9 failed, stop"; return 1; }
   log "ec: EC_STAGE8_DONE $(grep SPLIT9 $E/logs/split9.log)"
@@ -62,7 +67,7 @@ ego() {
   export DOLPHIN_DIR=$R/third_party/dolphin HF_HOME=$R/hf HF_HUB_OFFLINE=1 OMP_NUM_THREADS=2 EGO_MODELS=$R/models \
          ASD_CACHE=$R/asd_cache EGO_WORK=$R/work EGO_OUT=$R/out EGO_KEEP=$R/labels_out
   waitp "labels.batch --workers"
-  st=$(tail -1 $R/batch/STATUS); echo "$st" | grep -q " ok=63 fail=0 total=63" || { log "ego: labels batch not clean: $(echo $st | cut -c1-120), stop"; return 1; }
+  st=$(tail -1 $R/batch/STATUS); echo "$st" | grep -qE "ok=63 fail=(0|\[\])" || { log "ego: labels batch not clean: $(echo $st | cut -c1-120), stop"; return 1; }
   ls $R/avsl_cache/*/DONE > /dev/null 2>&1 || { log "ego: avsl_cache has no DONE marks, stop"; return 1; }
   log "ego: EGO_LABELS_DONE $(echo $st | cut -c1-80)"
   L=$R/feat_logs; mkdir -p $L
@@ -75,8 +80,13 @@ ego() {
   touch $F/ego.ok
 }
 
-log "start (cards 0-$((NS - 1)))"
-ec > $F/ec.log 2>&1 & e4d > $F/e4d.log 2>&1 & ego > $F/ego.log 2>&1 & wait
+# usage: m3_chain.sh [branch ...]  (default ec e4d ego); a branch not named is waited for through its flag file
+RUN=${*:-ec e4d ego}
+log "start (cards 0-$((NS - 1))) run: $RUN"
+for b in $RUN; do $b > $F/$b.log 2>&1 & done
+for b in ec e4d ego; do case " $RUN " in *" $b "*) ;; *)
+  ( while [ ! -f $F/$b.ok ]; do grep -q "m3_chain: $b: .*stop$" $LOG && exit 1; sleep 60; done ) & ;; esac; done
+wait
 for b in ec e4d ego; do [ -f $F/$b.ok ] || { log "branch $b not ok, no training started"; exit 1; }; done
 
 . $R/zhao_env.sh > /dev/null 2>&1
