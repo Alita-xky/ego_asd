@@ -248,7 +248,29 @@ def run_view(ci, p):
           f'face-frames {sum(len(t["frames"]) for t in tracks)}  time det {t_det:.0f}s crop {t_crop:.0f}s total {t_all:.0f}s', flush=True)
 
 
+def view_done(conv, p):
+    """faces_P<p>.npz is there and readable (a run killed while saving leaves a broken file)."""
+    f = workdir(conv) + f'/faces_P{p}.npz'
+    try:
+        with np.load(f, allow_pickle=True) as z:
+            return int(z['n']) > 0 and len(z['tracks']) >= 0
+    except Exception:
+        return False
+
+
 if __name__ == '__main__':
-    ci = conv_info(sys.argv[1])
-    for p in ([int(x) for x in sys.argv[2:]] or ci['cams']):
+    # 12-19: views of one conversation run as parallel processes (FACES_PAR=1, the batch sets it) and a view whose
+    # npz is already complete is skipped (FACES_REDO=1 forces a redo). Per-view results are unchanged.
+    ci = conv_info(sys.argv[1]); conv = sys.argv[1]
+    ps = [int(x) for x in sys.argv[2:]] or ci['cams']
+    if os.environ.get('FACES_REDO') != '1':
+        skip = [p for p in ps if view_done(conv, p)]
+        if skip:
+            print(f'skip finished views {skip}', flush=True)
+        ps = [p for p in ps if p not in skip]
+    if os.environ.get('FACES_PAR') == '1' and len(sys.argv) == 2 and len(ps) > 1:
+        import subprocess
+        procs = [subprocess.Popen([sys.executable, '-m', 'labels.faces', conv, str(p)]) for p in ps]
+        sys.exit(max(pr.wait() for pr in procs))
+    for p in ps:
         run_view(ci, p)
