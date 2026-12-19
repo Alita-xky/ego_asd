@@ -18,12 +18,7 @@ fail=0
 # 1 venv
 [ -x $R/venv/bin/python ] || $BASE/bin/python -m venv --system-site-packages $R/venv
 . $R/venv/bin/activate
-$BASE/bin/pip freeze | grep -v ' @ ' | grep -viE '^(transformers|tokenizers|huggingface.hub|safetensors)=' > $R/base_constraints.txt
-PKGS="onnx onnx2torch opencv-python-headless soundfile scipy python_speech_features scikit-learn pandas tqdm transformers==4.46.3 \
-  einops beartype vector_quantize_pytorch taylor_series_linear_attention huggingface_hub safetensors imageio-ffmpeg \
-  pyannote.core pyannote.metrics pyyaml"
-pip install -q --timeout 30 --retries 10 -c $R/base_constraints.txt $PKGS || \
-  pip install -q --timeout 30 --retries 10 -i https://pypi.tuna.tsinghua.edu.cn/simple -c $R/base_constraints.txt $PKGS || { echo PIP_FAIL; fail=1; }
+bash $R/code/setup/m3/pip_m3.sh || fail=1   # 12-19: the first try (whole env pinned) failed: opencv 5.0 vs numpy 1.26, pyannote backtracking
 
 # 2 model weights
 mkdir -p $R/models/gatefusion; cd $R/models
