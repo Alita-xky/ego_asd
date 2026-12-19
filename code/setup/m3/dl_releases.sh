@@ -60,4 +60,6 @@ x egocom_audio_only $R/egocom/egocom_audio_only & p1=$!
 x egocom720p $R/egocom/egocom720p & p2=$!
 x EasyComDataset $R/easycom/data & p3=$!
 nf=0; for p in $p1 $p2 $p3; do wait $p || nf=$((nf + 1)); done
+# the audio archive holds one more egocom_audio_only/ level plus a macOS ._ file; labels/common.py wants the wavs flat
+d=$R/egocom/egocom_audio_only; [ -d $d/egocom_audio_only ] && { rm -f $d/egocom_audio_only/._*; mv $d/egocom_audio_only/*.wav $d/ && rmdir $d/egocom_audio_only; }
 [ $nf = 0 ] && say "DL_ALL_DONE" || say "DL_FAIL extraction failed for $nf archives"
