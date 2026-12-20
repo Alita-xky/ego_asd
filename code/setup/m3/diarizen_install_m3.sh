@@ -14,7 +14,9 @@ set -x
 pip install -U pip wheel setuptools
 pip install torch==2.5.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu || pip install torch==2.5.1 torchaudio==2.5.1
 grep -v -E "^torch|onnxruntime-gpu|jupyterlab|pre-commit|pesq|pystoi|openpyxl|tensorboard|thop|matplotlib" $A/DiariZen/requirements.txt > $A/req_trim.txt
-grep -v -E "^torch" $A/DiariZen/constraints.txt > $A/constraints_trim.txt 2>/dev/null || : > $A/constraints_trim.txt
+# keep DiariZen's pins but with torch / torchaudio 2.5.1 (12-21: dropping the pin let pip pull torch 2.16, whose torchaudio
+# has no AudioMetaData -> the bundled pyannote fails to import)
+sed -E 's/^torch==.*/torch==2.5.1/; s/^torchaudio==.*/torchaudio==2.5.1/; /^torchvision==/d' $A/DiariZen/constraints.txt > $A/constraints_trim.txt
 pip install -r $A/req_trim.txt -c $A/constraints_trim.txt
 ( cd $A/DiariZen && pip install -e . -c $A/constraints_trim.txt )
 ( cd $A/DiariZen/pyannote-audio && pip install -e . -c $A/constraints_trim.txt )

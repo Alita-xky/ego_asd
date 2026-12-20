@@ -30,7 +30,9 @@ for b in lightasd_ft_m3 talknet_ft_m3; do
   while ! grep -q "base_ft: $b infer done" $P; do grep -q "base_ft: FAIL" $P && { say "FAIL base_ft"; exit 1; }; sleep 300; done
   say "$b start"; one $b; say "$b done"
 done
-while ! grep -q "diarizen: end" $P; do grep -q "diarizen: FAIL" $P && { say "FAIL diarizen, no combo"; exit 1; }; sleep 300; done
+# the LAST "diarizen:" line decides (the first DiariZen launch failed 12-21 01:40 and was rerun); a FAIL with nothing running = stop
+while ! grep "diarizen: " $P | tail -1 | grep -q "diarizen: end"; do
+  grep "diarizen: " $P | tail -1 | grep -q FAIL && ! pgrep -f "diarizen_run_m3.sh" > /dev/null && { say "FAIL diarizen, no combo"; exit 1; }; sleep 300; done
 ( export AVSL_CACHE=$R/ec/avsl_cache EGO_ROOT=$R/ec/root EGO_META=$R/ec/meta9
   python3 audio_only/ao_asd_combo.py --tag diarizen_v2 --s1 $R/s1x/ASDC_talknet_ft_m3 --name combo_diarizen_talknet --out $R/ident/combo > $R/base/logs/combo.log 2>&1
   grep ^COMBO $R/base/logs/combo.log | while read l; do say "$l"; done
