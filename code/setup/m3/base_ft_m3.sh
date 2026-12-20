@@ -7,8 +7,8 @@
 CARD=${1:-0}; R=/home/ma-user/modelarts/user-job-dir/ego_asd; P=$R/pipeline.log; A=$R/base/runs; L=$R/base/logs; E=$R/ego4d
 mkdir -p $A $L
 say() { echo "$(date +%m-%d_%H:%M) base_ft: $*" >> $P; }
-sleep 60; while pgrep -f "avsl.asd_crops" > /dev/null; do sleep 120; done      # the first Ego4D crop runs failed (rc=1 lines):
-for s in egocom easycom9 ego4d ego4d_det; do                                    # the LAST line of each source must be rc=0
+sleep 60; while pgrep -f "avsl.asd_crops" > /dev/null; do sleep 120; done; sleep 60   # (+60 s: the rc line is written just after the process ends)
+for s in egocom easycom9 ego4d ego4d_det; do       # the first Ego4D crop runs failed (rc=1 lines): the LAST line of each source must be rc=0
   grep "base_crops: $s rc=" $P | tail -1 | grep -q "rc=0" || { say "FAIL crops $s"; exit 1; }
 done
 say "crops ok, training on card $CARD"

@@ -27,7 +27,8 @@ one() {  # b
   say "ASDC_$b ego4d_det $(python3 -m avsl.ego4d_der --src ego4d_det --pred $O/FULL_ego4d_det_pred.json --idx $S/idx --split test 2>&1 | grep EGO4D_DER | tail -1)"
 }
 for b in lightasd_ft_m3 talknet_ft_m3; do
-  while ! grep -q "base_ft: $b infer done" $P; do grep -q "base_ft: FAIL" $P && { say "FAIL base_ft"; exit 1; }; sleep 300; done
+  while ! grep -q "base_ft: $b infer done" $P; do      # the LAST base_ft line decides (12-21 02:05 a false FAIL from a race, rerun)
+    grep "base_ft: " $P | tail -1 | grep -q FAIL && ! pgrep -f "base_ft_m3.sh" > /dev/null && { say "FAIL base_ft"; exit 1; }; sleep 300; done
   say "$b start"; one $b; say "$b done"
 done
 # the LAST "diarizen:" line decides (the first DiariZen launch failed 12-21 01:40 and was rerun); a FAIL with nothing running = stop
