@@ -5,7 +5,7 @@
 CARD=$1; N=${2:-C2}; NPW=${3:-30}; R=/home/ma-user/modelarts/user-job-dir/ego_asd; . $R/zhao_env.sh >/dev/null 2>&1; cd $R/code; export AVSL_LAGS=66 AVSL_NP=$NPW
 export EGO_MODELS=$R/models HF_HOME=$R/hf HF_HUB_OFFLINE=1 DOLPHIN_DIR=$R/third_party/dolphin EGO_OUT=$R/labels_out
 P=$R/percep/clean_chain.log; J=$R/percep/$N; S1=$R/s1x/${N}_s1; OLD=$R/s1x/J4E9_W3_s1/idx; ALL=egocom,easycom9,ego4d; E=$R/ego4d; O=$R/ident/$N
-G=$R/ec/trackgt; TE=$R/ec/trackeval; mkdir -p $O $S1/idx
+G=$R/ec/trackgt; TE=$R/ec/trackeval; mkdir -p $O $S1/idx $TE
 say() { echo "$(date +%m-%d_%H:%M) $N $*" >> $P; }
 dev() { ASCEND_RT_VISIBLE_DEVICES=$CARD "$@"; }
 ck=$(python3 -c "import json;print(json.load(open('$J/test.json'))['ckpt'])") || { say "FAIL no test.json (training not finished?)"; exit 1; }
