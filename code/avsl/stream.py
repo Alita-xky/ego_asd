@@ -5,7 +5,8 @@ the NP windows before it and to its own, never to later windows -> the online sy
 span). Every face token carries a lane id = its head track within the chunk (lane numbers drawn at random in training),
 so the model knows which past face tokens are the same head.
 Outputs per window: each face speaks / the wearer speaks / someone off-screen speaks / anyone speaks (the four of the
-12-17 clean version); no direction head, no per-face lag evidence.
+12-17 clean version); no direction head, no per-face lag evidence (--lage 1, 12-20: + avsl.perception's per-face lag
+evidence = GCC-PHAT energy at the lag each face's box position implies, as in P7; ckpts without the arg load as lage 0).
 Training items = chunks of TC consecutive windows of one view (chunk starts shifted by a random offset every epoch),
 every window of the chunk supervised. Test / export = chunks overlapping by NP windows, outputs taken where the window
 has its full past ("fresh"). Loss, selection, early stopping, lr: avsl.perception's (face BCE + cand BCE + speech BCE;
@@ -27,7 +28,7 @@ R = J.R; SRC = J.SRC
 TC = int(os.environ.get('AVSL_TC', 64))        # windows per chunk (12.8 s)
 NP = int(os.environ.get('AVSL_NP', 30))        # past windows a window may attend to (30 = 6 s)
 STEP, NLANE = 5, 16
-KEYS = ('gcc', 'faces', 'fvalid', 'box', 'speech', 'flabel', 'wearer', 'off', 'state', 'dir', 'cfg', 'w')
+KEYS = ('gcc', 'faces', 'fvalid', 'box', 'speech', 'flabel', 'wearer', 'off', 'state', 'dir', 'cfg', 'w', 'flag')
 
 
 class Chunks(Dataset):
@@ -65,7 +66,7 @@ class Chunks(Dataset):
         for key in KEYS:
             x = torch.stack([s[key] for s in ss])
             if m < TC:
-                pad = torch.full((TC - m,) + tuple(x.shape[1:]), -1 if key in ('flabel', 'dir') else 0, dtype=x.dtype); x = torch.cat([x, pad])
+                pad = torch.full((TC - m,) + tuple(x.shape[1:]), -1 if key in ('flabel', 'dir', 'flag') else 0, dtype=x.dtype); x = torch.cat([x, pad])
             out[key] = x
         base = self.base; tid = np.full((TC, K), -1, np.int64)                  # head track per slot -> lane within the chunk
         for j, i in enumerate(range(i0, i1)):
@@ -100,9 +101,9 @@ class Block(nn.Module):
 
 
 class Stream(nn.Module):
-    def __init__(self, speech=2560, nhead=4, nlayer=2):
-        super().__init__()
-        self.p = Perception(1536, in_ch=NPAIR, ndir=0, speech=speech, ncfg=0, lage=0, nspk=0); self.p.keep_tokens = True
+    def __init__(self, speech=2560, nhead=4, nlayer=2, lage=0):
+        super().__init__(); self.use_lage = bool(lage)
+        self.p = Perception(1536, in_ch=NPAIR, ndir=0, speech=speech, ncfg=0, lage=lage, nspk=0); self.p.keep_tokens = True
         self.ttype, self.lane = nn.Embedding(3, D), nn.Embedding(NLANE, D)
         self.blocks = nn.ModuleList([Block(D, nhead) for _ in range(nlayer)])
         self.rel = nn.Parameter(torch.zeros(nlayer, nhead, NP + 1))           # bias per "how many windows back"
@@ -115,7 +116,8 @@ class Stream(nn.Module):
 
     def forward(self, b):
         B, Tn = b['gcc'].shape[:2]; fl = lambda x: x.reshape(B * Tn, *x.shape[2:])
-        self.p(fl(b['gcc']), fl(b['faces']), fl(b['fvalid']), fl(b['box']), fl(b['speech']))     # per-window fusion
+        self.p(fl(b['gcc']), fl(b['faces']), fl(b['fvalid']), fl(b['box']), fl(b['speech']),
+               flag=fl(b['flag']) if self.use_lage else None)                                    # per-window fusion
         tk = self.p.last; a = tk['a'].view(B, Tn, 1, D); s = tk['s'].view(B, Tn, 1, D); f = tk['f'].view(B, Tn, K, D)
         tok = torch.cat([a + self.ttype.weight[0], s + self.ttype.weight[1], f + self.ttype.weight[2] + self.lane(b['lane'])], 2)
         W = K + 2; L = Tn * W; x = tok.reshape(B, L, D)
@@ -165,7 +167,8 @@ def make(a, ck=None):
     sd = torch.load(ck, map_location='cpu') if ck else None; ar = (sd.get('args') or {}) if sd else {}
     for name, have in (('lags', LAGS), ('tc', TC), ('np', NP)):
         if sd and ar.get(name, have) != have: raise RuntimeError(f'checkpoint {name}={ar.get(name)}, this process has {have}')
-    model = Stream(speech=2560 if a.speech else 0, nlayer=int(ar.get('nlayer', getattr(a, 'nlayer', 2)))).to(a.device)
+    lage = int(ar.get('lage', 0)) if sd else int(getattr(a, 'lage', 0))     # 12-20: travels with the checkpoint
+    model = Stream(speech=2560 if a.speech else 0, nlayer=int(ar.get('nlayer', getattr(a, 'nlayer', 2))), lage=lage).to(a.device)
     if sd: model.load_state_dict(sd['model'])
     return model
 
@@ -271,6 +274,7 @@ def main():
     a.add_argument('--mode', default='train', choices=['train', 'export']); a.add_argument('--device', default='npu:0')
     a.add_argument('--out', required=True); a.add_argument('--srcs', default='egocom,easycom9,ego4d'); a.add_argument('--test_srcs', default='')
     a.add_argument('--speech', type=int, default=1); a.add_argument('--nlayer', type=int, default=2)
+    a.add_argument('--lage', type=int, default=0, help='12-20: 1 = per-face lag evidence (P7) in the per-window fusion')
     a.add_argument('--lam_cand', type=float, default=1.0); a.add_argument('--lam_dir', type=float, default=0.0); a.add_argument('--lam_spk', type=float, default=1.0)
     a.add_argument('--bs', type=int, default=8, help='chunks per step (x TC windows)'); a.add_argument('--lr', type=float, default=5e-5); a.add_argument('--wd', type=float, default=1e-5)
     a.add_argument('--epochs', type=int, default=50); a.add_argument('--patience', type=int, default=10); a.add_argument('--min_delta', type=float, default=0.001)
