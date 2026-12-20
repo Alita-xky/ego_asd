@@ -83,7 +83,7 @@ def main():
                         if q in vis: dets.append([str(q), round(float(box_az(cal, d['box'][i, vis[q]])), 2), 'face']); continue
                         if q in last and yn is not None:
                             az0, y0 = last[q]; dets.append([str(q), round(float(wrap(az0 - wrap(yn - y0))), 2), 'off']); continue
-                    else: pred.add(l)
+                    else: pred.add(10**6 + cl.index(l))   # 12-21: int id like the linked persons (score_view sorts ints), never a real cid
                     if d['gref'] is not None and np.isfinite(d['gref'][i]):
                         dets.append([str(q if q is not None else l), round(audio_az(cal, float(d['gref'][i])), 2), 'off'])
                 P.append(pred); Gt.append({int(q) for q in d['talk'][i] if q >= 0}); L.append([k, dets])

@@ -29,13 +29,14 @@ def main():
             f = f'{A}/out/{a.tag}/{src}/{int(v)}.rttm'
             if not os.path.exists(f): print('MISSING', f); continue
             turns = rttm(f); nv += 1
+            lm = {l: 10**6 + j for j, l in enumerate(sorted({t[2] for t in turns}))}   # 12-21: int ids (score_view adds the int wearer id), never equal to a gt pid
             rows = np.where(d['vi'] == v)[0]; rows = rows[np.argsort(d['k'][rows])]
             P = []
             for i in rows:
                 t0 = d['k'][i] / 25.0 - 0.1; t1 = t0 + 0.2; lab = {}
                 for s, e, l in turns:
                     ov = min(e, t1) - max(s, t0)
-                    if ov > 0: lab[l] = lab.get(l, 0) + ov
+                    if ov > 0: lab[lm[l]] = lab.get(lm[l], 0) + ov
                 P.append({l for l, ov in lab.items() if ov >= 0.1})
             G = [{int(q) for q in d['talk'][i] if q >= 0} for i in rows]
             s = score_view(P, G, [None] * len(rows), d, rows)
