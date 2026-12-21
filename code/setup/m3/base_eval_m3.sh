@@ -29,13 +29,14 @@ one() {  # b
 # 12-21 user: online face linking (avsl.ident_link --online 1 -> link_arc_on, made by online_link_m3.sh) for C2L and every row here
 until grep -q "online_link: linked" $P; do grep "online_link: " $P | tail -1 | grep -q FAIL && { say "FAIL online_link"; exit 1; }; sleep 300; done
 wait_one() {  # b: wait for its "infer done" line, then score it (the LAST base_ft line decides; 12-21 02:05 a false FAIL from a race, rerun)
+  grep -q "base_eval: $1 done" $P && return 0       # already scored (restart)
   while ! grep -q "base_ft: $1 infer done" $P; do
     grep "base_ft: " $P | tail -1 | grep -q FAIL && ! pgrep -f "base_ft_m3.sh" > /dev/null && { say "FAIL base_ft"; exit 1; }; sleep 300; done
   say "$1 start"; one $1; say "$1 done"
 }
 wait_one talknet_ft_m3            # 12-21 14:02 TalkNet stopped first -> its row and the combo first, Light-ASD last
 # the LAST "diarizen:" line decides (the first DiariZen launch failed 12-21 01:40 and was rerun); a FAIL with nothing running = stop
-while ! grep "diarizen: " $P | tail -1 | grep -q "diarizen: end"; do
+while ! grep "diarizen: " $P | tail -1 | grep -qE "diarizen: (end|scored rc=0)"; do   # 12-21 05:28 rescoring added a "scored" line after "end"
   grep "diarizen: " $P | tail -1 | grep -q FAIL && ! pgrep -f "diarizen_run_m3.sh" > /dev/null && { say "FAIL diarizen, no combo"; exit 1; }; sleep 300; done
 ( export AVSL_CACHE=$R/ec/avsl_cache EGO_ROOT=$R/ec/root EGO_META=$R/ec/meta9
   python3 audio_only/ao_asd_combo.py --tag diarizen_v2 --s1 $R/s1x/ASDC_talknet_ft_m3 --name combo_diarizen_talknet --out $R/ident/combo > $R/base/logs/combo.log 2>&1
