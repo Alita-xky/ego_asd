@@ -18,14 +18,16 @@ one() {  # b
   ( export AVSL_CACHE=$R/ec/avsl_cache EGO_ROOT=$R/ec/root EGO_META=$R/ec/meta9
     for src in easycom9 egocom; do
       if [ $src = easycom9 ]; then cal=$G/box2az.json; gt=$G/easycom9_test_gt.json; else cal=$G/egocom_box2az_v2.json; gt=$G/egocom_test_gt_v3.json; fi
-      python3 -m avsl.memory --srcs $src --s1 $S --idx $S/idx --proj $R/ident/proj1/proj.pt --save_tracks $cal --video_yaw $R/ec/meta9/video_yaw_v2.json --out $O --name FULL 2>&1 | grep "^MEMORY $src {" | sed "s/^/ASDC_$b /" >> $P
+      python3 -m avsl.memory --srcs $src --s1 $S --idx $S/idx --proj $R/ident/proj1/proj.pt --link_suffix _on --save_tracks $cal --video_yaw $R/ec/meta9/video_yaw_v2.json --out $O --name FULL 2>&1 | grep "^MEMORY $src {" | sed "s/^/ASDC_$b /" >> $P
       python3 -m avsl.track_eval --gt $gt --pred $O/FULL_${src}_tracks.json --thr 20 --out $TE/ASDC_${b}_$src 2>&1 | grep TRACKEVAL | sed "s/^/ASDC_$b /" >> $P
     done )
-  python3 -m avsl.memory --srcs ego4d --s1 $S --idx $S/idx --proj $R/ident/proj1/proj.pt --out $O --name FULL 2>&1 | grep "^MEMORY ego4d {" | sed "s/^/ASDC_$b /" >> $P
+  python3 -m avsl.memory --srcs ego4d --s1 $S --idx $S/idx --proj $R/ident/proj1/proj.pt --link_suffix _on --out $O --name FULL 2>&1 | grep "^MEMORY ego4d {" | sed "s/^/ASDC_$b /" >> $P
   say "ASDC_$b ego4d_ann $(python3 -m avsl.ego4d_der --pred $O/FULL_ego4d_pred.json --idx $S/idx --split test 2>&1 | grep EGO4D_DER | tail -1)"
-  python3 -m avsl.memory --srcs ego4d_det --s1 $S --idx $S/idx --proj $R/ident/proj1/proj.pt --out $O --name FULL 2>&1 | grep "^MEMORY ego4d_det {" | sed "s/^/ASDC_$b /" >> $P
+  python3 -m avsl.memory --srcs ego4d_det --s1 $S --idx $S/idx --proj $R/ident/proj1/proj.pt --link_suffix _on --out $O --name FULL 2>&1 | grep "^MEMORY ego4d_det {" | sed "s/^/ASDC_$b /" >> $P
   say "ASDC_$b ego4d_det $(python3 -m avsl.ego4d_der --src ego4d_det --pred $O/FULL_ego4d_det_pred.json --idx $S/idx --split test 2>&1 | grep EGO4D_DER | tail -1)"
 }
+# 12-21 user: online face linking (avsl.ident_link --online 1 -> link_arc_on, made by online_link_m3.sh) for C2L and every row here
+until grep -q "online_link: linked" $P; do grep "online_link: " $P | tail -1 | grep -q FAIL && { say "FAIL online_link"; exit 1; }; sleep 300; done
 for b in lightasd_ft_m3 talknet_ft_m3; do
   while ! grep -q "base_ft: $b infer done" $P; do      # the LAST base_ft line decides (12-21 02:05 a false FAIL from a race, rerun)
     grep "base_ft: " $P | tail -1 | grep -q FAIL && ! pgrep -f "base_ft_m3.sh" > /dev/null && { say "FAIL base_ft"; exit 1; }; sleep 300; done

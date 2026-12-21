@@ -30,11 +30,12 @@ def rttm(f): return [(float(p[3]), float(p[3]) + float(p[4]), p[7]) for p in (l.
 def main():
     g = argparse.ArgumentParser(); g.add_argument('--tag', default='diarizen_v2'); g.add_argument('--s1', required=True)
     g.add_argument('--name', default='combo'); g.add_argument('--out', default=f'{R}/ident/combo')
-    g.add_argument('--video_yaw', default=f'{R}/ec/meta9/video_yaw_v2.json'); a = g.parse_args(); os.makedirs(a.out, exist_ok=True)
+    g.add_argument('--video_yaw', default=f'{R}/ec/meta9/video_yaw_v2.json'); g.add_argument('--link_suffix', default='_on', help='12-21: online face linking')
+    a = g.parse_args(); os.makedirs(a.out, exist_ok=True)
     vyaw = json.load(open(a.video_yaw))
     for src in ['easycom9', 'egocom']:
         cal = json.load(open(CFG[src][0])); idx = f'{a.s1}/idx'
-        d = load(src, 'test', a.s1, idx, '', '', '', 'arc'); d = extra_inputs(d, src, 'test', a.s1, '')
+        d = load(src, 'test', a.s1, idx, '', '', '', 'arc', a.link_suffix); d = extra_inputs(d, src, 'test', a.s1, '')
         V = base_of(src, 'test').views; names = [os.path.basename(os.path.dirname(v.dir)) for v in V]
         if len(names) != len(set(names)): names = [os.path.basename(os.path.dirname(v.dir)) + '/' + os.path.basename(v.dir) for v in V]
         tot, tracks, nmap, nw = {}, {}, [0, 0], 0
