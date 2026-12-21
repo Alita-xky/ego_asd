@@ -28,11 +28,12 @@ one() {  # b
 }
 # 12-21 user: online face linking (avsl.ident_link --online 1 -> link_arc_on, made by online_link_m3.sh) for C2L and every row here
 until grep -q "online_link: linked" $P; do grep "online_link: " $P | tail -1 | grep -q FAIL && { say "FAIL online_link"; exit 1; }; sleep 300; done
-for b in lightasd_ft_m3 talknet_ft_m3; do
-  while ! grep -q "base_ft: $b infer done" $P; do      # the LAST base_ft line decides (12-21 02:05 a false FAIL from a race, rerun)
+wait_one() {  # b: wait for its "infer done" line, then score it (the LAST base_ft line decides; 12-21 02:05 a false FAIL from a race, rerun)
+  while ! grep -q "base_ft: $1 infer done" $P; do
     grep "base_ft: " $P | tail -1 | grep -q FAIL && ! pgrep -f "base_ft_m3.sh" > /dev/null && { say "FAIL base_ft"; exit 1; }; sleep 300; done
-  say "$b start"; one $b; say "$b done"
-done
+  say "$1 start"; one $1; say "$1 done"
+}
+wait_one talknet_ft_m3            # 12-21 14:02 TalkNet stopped first -> its row and the combo first, Light-ASD last
 # the LAST "diarizen:" line decides (the first DiariZen launch failed 12-21 01:40 and was rerun); a FAIL with nothing running = stop
 while ! grep "diarizen: " $P | tail -1 | grep -q "diarizen: end"; do
   grep "diarizen: " $P | tail -1 | grep -q FAIL && ! pgrep -f "diarizen_run_m3.sh" > /dev/null && { say "FAIL diarizen, no combo"; exit 1; }; sleep 300; done
@@ -43,4 +44,5 @@ while ! grep "diarizen: " $P | tail -1 | grep -q "diarizen: end"; do
     if [ $src = easycom9 ]; then gt=$G/easycom9_test_gt.json; else gt=$G/egocom_test_gt_v3.json; fi
     python3 -m avsl.track_eval --gt $gt --pred $R/ident/combo/combo_diarizen_talknet_${src}_tracks.json --thr 20 --out $TE/combo_diarizen_talknet_$src 2>&1 | grep TRACKEVAL | sed "s/^/combo /" >> $P
   done )
+wait_one lightasd_ft_m3
 say end
