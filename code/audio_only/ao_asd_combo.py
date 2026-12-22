@@ -27,10 +27,38 @@ CFG = {'easycom9': (f'{G}/box2az.json', f'{G}/easycom9_test_gt.json'), 'egocom':
 def rttm(f): return [(float(p[3]), float(p[3]) + float(p[4]), p[7]) for p in (l.split() for l in open(f)) if p and p[0] == 'SPEAKER']
 
 
+def online_maps(d, rows, act):
+    """12-22 online: at each row, wearer cluster = the cluster with the highest mean wearer probability over ITS past
+    active rows (if > 0.5), and the cluster->person map = Hungarian on the co-occurrence counts accumulated so far
+    (the wearer cluster of that moment left out). Same rules as the offline version, past rows only."""
+    pw, C, order, WL, MP = {}, {}, {}, [], []; wl, mp, dirty = None, {}, False
+    for i, ls in zip(rows, act):
+        for l in ls:
+            order.setdefault(l, len(order)); x = pw.setdefault(l, [0.0, 0]); x[0] += float(d['pw'][i]); x[1] += 1
+        best = max(pw, key=lambda l: pw[l][0] / pw[l][1]) if pw else None
+        nwl = best if best is not None and pw[best][0] / pw[best][1] > 0.5 else None
+        dirty |= nwl != wl; wl = nwl
+        for s in range(K):
+            q = int(d['cid'][i, s])
+            if q < 0 or d['pf'][i, s] <= 0.5: continue
+            for l in ls: C[(l, q)] = C.get((l, q), 0) + 1; dirty = True
+        if dirty:
+            cl = sorted({l for l, _ in C} - {wl}); ps = sorted({q for _, q in C}); mp = {}
+            if cl and ps:
+                M = np.zeros((len(cl), len(ps)))
+                for (l, q), n in C.items():
+                    if l != wl: M[cl.index(l), ps.index(q)] = n
+                r, c = linear_sum_assignment(-M); mp = {cl[x]: ps[y] for x, y in zip(r, c) if M[x, y] > 0}
+            dirty = False
+        WL.append(wl); MP.append(mp)
+    return WL, MP, sorted(order, key=order.get)
+
+
 def main():
     g = argparse.ArgumentParser(); g.add_argument('--tag', default='diarizen_v2'); g.add_argument('--s1', required=True)
     g.add_argument('--name', default='combo'); g.add_argument('--out', default=f'{R}/ident/combo')
     g.add_argument('--video_yaw', default=f'{R}/ec/meta9/video_yaw_v2.json'); g.add_argument('--link_suffix', default='_on', help='12-21: online face linking')
+    g.add_argument('--online', type=int, default=0, help='12-22: wearer cluster and cluster->person map from the past rows only')
     a = g.parse_args(); os.makedirs(a.out, exist_ok=True)
     vyaw = json.load(open(a.video_yaw))
     for src in ['easycom9', 'egocom']:
@@ -49,26 +77,28 @@ def main():
                     ov = min(e, t1) - max(s, t0)
                     if ov > 0: lab[l] = lab.get(l, 0) + ov
                 act.append(sorted(l for l, o in lab.items() if o >= 0.1))
-            pw = {}
-            for i, ls in zip(rows, act):
-                for l in ls: pw.setdefault(l, []).append(float(d['pw'][i]))
-            wl = max(pw, key=lambda l: np.mean(pw[l])) if pw else None
-            if wl is not None and np.mean(pw[wl]) <= 0.5: wl = None
-            nw += wl is not None
-            cl = sorted({l for ls in act for l in ls} - {wl}); ps = sorted({int(q) for i in rows for q in d['cid'][i] if q >= 0})
-            C = np.zeros((len(cl), len(ps)))
-            for i, ls in zip(rows, act):
-                for s in range(K):
-                    q = int(d['cid'][i, s])
-                    if q < 0 or d['pf'][i, s] <= 0.5: continue
-                    for l in ls:
-                        if l != wl: C[cl.index(l), ps.index(q)] += 1
-            mp = {}
-            if len(cl) and len(ps):
-                r, c = linear_sum_assignment(-C); mp = {cl[x]: ps[y] for x, y in zip(r, c) if C[x, y] > 0}
-            nmap[0] += len(mp); nmap[1] += len(cl)
+            if a.online: WL, MP, cl = online_maps(d, rows, act)
+            else:
+                pw = {}
+                for i, ls in zip(rows, act):
+                    for l in ls: pw.setdefault(l, []).append(float(d['pw'][i]))
+                wl = max(pw, key=lambda l: np.mean(pw[l])) if pw else None
+                if wl is not None and np.mean(pw[wl]) <= 0.5: wl = None
+                cl = sorted({l for ls in act for l in ls} - {wl}); ps = sorted({int(q) for i in rows for q in d['cid'][i] if q >= 0})
+                C = np.zeros((len(cl), len(ps)))
+                for i, ls in zip(rows, act):
+                    for s in range(K):
+                        q = int(d['cid'][i, s])
+                        if q < 0 or d['pf'][i, s] <= 0.5: continue
+                        for l in ls:
+                            if l != wl: C[cl.index(l), ps.index(q)] += 1
+                mp = {}
+                if len(cl) and len(ps):
+                    r, c = linear_sum_assignment(-C); mp = {cl[x]: ps[y] for x, y in zip(r, c) if C[x, y] > 0}
+                WL, MP = [wl] * len(rows), [mp] * len(rows)
+            nw += WL[-1] is not None if len(rows) else 0; nmap[0] += len(MP[-1]) if len(rows) else 0; nmap[1] += len(cl)
             P, Gt, L, last = [], [], [], {}
-            for i, ls in zip(rows, act):
+            for i, ls, wl, mp in zip(rows, act, WL, MP):
                 k = int(d['k'][i]); yn = yaw.get(k); vis = {}
                 for s in range(K):
                     q = int(d['cid'][i, s])

@@ -22,11 +22,14 @@ def rttm(f):
 
 
 def main():
-    g = argparse.ArgumentParser(); g.add_argument('--tag', required=True); a = g.parse_args(); res = {}
-    for src in ['easycom9', 'egocom']:
-        d = load(src, 'test', S1, I, CTX, '', CTX, 'oracle'); tot = {}; nv = 0
+    g = argparse.ArgumentParser(); g.add_argument('--tag', required=True)
+    g.add_argument('--split', default='test'); g.add_argument('--srcs', default='easycom9,egocom,ego4d')   # 12-22: val (EgoCom) to set online DiariZen's delta
+    g.add_argument('--root', default='', help='RTTM root (default <A>/out/<tag>)'); a = g.parse_args(); res = {}
+    root = a.root or f'{A}/out/{a.tag}'
+    for src in [x for x in ['easycom9', 'egocom'] if x in a.srcs.split(',')]:
+        d = load(src, a.split, S1, I, CTX, '', CTX, 'oracle'); tot = {}; nv = 0
         for v in np.unique(d['vi']):
-            f = f'{A}/out/{a.tag}/{src}/{int(v)}.rttm'
+            f = f'{root}/{src}/{int(v)}.rttm'
             if not os.path.exists(f): print('MISSING', f); continue
             turns = rttm(f); nv += 1
             lm = {l: 10**6 + j for j, l in enumerate(sorted({t[2] for t in turns}))}   # 12-21: int ids (score_view adds the int wearer id), never equal to a gt pid
@@ -45,10 +48,12 @@ def main():
         res[src] = dict(views=nv, DER=round((tot['miss'] + tot['fa'] + tot['conf']) / gt, 4), miss=round(tot['miss'] / gt, 4),
                         fa=round(tot['fa'] / gt, 4), conf=round(tot['conf'] / gt, 4), off_recall=round(tot['off_hit'] / max(tot['off_gt'], 1), 4))
         print('AUDIO_ONLY', a.tag, src, json.dumps(res[src]), flush=True)
+    if 'ego4d' not in a.srcs.split(',') or a.split != 'test':
+        json.dump(res, open(f'{A}/score_{a.tag}_{a.split}.json', 'w'), indent=1); return
     base = base_of('ego4d', 'test'); voice = ego4d_voice('test', I); metric = DiarizationErrorRate(); per = {}
     pooled = dict(total=0.0, miss=0.0, fa=0.0, conf=0.0)
     for v, V in enumerate(base.views):
-        f = f'{A}/out/{a.tag}/ego4d/{v}.rttm'
+        f = f'{root}/ego4d/{v}.rttm'
         if not os.path.exists(f): print('MISSING', f); continue
         conv, _ = conv_cam(V); dv = voice[conv]; dur = V.n / 25.0
         ref = Annotation()
