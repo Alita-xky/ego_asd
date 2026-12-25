@@ -93,7 +93,7 @@ def build(name, split_name, train, speech, degraded=False, src_w=1.0):
     base.src_w = src_w                                                  # 12-02: per-sample loss weight 'w' (perception --src_w)
     base.calib = json.load(open(c['calib'])) if c.get('calib') and os.path.exists(c['calib']) else None   # 12-04 grid labels + per-face lag
     base.azlab = load_azlab(c['azlab']) if c.get('azlab') and os.path.exists(c['azlab']) else None
-    sp = f"{c['speech']}/{split_name}_speech.npy" if speech else None
+    sp = f"{c['speech']}{os.environ.get('AVSL_SPEECH_SUFFIX', '')}/{split_name}_speech.npy" if speech else None   # 12-25 _c = online Whisper
     feats = os.environ.get(f'AVSL_FEATS_{name.upper()}', c['feats'])    # 12-03: fine-tuned DOLPHIN features live in another dir
     return Pad(WithFeats(base, f"{feats}/{split_name}_feats.npy", f"{feats}/{split_name}_fvalid.npy", 0, 1536, sp))
 

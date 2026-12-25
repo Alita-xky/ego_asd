@@ -43,7 +43,7 @@ def sig(x): return 1 / (1 + np.exp(-x))
 def load(src, split, s1, idx, s2, proj='', win='', link='oracle', suffix=''):
     ld = lambda n: np.load(f'{s1}/{src}_{split}_{n}.npy', mmap_mode='r')
     fl, st, fvalid = np.asarray(ld('fl'), np.float32), np.asarray(ld('st'), np.float32), np.asarray(ld('fvalid'), bool)
-    spk = np.asarray(np.load(f'{J.SPK[src]}/{split}_spk.npy', mmap_mode='r'), np.float32)
+    spk = np.asarray(np.load(f"{J.SPK[src]}{os.environ.get('AVSL_SPK_SUFFIX', '')}/{split}_spk.npy", mmap_mode='r'), np.float32)   # 12-25 _c = online (avsl.spk_causal)
     if proj:                                                         # learned identity space (avsl.ident_train)
         from .ident_train import load_proj
         spk = load_proj(proj)(spk)

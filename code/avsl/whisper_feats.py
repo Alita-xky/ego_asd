@@ -5,9 +5,15 @@ the two channels of audio16k.npy, /32768) is encoded in 30 s windows every 20 s 
 only context; Whisper's own log-mel, 128 bands), giving 50 Hz tokens. For a sample at frame k the 1.28 s centred on
 the frame (the DOLPHIN window) = 64 tokens are averaged into 8 time bins; per bin the output of encoder block 16 and
 the final (ln_post) output are stored side by side.
+NOTE (12-25): in that default mode a token sees 5-25 s of FUTURE audio through Whisper's attention, so the features are
+not online. --causal P (the online version): every sample is encoded on its own window = the past P s + the 0.64 s
+after the frame centre (= the end of the 1.28 s span; zeros before the recording start / after its end), and its 8
+bins are the last 64 tokens of that window -> nothing after centre + 0.64 s is ever seen (same look-ahead as DOLPHIN /
+GCC). Positional embedding = its first n entries. --half: encoder in float16 (speed; used with --causal).
 记什么: <out>/<split>_speech.npy [N, 8, 2560] float16  ([:, :, :1280] block 16, [:, :, 1280:] final)
 怎么用: python -m avsl.whisper_feats --init --out $R/wfeat          (once: creates the arrays)
         python -m avsl.whisper_feats --split train --shard 0 --nshards 6 --device npu:0 --out $R/wfeat
+        online: same with --causal 6 --half --out $R/wfeat_c  (training then reads it with AVSL_SPEECH_SUFFIX=_c)
 """
 import argparse, importlib.util, os, time
 import numpy as np, torch, torch.nn as nn, torch.nn.functional as F
@@ -35,11 +41,11 @@ class WhisperEnc(nn.Module):
 
     def forward(self, x):                                   # [B, 128, 3000] -> block MID output, final output [B, 1500, 1280]
         x = F.gelu(self.conv2(F.gelu(self.conv1(x)))).permute(0, 2, 1)
-        x = x + self.positional_embedding
+        x = x + self.positional_embedding[:x.shape[1]].to(x.dtype)
         for i, b in enumerate(self.blocks):
             x = b(x)
             if i + 1 == MID: mid = x
-        return mid, self.ln_post(x)
+        return mid, self.ln_post(x.to(self.ln_post.weight.dtype))
 
 
 def load_encoder(dev):
@@ -83,6 +89,33 @@ def view_tokens(enc, wav, dev, bs=4):
     return out
 
 
+def half_enc(enc):
+    """float16 encoder, LayerNorms kept in float32 (Whisper's LayerNorm runs on x.float(); the NPU kernel wants one dtype)"""
+    enc = enc.half()
+    for m in enc.modules():
+        if isinstance(m, nn.LayerNorm): m.float()
+    return enc
+
+
+@torch.no_grad()
+def causal_bins(enc, wav, ks, past_s, dev, half, bs=64):
+    """--causal: [len(ks), 8, 2560] float16; sample k = window [centre + 0.64 - past_s - 0.64 .. centre + 0.64] s."""
+    L = int(round((past_s + WIN_S / 2) * SR)); L -= L % 320; nt = L // 320; n = int(round(WIN_S * 50))
+    out = np.zeros((len(ks), NB, 2560), np.float16)
+    for b0 in range(0, len(ks), bs):
+        kb = ks[b0:b0 + bs]; x = np.zeros((len(kb), L), np.float32)
+        for i, k in enumerate(kb):
+            e = int(round(((k + 0.5) / FPS + WIN_S / 2) * SR)); s = e - L
+            a0, a1 = max(s, 0), min(e, len(wav))
+            if a1 > a0: x[i, a0 - s:a1 - s] = wav[a0:a1]
+        mel = log_mel(torch.from_numpy(x)).to(dev)
+        mid, fin = enc(mel.half() if half else mel)
+        assert mid.shape[1] == nt, (mid.shape, nt)
+        h = torch.stack((mid[:, -n:].float(), fin[:, -n:].float()), 2)          # [b, 64, 2, 1280]
+        out[b0:b0 + len(kb)] = h.reshape(len(kb), NB, n // NB, 2560).mean(2).half().cpu().numpy()
+    return out
+
+
 def sample_bins(tok, k):
     """[8, 2560] for the 1.28 s centred on frame k (zeros outside the recording)."""
     c = (k + 0.5) / FPS; j0 = int(round((c - WIN_S / 2) * 50)); n = int(round(WIN_S * 50))
@@ -95,6 +128,8 @@ def main():
     g = argparse.ArgumentParser(); g.add_argument('--out', required=True); g.add_argument('--split', default='train')
     g.add_argument('--shard', type=int, default=0); g.add_argument('--nshards', type=int, default=1)
     g.add_argument('--device', default='npu:0'); g.add_argument('--init', action='store_true'); g.add_argument('--init_splits', default='train,val,test'); g.add_argument('--limit', type=int, default=0)
+    g.add_argument('--causal', type=float, default=0, help='12-25 online features: past seconds per sample (0 = original 30 s windows)')
+    g.add_argument('--half', type=int, default=0); g.add_argument('--bs', type=int, default=64)
     a = g.parse_args(); os.makedirs(a.out, exist_ok=True)
     if a.init:
         for s in a.init_splits.split(','):              # Ego4D 11-28: test first, train/val later
@@ -110,12 +145,15 @@ def main():
     rows = {}
     for i, (vi, k) in enumerate(base.index): rows.setdefault(vi, []).append((i, k))
     enc = load_encoder(a.device); t0 = time.time(); done = 0
+    if a.half: enc = half_enc(enc)
     mine = [vi for vi in sorted(rows) if vi % a.nshards == a.shard][:a.limit or None]
     for vi in mine:
         V = base.views[vi]; d = V.dir
         wav = np.load(os.path.join(d, 'audio16k.npy'), mmap_mode='r').astype(np.float32).mean(1) / 32768.0
-        tok = view_tokens(enc, wav, a.device)
-        idx = np.array([i for i, _ in rows[vi]]); arr[idx] = np.stack([sample_bins(tok, k) for _, k in rows[vi]])
+        idx = np.array([i for i, _ in rows[vi]])
+        if a.causal: arr[idx] = causal_bins(enc, wav, [k for _, k in rows[vi]], a.causal, a.device, a.half, a.bs)
+        else:
+            tok = view_tokens(enc, wav, a.device); arr[idx] = np.stack([sample_bins(tok, k) for _, k in rows[vi]])
         done += 1; print(f'{a.split} shard {a.shard} view {done}/{len(mine)} samples {len(idx)} audio {len(wav) / SR:.0f}s '
                          f'{time.time() - t0:.0f}s', flush=True)
     arr.flush()
