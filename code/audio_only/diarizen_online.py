@@ -80,15 +80,15 @@ def do_seg(a):
     print('DZON_SEG_PART_DONE', a.part, flush=True)
 
 
-def cluster(z, delta):
+def cluster(z, delta, rho=RHO_UPDATE, tau=TAU_MIN_FR):
     """window-by-window diart-style assignment -> list of {local speaker: global id} per window"""
     from scipy.optimize import linear_sum_assignment
     d, E = z['seg'], z['emb'].astype(np.float32); C, F, K = d.shape
     cen = []; maps = []
     for c in range(C):
         e = E[c]; ok = ~np.isnan(e).any(1); n = np.linalg.norm(np.where(ok[:, None], e, 0), axis=1)
-        act = [k for k in range(K) if ok[k] and n[k] > 0 and d[c, :, k].sum() >= TAU_MIN_FR]
-        lng = {k for k in act if d[c, :, k].mean() >= RHO_UPDATE}
+        act = [k for k in range(K) if ok[k] and n[k] > 0 and d[c, :, k].sum() >= tau]
+        lng = {k for k in act if d[c, :, k].mean() >= rho}
         u = {k: e[k] / n[k] for k in act}; mp = {}
         if not cen:
             for k in act: cen.append(u[k].copy()); mp[k] = len(cen) - 1
@@ -111,11 +111,11 @@ def cluster(z, delta):
     return maps
 
 
-def emit(z, maps):
+def emit(z, maps, look=LOOK):
     """20 ms frames -> labels from the latest window with end <= t + LOOK -> RTTM turns"""
     d, ends, T, F = z['seg'], z['ends'], float(z['T']), int(z['F'])
     fs = 0.02; n = int(np.ceil(T / fs)); t = (np.arange(n) + 0.5) * fs
-    c = np.searchsorted(ends, t + LOOK, side='right') - 1                      # latest end <= t + LOOK
+    c = np.searchsorted(ends, t + look, side='right') - 1                      # latest end <= t + look
     lab = {}
     for i in range(n):
         ci = c[i]
@@ -136,16 +136,18 @@ def do_clus(a):
     for f in sorted(glob.glob(f'{A}/online/{a.split}/*/*.npz')):
         src, vi = f.split('/')[-2], os.path.basename(f)[:-4]
         if a.srcs and src not in a.srcs.split(','): continue
-        z = dict(np.load(f)); turns = emit(z, cluster(z, a.delta))
+        z = dict(np.load(f)); turns = emit(z, cluster(z, a.delta, a.rho, a.tau), a.look)
         o = f'{a.out}/{src}/{vi}.rttm'; os.makedirs(os.path.dirname(o), exist_ok=True)
         with open(o, 'w') as w:
             for s, e, g in turns: w.write(f'SPEAKER {src}_{vi} 1 {s:.3f} {e - s:.3f} <NA> <NA> spk{g} <NA> <NA>\n')
         n += 1
-    print('DZON_CLUS', a.split, a.delta, n, 'views ->', a.out, flush=True)
+    print('DZON_CLUS', a.split, a.delta, a.rho, a.tau, n, 'views ->', a.out, flush=True)
 
 
 if __name__ == '__main__':
     p = argparse.ArgumentParser(); p.add_argument('stage', choices=['seg', 'clus']); p.add_argument('--split', default='test')
     p.add_argument('--part', type=int, default=0); p.add_argument('--nparts', type=int, default=1); p.add_argument('--threads', type=int, default=6)
     p.add_argument('--delta', type=float, default=0.8); p.add_argument('--out', default=''); p.add_argument('--srcs', default='')
+    p.add_argument('--rho', type=float, default=RHO_UPDATE); p.add_argument('--tau', type=int, default=TAU_MIN_FR)   # 12-25: tuned on EgoCom val with delta, as diart tunes its three
+    p.add_argument('--look', type=float, default=LOOK, help='12-25 diagnostic only: allowed look-ahead past the frame (main row: 0.54)')
     a = p.parse_args(); do_seg(a) if a.stage == 'seg' else do_clus(a)
