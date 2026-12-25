@@ -1,0 +1,64 @@
+{
+ "scrfd": {
+  "median_ms": 29.55,
+  "p90_ms": 29.92,
+  "per_step_ms": 147.75,
+  "note": "per frame incl. pre/post-processing; detection at 25 fps -> 5 frames per step"
+ },
+ "arc": {
+  "median_ms": 10.41,
+  "p90_ms": 11.38,
+  "per_step_ms": 10.41,
+  "note": "4 crops per step (upper bound)"
+ },
+ "orb": {
+  "median_ms": 33.35,
+  "p90_ms": 33.7,
+  "per_step_ms": 33.35,
+  "note": "CPU, one new frame per step (both frames recomputed: upper bound)"
+ },
+ "dolphin": {
+  "median_ms": 58.0,
+  "p90_ms": 62.67,
+  "per_step_ms": 58.0,
+  "note": "4 faces, 1.28 s audio"
+ },
+ "whisper": {
+  "median_ms": 52.77,
+  "p90_ms": 53.65,
+  "per_step_ms": 52.77,
+  "note": "past 6 s + 0.64 s, fp16, incl. log-mel on CPU"
+ },
+ "wavlm": {
+  "median_ms": 27.33,
+  "p90_ms": 27.48,
+  "per_step_ms": 27.33,
+  "note": "2 s window"
+ },
+ "gcc": {
+  "median_ms": 23.95,
+  "p90_ms": 24.81,
+  "per_step_ms": 23.95,
+  "note": "binaural, CPU"
+ },
+ "c2l": {
+  "median_ms": 14.82,
+  "p90_ms": 15.13,
+  "per_step_ms": 14.82,
+  "note": "31 windows (6 s past + now), fp32, batch 1, no KV cache"
+ },
+ "memory": {
+  "median_ms": 0.38,
+  "p90_ms": 0.38,
+  "per_step_ms": 0.38,
+  "note": "CPU, EgoCom test wall 40 s incl. loading / 104783 windows (upper bound)"
+ },
+ "_total": {
+  "per_step_ms": 368.8,
+  "step_ms": 200,
+  "realtime_factor": 1.844,
+  "lookahead_ms": 640,
+  "latency_ms": 1008.8,
+  "device": "Ascend 910B2 (one card) + server CPU"
+ }
+}
