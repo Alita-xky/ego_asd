@@ -34,17 +34,17 @@ The perception model is trained with Adam at a learning rate of $5\times10^{-5}$
 \cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
 Method & Wr. & Off & HOTA$\uparrow$ & DER$\downarrow$ & HOTA$\uparrow$ & DER$\downarrow$ & DER$\downarrow$ & mAP$\uparrow$ \\
 \midrule
-TalkNet~\cite{tao2021talknet} & \ding{55} & \ding{55} & [TBD] (0.0) & [TBD] & [TBD] & [TBD] & [TBD] & 67.7 \\
-Light-ASD~\cite{liao2023lightasd} & \ding{55} & \ding{55} & [TBD] (0.0) & [TBD] & [TBD] & [TBD] & [TBD] & 60.3 \\
+TalkNet~\cite{tao2021talknet} & \ding{55} & \ding{55} & 66.1 (0.1) & 54.1 & 59.5 & 81.0 & 88.6 & 67.7 \\
+Light-ASD~\cite{liao2023lightasd} & \ding{55} & \ding{55} & 62.5 (0.0) & 56.6 & 57.3 & 82.7 & 91.3 & 60.3 \\
 DiariZen + GCC-PHAT & \ding{51} & \ding{51} & 41.8 (8.4) & 38.4 & 38.6 & 57.0 & \textbf{54.0} & -- \\
-DiariZen + TalkNet & \ding{51} & \ding{51} & [TBD] & [TBD] & [TBD] & [TBD] & -- & -- \\
+DiariZen + TalkNet & \ding{51} & \ding{51} & 49.3 (11.8) & 38.4 & 40.8 & 60.7 & -- & -- \\
 \midrule
 Ours & \ding{51} & \ding{51} & \textbf{67.7} (\textbf{29.4}) & \textbf{28.0} & \textbf{61.9} & \textbf{43.6} & 54.1 & \textbf{70.1} \\
 \bottomrule
 \end{tabular}
 \end{table*}
 
-[TBD: discussion of Table~\ref{tab:main}.]
+Table~\ref{tab:main} compares the methods. The ASD baselines output only visible faces: they reach reasonable HOTA on visible speakers (66.1 for TalkNet on EasyCom), but cannot report the wearer or off-screen speakers, so their DER is high (54.1 on EasyCom and 81.0 on EgoCom) and dominated by missed speech. On Ego4D, their logit-0 decision is poorly calibrated, and even with the validation threshold they detect few speaking faces. Online DiariZen covers all speech but gives anonymous labels and a single GCC-PHAT direction per window, so its HOTA is more than 20 points below ours on both binaural datasets. Mapping its clusters to faces with TalkNet improves the visible part (49.3 vs.\ 41.8 HOTA on EasyCom) but leaves the off-screen HOTA low (11.8). Our method is the best on every metric of the two binaural datasets, with an off-screen HOTA of 29.4 on EasyCom. On the monaural Ego4D, its DER is on par with online DiariZen, and its face-level mAP is the highest.
 
 \begin{table}[t]
 \centering
@@ -93,4 +93,8 @@ The algorithmic latency of our system is 0.64\,s, set by the 1.28\,s feature spa
 
 \subsection{Analysis}
 
-[TBD: short analysis.]
+\paragraph{Where the errors come from.} On EasyCom, the weakest part is naming off-screen speech: among the windows in which an off-screen person speaks, our system names the right person in 24\% (recall) and is correct in 22\% of the windows it names (precision). The voice prototypes are built online from short single-speaker stretches, so they are weak early in a recording; with offline face linking, which gives cleaner prototypes, the recall rises to 35\% (Table~\ref{tab:abl}). Visible speakers are handled well (EasyCom visible HOTA 70.1).
+
+\paragraph{Binaural vs.\ monaural input.} The gains of our method concentrate on the two binaural datasets. On Ego4D, whose audio is monaural, the per-face binaural evidence and the GCC-PHAT input are zero, and our DER is on par with online DiariZen (54.1 vs.\ 54.0), while our face-level mAP remains the best (70.1).
+
+\paragraph{Limitations.} All results come from a single run. Training and test sets of EasyCom and EgoCom share recording conditions and, partly, participants. When two off-screen people speak at once, they are named and located as one speaker. EgoCom provides directions only for visible people, so its HOTA does not measure off-screen localization.
