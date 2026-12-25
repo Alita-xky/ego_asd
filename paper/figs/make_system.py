@@ -176,9 +176,9 @@ arr((MX + 0.8, BB), (MX + 0.8, BOT - 0.01), col=BUS, lw=0.6)
 ax.text(3.0, BB - 0.03, 'voice embedding (WavLM)', ha='center', va='top', fontsize=5.6, color=MUTE)
 
 # ---------------- output ----------------
-OUX = 6.3
+OUX = 6.26
 title(OUX, 'Output at $t$')
-oc = (6.64, RY['A'] - 0.02); R0 = 0.21
+oc = (6.6, RY['A'] - 0.02); R0 = 0.21
 arr((MX + MW - 0.05, oc[1]), (oc[0] - 1.3 * R0 - 0.02, oc[1]), col=PC['A'], lw=0.8)       # the named row -> output
 ax.add_patch(Wedge(oc, R0 * 1.3, 90 - 57, 90 + 60, fc='#DCE6F3', ec='none', zorder=1))
 ax.add_patch(Arc(oc, 2.6 * R0, 2.6 * R0, theta1=-20, theta2=200, color=EDGE, lw=0.5, zorder=1))
