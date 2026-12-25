@@ -1,0 +1,36 @@
+\documentclass[10pt,twocolumn,letterpaper]{article}
+\usepackage[margin=0.75in,columnsep=0.25in]{geometry}
+\usepackage{times}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{pifont}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage[hidelinks]{hyperref}
+\usepackage[numbers,sort&compress]{natbib}
+
+\title{Who Is Talking Around Me? Online Egocentric Speaker Tracking Beyond the Field of View}
+\author{Keyue Xing\\Peking University \and Xiangyu Kong\\BIGAI}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Identifying who is speaking and where they are located is fundamental to embodied agents interacting in dynamic social environments. However, conventional active speaker detection is limited to visible faces, while audio-only speaker diarization lacks explicit associations between speakers, visual identities, and spatial locations. To address these limitations, we investigate online egocentric speaker tracking, aiming to continuously detect, identify, and localize active speakers, including those outside the camera's field of view and the camera wearer. We propose an online audio-visual speaker tracking framework that integrates binaural spatial cues, speech representations, and visual lip features using six seconds of historical context and a look-ahead of 640\,ms. Furthermore, we introduce an explicit speaker memory that maintains facial identities, voice embeddings, and spatial information, enabling persistent identity association across the field of view and off-screen speaker localization through head-motion compensation. Experiments on three egocentric datasets, EasyCom, EgoCom, and Ego4D, demonstrate that our method outperforms existing active speaker detection baselines under a unified tracking framework and enables speaker tracking beyond the field of view.
+\end{abstract}
+
+\input{figs/teaser_caption}
+\input{intro_en}
+\input{related_en}
+\input{figs/system_caption}
+\input{method_en}
+\input{exp_en}
+
+\section{Conclusion}
+[TBD]
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+\end{document}
