@@ -163,8 +163,7 @@ for r_, (lab, c, seen) in enumerate(rows):
     else: ax.text(cols[1], y, '–', ha='center', va='center', fontsize=6, color=MUTE)
     wave(cols[2] - 0.13, y, 0.26, 0.033, r_ + 10, col=c, lw=0.5)
     ax.text(cols[3], y, r'$\theta, \psi$' if seen else '–', ha='center', va='center', fontsize=6, color=INK if seen else MUTE)
-ax.text(MX + 0.12, BOT + 0.29, 'W: wearer   U1: heard, never seen', fontsize=5.3, color=MUTE, va='center')
-ax.text(MX + 0.1, BOT + 0.13, 'link · update · name · merge · locate', fontsize=5.4, va='center')
+ax.text(MX + 0.12, RY['U1'] - 0.2, 'W: wearer   U1: heard, never seen', fontsize=5.3, color=MUTE, va='center')
 # side inputs: face embedding + head yaw from the video (top), voice embedding from the audio (bottom)
 BT, BB = 2.22, 0.15
 ax.plot([VX + VW / 2, VX + VW / 2], [VY + VH + 0.02, BT], color=BUS, lw=0.6, zorder=0)
@@ -189,7 +188,7 @@ ax.add_patch(Circle((x_, y_), 0.055, fc=PC['A'], ec='white', lw=0.5, zorder=4))
 ax.text(x_, y_ - 0.003, 'A', fontsize=5, color='white', ha='center', va='center', fontweight='bold', zorder=5)
 ax.add_patch(Circle(oc, 0.045, fc='white', ec=INK, lw=0.6, zorder=4))
 ax.add_patch(Polygon([(oc[0], oc[1] + 0.085), (oc[0] - 0.02, oc[1] + 0.055), (oc[0] + 0.02, oc[1] + 0.055)], closed=True, fc=INK, ec='none', zorder=5))
-ax.text(OUX + 0.02, oc[1] - 0.16, 'who: A\nwhere: 76° right\n(out of view)', ha='left', va='top', fontsize=5.8, color=INK, linespacing=1.35)
+ax.text(OUX + 0.02, oc[1] - 0.16, 'who: A (by voice)' + '\n' + r'where: $\theta - (\psi_t - \psi)$' + '\n' + '= 76° right' + '\n' + '(out of view)', ha='left', va='top', fontsize=5.5, color=INK, linespacing=1.45)
 
 for ext in ('pdf', 'png'): fig.savefig(f'{H}/system.{ext}', dpi=400)
 print('saved', f'{H}/system.pdf')
