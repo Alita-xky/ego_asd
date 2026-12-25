@@ -1,4 +1,4 @@
-% Experiments, English version of paper/exp_zh_1226.md, 2026-12-26. [TBD] = runs still going.
+% Experiments, English version of paper/exp_zh_1226.md, 2026-12-26. [TBD] = C2c (w/o per-face binaural evidence) still training.
 \section{Experiments}
 \label{sec:exp}
 
@@ -25,7 +25,7 @@ The perception model is trained with Adam at a learning rate of $5\times10^{-5}$
 
 \begin{table*}[t]
 \centering
-\caption{Comparison with baselines (online; ASD baselines fine-tuned on the target data). EasyCom HOTA in parentheses: off-screen speakers. Wr.\ / Off: whether the method outputs the wearer / off-screen speakers.}
+\caption{Comparison with baselines (online; ASD baselines fine-tuned on the target data). EasyCom HOTA in parentheses: off-screen speakers. Ego4D DER uses our detected faces. Wr.\ / Off: whether the method outputs the wearer / off-screen speakers.}
 \label{tab:main}
 \small
 \begin{tabular}{lcccccccc}
@@ -48,11 +48,24 @@ Table~\ref{tab:main} compares the methods. The ASD baselines output only visible
 
 \begin{table}[t]
 \centering
-\caption{ASD baselines with the released weights (same protocol as Table~\ref{tab:main}).}
+\caption{Baselines with the released ASD weights (trained on TalkSet), same protocol as Table~\ref{tab:main}. DER can exceed 100\% because false alarms are counted.}
 \label{tab:orig}
-\small
-[TBD]
+\setlength{\tabcolsep}{3pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{2}{c}{EasyCom} & \multicolumn{2}{c}{EgoCom} & \multicolumn{2}{c}{Ego4D} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Method & HOTA$\uparrow$ & DER$\downarrow$ & HOTA$\uparrow$ & DER$\downarrow$ & DER$\downarrow$ & mAP$\uparrow$ \\
+\midrule
+TalkNet & 35.2 (0.2) & 112.0 & 31.7 & 115.2 & 149.1 & 27.5 \\
+Light-ASD & 43.1 (0.0) & 72.3 & 34.3 & 100.6 & 111.2 & 30.6 \\
+DiariZen + TalkNet & 48.2 (12.1) & 40.2 & 37.4 & 62.1 & -- & -- \\
+\bottomrule
+\end{tabular}}
 \end{table}
+
+With the released weights (Table~\ref{tab:orig}), both ASD models transfer poorly to egocentric video: their Ego4D mAP is 27.5 and 30.6, against 67.7 and 60.3 after fine-tuning. Their scores also lose calibration: at logit 0, the released TalkNet labels almost no face as speaking, and the threshold chosen on the validation set ($-3.0$) makes many faces fire at once, so its DER exceeds 100\%. DiariZen + TalkNet changes little (48.2 vs.\ 49.3 HOTA on EasyCom), since its speech segments come from DiariZen and TalkNet only maps them to faces. We therefore compare against the fine-tuned baselines in Table~\ref{tab:main}.
 
 \subsection{Ablation Study}
 
@@ -80,12 +93,12 @@ Full model & 67.7 (29.4) & 28.0 & 61.9 & 43.6 & 61.7 \\
 \midrule
 \multicolumn{6}{l}{\emph{Reference: offline}} \\
 \quad offline face linking (whole tracks) & 68.0 (34.2) & 27.0 & 63.5 & 41.2 & 59.7 \\
-\quad offline model ($\pm$3\,s context) & [TBD] & [TBD] & [TBD] & [TBD] & [TBD] \\
+\quad fully offline system ($\pm$3\,s context) & 72.1 (40.1) & 24.0 & 62.1 & 41.4 & 60.0 \\
 \bottomrule
 \end{tabular}
 \end{table*}
 
-Table~\ref{tab:abl} reports the ablations. \textbf{Head-turn compensation is the key to off-screen localization}: without it, the off-screen HOTA on EasyCom drops from 29.4 to 13.1, while the visible part is unaffected. \textbf{Replacing the face scores of our perception model with TalkNet} lowers HOTA by 3--4 points and raises DER by 2--3 points. [TBD: the row without per-face binaural evidence.] \textbf{The fallback rule, merging, and voice-only rows have small effects}; on EgoCom, removing the fallback rule or voice-only rows is even slightly better. All three were fixed on the validation set, and we report their test results as they are. \textbf{The cost of the online constraint}: offline face linking gains 0.3--1.6 HOTA and 4.8 off-screen HOTA. [TBD: the offline model.]
+Table~\ref{tab:abl} reports the ablations. \textbf{Head-turn compensation is the key to off-screen localization}: without it, the off-screen HOTA on EasyCom drops from 29.4 to 13.1, while the visible part is unaffected. \textbf{Replacing the face scores of our perception model with TalkNet} lowers HOTA by 3--4 points and raises DER by 2--3 points. [TBD: the row without per-face binaural evidence.] \textbf{The fallback rule, merging, and voice-only rows have small effects}; on EgoCom, removing the fallback rule or voice-only rows is even slightly better. All three were fixed on the validation set, and we report their test results as they are. \textbf{The cost of the online constraint}: offline face linking gains 0.3--1.6 HOTA and 4.8 off-screen HOTA. The same framework can also run fully offline: with a context model that sees 3\,s into the future, features computed on whole 30\,s segments, and face linking over whole tracks, it reaches 72.1 HOTA (40.1 off-screen) and 24.0 DER on EasyCom. Most of this gain is off-screen (+10.7), where naming by voice profits from longer and cleaner evidence; on EgoCom the gain is small (+0.2 HOTA, $-$2.2 DER), and the Ego4D mAP is the same (70.1).
 
 \subsection{Latency}
 
