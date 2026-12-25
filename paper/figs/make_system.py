@@ -133,8 +133,8 @@ ax.text(CX + CW / 2, CY + 0.08, 'past 6 s', ha='center', va='center', fontsize=5
 arr((AX_ + AW + 0.02, YI), (CX - 0.02, YI))
 # four outputs (values = the example moment: only off-screen speech)
 OX = CX + CW + 0.13
-for j, (lab, c, v) in enumerate([(r'$p^{\mathrm{face}}_i$', TOK['face'], 0.08), (r'$p^{\mathrm{wear}}$', WEAR, 0.06),
-                                 (r'$p^{\mathrm{off}}$', MUTE, 0.88), (r'$p^{\mathrm{sp}}$', '#6C7A8C', 0.93)]):
+for j, (lab, c, v) in enumerate([(r'$p^{\mathrm{face}}_i$', TOK['face'], 0.03), (r'$p^{\mathrm{wear}}$', WEAR, 0.03),
+                                 (r'$p^{\mathrm{off}}$', MUTE, 0.98), (r'$p^{\mathrm{sp}}$', '#6C7A8C', 0.99)]):
     y = YI + 0.33 - j * 0.22
     ax.add_patch(Rectangle((OX, y - 0.028), 0.2, 0.056, fc='white', ec=EDGE, lw=0.5, zorder=3))
     ax.add_patch(Rectangle((OX, y - 0.028), 0.2 * v, 0.056, fc=c, ec='none', zorder=4))
