@@ -47,6 +47,17 @@ def wave(x, y, w, amp, seed, col=INK, lw=0.6):
     ax.plot(x + t * w, y + amp * env * rng.uniform(-1, 1, t.size), color=col, lw=lw, zorder=3)
 
 
+def snow(x, y, r, col='#4F86B8', lw=0.6):
+    for k in range(3):                                     # three spokes with a small V near each end
+        a = np.radians(90 + 60 * k); dx, dy = r * np.cos(a), r * np.sin(a)
+        ax.plot([x - dx, x + dx], [y - dy, y + dy], color=col, lw=lw, zorder=6, solid_capstyle='round')
+        for sgn in (1, -1):
+            ex, ey = x + sgn * dx * 0.62, y + sgn * dy * 0.62
+            for b in (35, -35):
+                bb = a + np.radians(b) + (0 if sgn > 0 else np.pi)
+                ax.plot([ex, ex + 0.38 * r * np.cos(bb)], [ey, ey + 0.38 * r * np.sin(bb)], color=col, lw=lw * 0.85, zorder=6, solid_capstyle='round')
+
+
 def title(x, t): ax.text(x, TY, t, fontsize=6.8, fontweight='bold', va='center')
 
 
@@ -68,7 +79,7 @@ ax.text(0.48, 0.6, 'binaural audio', ha='center', va='top', fontsize=5.8, color=
 # ---------------- frozen features ----------------
 EX, EW, EH = 1.04, 0.78, 0.3
 rbox(EX - 0.06, BOT, EW + 0.12, TOP - BOT, FEA, r=0.07, z=0)
-title(EX, 'Features (frozen)')
+title(EX, 'Features'); snow(EX + 0.5, TY, 0.05)
 for yc, t1, t2 in [(YF, 'lip features', 'DOLPHIN'), (YI, 'ITD map', 'GCC-PHAT'), (YS, 'speech features', 'causal Whisper')]:
     rbox(EX, yc - EH / 2, EW, EH, 'white', ec=EDGE, lw=0.6)
     ax.text(EX + EW / 2, yc + 0.045, t1, ha='center', va='center', fontsize=6.3)
@@ -168,8 +179,8 @@ ax.text(3.0, BB - 0.03, 'voice embedding (WavLM)', ha='center', va='top', fontsi
 # ---------------- output ----------------
 OUX = 6.3
 title(OUX, 'Output at $t$')
-arr((MX + MW - 0.05, RY['A']), (OUX + 0.05, YI + 0.05), rad=-0.2, col=PC['A'], lw=0.8)       # the named row -> output
-oc = (6.62, YI - 0.04); R0 = 0.24
+oc = (6.64, RY['A'] - 0.02); R0 = 0.21
+arr((MX + MW - 0.05, oc[1]), (oc[0] - 1.3 * R0 - 0.02, oc[1]), col=PC['A'], lw=0.8)       # the named row -> output
 ax.add_patch(Wedge(oc, R0 * 1.3, 90 - 57, 90 + 60, fc='#DCE6F3', ec='none', zorder=1))
 ax.add_patch(Arc(oc, 2.6 * R0, 2.6 * R0, theta1=-20, theta2=200, color=EDGE, lw=0.5, zorder=1))
 th = -76; x_, y_ = oc[0] - R0 * np.sin(np.radians(th)), oc[1] + R0 * np.cos(np.radians(th))
@@ -178,7 +189,7 @@ ax.add_patch(Circle((x_, y_), 0.055, fc=PC['A'], ec='white', lw=0.5, zorder=4))
 ax.text(x_, y_ - 0.003, 'A', fontsize=5, color='white', ha='center', va='center', fontweight='bold', zorder=5)
 ax.add_patch(Circle(oc, 0.045, fc='white', ec=INK, lw=0.6, zorder=4))
 ax.add_patch(Polygon([(oc[0], oc[1] + 0.085), (oc[0] - 0.02, oc[1] + 0.055), (oc[0] + 0.02, oc[1] + 0.055)], closed=True, fc=INK, ec='none', zorder=5))
-ax.text(OUX + 0.02, oc[1] - 0.18, 'who: A\nwhere: 76° right\n(out of view)', ha='left', va='top', fontsize=5.8, color=INK, linespacing=1.35)
+ax.text(OUX + 0.02, oc[1] - 0.16, 'who: A\nwhere: 76° right\n(out of view)', ha='left', va='top', fontsize=5.8, color=INK, linespacing=1.35)
 
 for ext in ('pdf', 'png'): fig.savefig(f'{H}/system.{ext}', dpi=400)
 print('saved', f'{H}/system.pdf')
