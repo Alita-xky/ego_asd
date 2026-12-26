@@ -20,7 +20,7 @@ Each window contains three types of tokens. The audio token is the class token o
 where $\mathbf{d}_{t,i}$ and $\mathbf{b}_{t,i}$ are the lip features and the face box, $h_d$ is a two-layer MLP, and $h_b$ and $h_g$ are linear layers. Within the window, one 4-head self-attention layer is applied. The temporal model is a two-layer, 4-head causal Transformer in which every token attends to the tokens of the current window and the preceding 30 windows, and a bias learned for each window distance is added to the attention scores. Every token carries a type embedding, and face tokens additionally carry a track embedding that marks the past tokens of the same face track. $p^{\text{face}}_{t,i}$ is computed by a two-layer MLP from the output token of the face concatenated with the output audio and speech tokens; the other three probabilities are computed by linear layers from the output audio token concatenated with the mean of the output face tokens.
 
 \paragraph{Training.}
-The three datasets are used jointly for training. Since Ego4D has only monaural audio, its GCC-PHAT input and binaural evidence are set to zero. The optimizer, batch size, and early-stopping rule are given in Sec.~\ref{sec:setup}.
+The three datasets are used jointly for training. Since Ego4D has only monaural audio, its GCC-PHAT input and binaural evidence are set to zero. We use Adam with a learning rate of $5\times10^{-5}$ and batches of 8 segments of 64 windows each, train for at most 50 epochs, stop when the validation loss has not decreased for 10 epochs, and select the model by validation loss. The random seed is 1234.
 
 \section{Speaker Memory Details}
 \label{app:memory}
@@ -58,3 +58,15 @@ For a speaker who has never appeared on screen, the azimuth is obtained by inver
 \State \Return $(k,\hat\theta_{k,t})$ for $k\in\mathcal{S}_t\setminus\{W\}$, with $\phi_{t,i}$ if visible and Eq.~\eqref{eq:turn} otherwise; $W$ if $W\in\mathcal{S}_t$
 \end{algorithmic}
 \end{algorithm}
+
+\section{Experimental Details}
+\label{app:details}
+
+\paragraph{Data splits and annotations.}
+On EasyCom, sessions 4--12 are used for training and sessions 1--3 for testing. EgoCom uses the official split, and we add per-face speaking labels from the transcripts. On Ego4D, we train on the official training set and test on the official validation set. The three test sets contain 23{,}025, 104{,}783, and 296{,}125 windows of 0.2\,s. The memory thresholds are chosen on the EgoCom validation set, and the thresholds of the ASD baselines by F1 on the EgoCom and Ego4D validation sets.
+
+\paragraph{Shared pipeline and conventions.}
+Except for AVTracker, which uses its official pipeline, all methods share the same face detection, tracking, online face linking, and box-to-azimuth conversion. The perception model is trained jointly on the three training sets. All thresholds are chosen on validation sets, nothing is tuned on the test sets, and all results come from a single run. Results with the released ASD weights are given in Table~\ref{tab:orig}.
+
+\paragraph{Baseline implementation.}
+AVTracker uses the official code and released weights and runs at 1\,fps; for the mask of each tracked person, the upper part of its bounding box is taken as the head and converted to an azimuth with the same calibration, and each 1\,fps result is held for the windows within $\pm0.5$\,s. TalkNet and Light-ASD are fine-tuned on the same three training sets as ours, and their inference follows the official demo: each face track is cut into clips of 1, 2, 4, and 6\,s, each clip is scored separately, and the four per-frame results are averaged. Online DiariZen uses the segmentation and embedding models of DiariZen and processes the past 8\,s of audio every 0.4\,s; each 20\,ms frame uses only windows that end no later than 0.54\,s after it, so each 0.2\,s window uses at most 0.64\,s of future audio. Clustering follows diart~\cite{coria2021diart}: the local speakers of each window are matched to the existing global speakers by the Hungarian algorithm on cosine distance and joined to them if the distance is below $\delta$; an unmatched local speaker that is active for at least a fraction $\rho$ of the window becomes a new global speaker. $\rho$, $\delta$, and the minimum number of active frames are chosen jointly on the EgoCom validation set. The wearer is the speaker cluster with the highest mean level so far, and directions are obtained by inverting Eq.~\eqref{eq:itd} at the ITD of the GCC-PHAT peak, in the front hemisphere. The combined baseline maps speaker clusters to the faces that TalkNet labels as speaking, by the Hungarian algorithm on their co-occurrence counts so far; matched visible people take the azimuth of their face box, and the others take the GCC-PHAT direction, mirrored behind if it falls within the field of view. None of the baselines uses our head-turn compensation or direction memory.
