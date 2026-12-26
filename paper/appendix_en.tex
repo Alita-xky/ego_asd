@@ -59,6 +59,79 @@ For a speaker who has never appeared on screen, the azimuth is obtained by inver
 \end{algorithmic}
 \end{algorithm}
 
+\section{Additional Experiments}
+\label{app:extra}
+
+\paragraph{Released ASD weights.}
+Table~\ref{tab:orig} gives the baselines with the weights released by the authors (trained on TalkSet), under the protocol of Table~\ref{tab:main}; false alarms are counted, so DER can exceed 100\%. Both ASD models transfer poorly to egocentric video, with an Ego4D mAP of only 27.5 and 30.6, against 67.7 and 60.3 after fine-tuning. Their scores also lose calibration: the thresholds chosen on the validation set make many faces speak at once. DiariZen + TalkNet changes little, because its speech segments come from DiariZen and TalkNet only maps them to faces. The main text therefore compares with the fine-tuned baselines.
+
+\begin{table}[h]
+\centering
+\caption{Baselines with the released ASD weights. EasyCom HOTA in parentheses: off-screen speakers.}
+\label{tab:orig}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{2}{c}{EasyCom} & \multicolumn{2}{c}{EgoCom} & \multicolumn{2}{c}{Ego4D} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Method & HOTA$\uparrow$ & DER$\downarrow$ & HOTA$\uparrow$ & DER$\downarrow$ & DER$\downarrow$ & mAP$\uparrow$ \\
+\midrule
+TalkNet & 35.2 (0.2) & 112.0 & 31.7 & 115.2 & 149.1 & 27.5 \\
+Light-ASD & 43.1 (0.0) & 72.3 & 34.3 & 100.6 & 111.2 & 30.6 \\
+DiariZen + TalkNet & 48.2 (12.1) & 40.2 & 37.4 & 62.1 & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Supplementary memory rules.}
+Table~\ref{tab:rules} ablates the three supplementary rules of Appendix~\ref{app:memory}. All three were fixed on the validation set; on the test sets, each changes the overall HOTA and DER by at most one point.
+
+\begin{table}[h]
+\centering
+\caption{Ablation of the supplementary memory rules. EasyCom HOTA in parentheses: off-screen speakers.}
+\label{tab:rules}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{EasyCom} & \multicolumn{2}{c}{EgoCom} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Setting & HOTA$\uparrow$ & DER$\downarrow$ & HOTA$\uparrow$ & DER$\downarrow$ \\
+\midrule
+Ours & 67.7 (29.4) & 28.0 & 61.9 & 43.6 \\
+w/o fallback rule & 67.5 (31.2) & 28.4 & 62.6 & 42.8 \\
+w/o merging & 67.7 (29.4) & 28.0 & 61.9 & 44.2 \\
+w/o voice-only entries & 67.8 (29.9) & 28.0 & 61.9 & 42.6 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{More tracking metrics.}
+Table~\ref{tab:more} gives DetA, AssA, and IDF1 at the 20$^\circ$ threshold.
+
+\begin{table}[h]
+\centering
+\caption{More tracking metrics at the 20$^\circ$ threshold.}
+\label{tab:more}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{3}{c}{EasyCom} & \multicolumn{3}{c}{EgoCom} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Method & DetA & AssA & IDF1 & DetA & AssA & IDF1 \\
+\midrule
+TalkNet & 66.1 & 66.1 & \textbf{79.0} & 64.1 & 55.2 & 67.8 \\
+Light-ASD & 62.4 & 62.6 & 76.4 & 61.6 & 53.3 & 66.2 \\
+AVTracker & 28.9 & 16.4 & 24.1 & 24.1 & 17.7 & 26.0 \\
+DiariZen + GCC-PHAT & 50.3 & 34.7 & 52.6 & 35.9 & 41.5 & 47.9 \\
+DiariZen + TalkNet & 46.7 & 52.1 & 63.5 & 35.6 & 46.6 & 50.8 \\
+Ours & \textbf{67.6} & \textbf{67.8} & \textbf{79.0} & \textbf{65.6} & \textbf{58.4} & \textbf{68.3} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
 \section{Experimental Details}
 \label{app:details}
 

@@ -29,10 +29,11 @@ As the tracking metrics do not cover the wearer, we also report the diarization 
 Real-time interaction requires a system to respond quickly, so we also compare the latency of all methods, defined as the sum of look-ahead and computation time. The look-ahead is the length of future input that must be awaited before a window can be decided, and the computation time is the time needed to process one window. The computation time of all methods is measured on the same Ascend 910B2, with details in Appendix~\ref{app:details}.
 
 \subsection{Main Results}
+\label{sec:main}
 
 \begin{table*}[t]
 \centering
-\caption{Comparison with baselines. Latency is the sum of look-ahead and per-window computation time; for methods built on TalkNet or Light-ASD it is the worst case, since their official inference scores clips of up to 6\,s. HOTA$_{\text{off}}$: HOTA on off-screen speakers. Ego4D DER uses automatically detected faces. --: not applicable.}
+\caption{Comparison with baselines. Best results are in bold and second best are underlined. Latency is the sum of look-ahead and per-window computation time; for methods built on TalkNet or Light-ASD it is the worst case, since their official inference scores clips of up to 6\,s. HOTA$_{\text{off}}$: HOTA on off-screen speakers. Ego4D DER uses automatically detected faces. --: not applicable.}
 \label{tab:main}
 \small
 \setlength{\tabcolsep}{7pt}
@@ -43,39 +44,24 @@ Real-time interaction requires a system to respond quickly, so we also compare t
 \cmidrule(lr){3-6}\cmidrule(lr){7-9}\cmidrule(lr){10-11}
 Method & Latency$\downarrow$ & HOTA$\uparrow$ & HOTA$_{\text{off}}$$\uparrow$ & DER$\downarrow$ & mAP$\uparrow$ & HOTA$\uparrow$ & DER$\downarrow$ & mAP$\uparrow$ & DER$\downarrow$ & mAP$\uparrow$ \\
 \midrule
-TalkNet~\cite{tao2021talknet} & 6.3\,s & 66.1 & 0.1 & 54.1 & 91.6 & 59.5 & 81.0 & 83.6 & 88.6 & 67.7 \\
+TalkNet~\cite{tao2021talknet} & 6.3\,s & \underline{66.1} & 0.1 & 54.1 & \underline{91.6} & \underline{59.5} & 81.0 & \underline{83.6} & 88.6 & \underline{67.7} \\
 Light-ASD~\cite{liao2023lightasd} & 6.4\,s & 62.5 & 0.0 & 56.6 & 89.2 & 57.3 & 82.7 & 81.7 & 91.3 & 60.3 \\
 AVTracker~\cite{wang2026avtrack} & offline & 21.8 & 6.6 & -- & -- & 20.6 & -- & -- & 118.3 & -- \\
-DiariZen~\cite{han2025diarizen} + GCC-PHAT & \textbf{0.73\,s} & 41.8 & 8.4 & 38.4 & -- & 38.6 & 57.0 & -- & \textbf{54.0} & -- \\
-DiariZen + TalkNet & 6.4\,s & 49.3 & 11.8 & 38.4 & -- & 40.8 & 60.7 & -- & -- & -- \\
+DiariZen~\cite{han2025diarizen} + GCC-PHAT & \textbf{0.73\,s} & 41.8 & 8.4 & \underline{38.4} & -- & 38.6 & \underline{57.0} & -- & \textbf{54.0} & -- \\
+DiariZen + TalkNet & 6.4\,s & 49.3 & \underline{11.8} & \underline{38.4} & -- & 40.8 & 60.7 & -- & 62.2 & -- \\
 \midrule
-Ours & 1.01\,s & \textbf{67.7} & \textbf{29.4} & \textbf{28.0} & \textbf{92.8} & \textbf{61.9} & \textbf{43.6} & \textbf{89.4} & 54.1 & \textbf{70.1} \\
+Ours & \underline{1.01\,s} & \textbf{67.7} & \textbf{29.4} & \textbf{28.0} & \textbf{92.8} & \textbf{61.9} & \textbf{43.6} & \textbf{89.4} & \underline{54.1} & \textbf{70.1} \\
 \bottomrule
 \end{tabular}}
 \end{table*}
 
-Table~\ref{tab:main} compares the methods. The ASD baselines output only visible faces: they reach reasonable HOTA on visible speakers (66.1 for TalkNet on EasyCom), but cannot report the wearer or off-screen speakers, so their DER is high (54.1 on EasyCom and 81.0 on EgoCom) and dominated by missed speech. On Ego4D, their logit-0 decision is poorly calibrated, and even with the validation threshold they detect few speaking faces. Online DiariZen covers all speech but gives anonymous labels and a single GCC-PHAT direction per window, so its HOTA is more than 20 points below ours on both binaural datasets. Mapping its clusters to faces with TalkNet improves the visible part (49.3 vs.\ 41.8 HOTA on EasyCom) but leaves the off-screen HOTA low (11.8). Our method is the best on every metric of the two binaural datasets, with an off-screen HOTA of 29.4 on EasyCom. On the monaural Ego4D, its DER is on par with online DiariZen, and its face-level mAP is the highest.
+Table~\ref{tab:main} summarizes the results. Active speaker detection methods perform well on visible people: the fine-tuned TalkNet reaches an mAP of 91.6 on EasyCom. Since the tracking metrics exclude the wearer and are dominated by visible speakers, and these methods share face detection, linking, and azimuth conversion with ours, their HOTA is also close to ours. However, they can report only people on screen and miss all speech of the wearer and of off-screen speakers, so their DER reaches 54.1 on EasyCom and 81.0 on EgoCom, and their off-screen HOTA is almost zero. AVTracker likewise tracks only people on screen and processes the whole video at 1\,fps, reaching a HOTA of only 21.8 and 20.6 on the two datasets. These results show that the video alone cannot tell who is speaking in egocentric conversations.
 
-\begin{table}[t]
-\centering
-\caption{Baselines with the released ASD weights (trained on TalkSet), same protocol as Table~\ref{tab:main}. DER can exceed 100\% because false alarms are counted.}
-\label{tab:orig}
-\setlength{\tabcolsep}{3pt}
-\resizebox{\columnwidth}{!}{%
-\begin{tabular}{lcccccc}
-\toprule
- & \multicolumn{2}{c}{EasyCom} & \multicolumn{2}{c}{EgoCom} & \multicolumn{2}{c}{Ego4D} \\
-\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
-Method & HOTA$\uparrow$ & DER$\downarrow$ & HOTA$\uparrow$ & DER$\downarrow$ & DER$\downarrow$ & mAP$\uparrow$ \\
-\midrule
-TalkNet & 35.2 (0.2) & 112.0 & 31.7 & 115.2 & 149.1 & 27.5 \\
-Light-ASD & 43.1 (0.0) & 72.3 & 34.3 & 100.6 & 111.2 & 30.6 \\
-DiariZen + TalkNet & 48.2 (12.1) & 40.2 & 37.4 & 62.1 & -- & -- \\
-\bottomrule
-\end{tabular}}
-\end{table}
+Diarization methods start from the audio and cover all speech, so their DER is clearly lower than that of active speaker detection. However, online DiariZen gives only anonymous labels and a single GCC-PHAT direction per window, and its HOTA is more than 20 points below ours on both binaural datasets. Mapping its clusters to faces with TalkNet gives visible people identities and directions and raises the HOTA on EasyCom to 49.3, but off-screen people still take the GCC-PHAT direction, and the off-screen HOTA remains at 11.8.
 
-With the released weights (Table~\ref{tab:orig}), both ASD models transfer poorly to egocentric video: their Ego4D mAP is 27.5 and 30.6, against 67.7 and 60.3 after fine-tuning. Their scores also lose calibration: at logit 0, the released TalkNet labels almost no face as speaking, and the threshold chosen on the validation set ($-3.0$) makes many faces fire at once, so its DER exceeds 100\%. DiariZen + TalkNet changes little (48.2 vs.\ 49.3 HOTA on EasyCom), since its speech segments come from DiariZen and TalkNet only maps them to faces. We therefore compare against the fine-tuned baselines in Table~\ref{tab:main}.
+In contrast, our method achieves the best results on all metrics of the two binaural datasets. Compared with the best baseline, it reduces DER from 38.4 to 28.0 on EasyCom and from 57.0 to 43.6 on EgoCom, and its off-screen HOTA on EasyCom reaches 29.4, about 2.5 times that of the runner-up. Its face-level mAP is also the highest on all three datasets, and its DetA, AssA, and IDF1 are no lower than those of any baseline (Appendix~\ref{app:extra}). On the monaural Ego4D, its DER is on par with online DiariZen. These results show that combining per-face audio-visual decisions with a speaker memory that extends beyond the field of view is what allows a system to tell who is speaking, who that person is, and where.
+
+These results come at a low latency. Active speaker detection methods follow their official inference and score faces on clips of 1--6\,s, which requires waiting for up to 6\,s of future video; the combined baseline inherits this through TalkNet, so their latencies all exceed 6.3\,s, and AVTracker needs the whole video. Our method has a look-ahead of 0.64\,s and a computation time of 0.37\,s per window, for a total latency of about 1.0\,s, the lowest among all methods that use video. The audio-only online DiariZen requires the least computation, but cannot assign speech to faces.
 
 \subsection{Ablation Study}
 
@@ -109,10 +95,6 @@ Full model & 67.7 (29.4) & 28.0 & 61.9 & 43.6 & 61.7 \\
 \end{table*}
 
 Table~\ref{tab:abl} reports the ablations. \textbf{Head-turn compensation is the key to off-screen localization}: without it, the off-screen HOTA on EasyCom drops from 29.4 to 13.1, while the visible part is unaffected. \textbf{Replacing the face scores of our perception model with TalkNet} lowers HOTA by 3--4 points and raises DER by 2--3 points. \textbf{Removing the per-face binaural evidence} lowers HOTA by 1.1 and 1.2 points and raises DER by 0.8 and 1.4 points on EasyCom and EgoCom. The gain lies in the visible part (visible HOTA 70.1 vs.\ 68.5 on EasyCom and 65.5 vs.\ 64.4 on EgoCom): the evidence tells whether the sound comes from a given visible face. \textbf{The fallback rule, merging, and voice-only rows have small effects}; on EgoCom, removing the fallback rule or voice-only rows is even slightly better. All three were fixed on the validation set, and we report their test results as they are. \textbf{The cost of the online constraint}: offline face linking gains 0.3--1.6 HOTA and 4.8 off-screen HOTA. The same framework can also run fully offline: with a context model that sees 3\,s into the future, features computed on whole 30\,s segments, and face linking over whole tracks, it reaches 72.1 HOTA (40.1 off-screen) and 24.0 DER on EasyCom. Most of this gain is off-screen (+10.7), where naming by voice profits from longer and cleaner evidence; on EgoCom the gain is small (+0.2 HOTA, $-$2.2 DER), and the Ego4D mAP is the same (70.1).
-
-\subsection{Latency}
-
-The algorithmic latency of our system is 0.64\,s, set by the 1.28\,s feature span of each window. Run step by step on one Ascend 910B2 and a server CPU, processing one 0.2\,s window takes 369\,ms: per-frame face detection~\cite{guo2021scrfd} takes 148\,ms (5 frames per window), and DOLPHIN, Whisper, WavLM, GCC-PHAT, and the perception model take 58, 53, 27, 24, and 15\,ms, while the memory takes less than 1\,ms. The front-ends are independent and can run in parallel; run sequentially, the total latency is about 1.0\,s.
 
 \subsection{Analysis}
 
