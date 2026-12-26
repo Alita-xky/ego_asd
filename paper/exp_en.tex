@@ -35,7 +35,9 @@ Real-time interaction requires a system to respond quickly, so we also compare t
 \caption{Comparison with baselines. Latency is the sum of look-ahead and per-window computation time; for methods built on TalkNet or Light-ASD it is the worst case, since their official inference scores clips of up to 6\,s. HOTA$_{\text{off}}$: HOTA on off-screen speakers. Ego4D DER uses automatically detected faces. --: not applicable.}
 \label{tab:main}
 \small
-\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccccccccc}
+\setlength{\tabcolsep}{7pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccccccc}
 \toprule
  & & \multicolumn{4}{c}{EasyCom} & \multicolumn{3}{c}{EgoCom} & \multicolumn{2}{c}{Ego4D} \\
 \cmidrule(lr){3-6}\cmidrule(lr){7-9}\cmidrule(lr){10-11}
@@ -49,7 +51,7 @@ DiariZen + TalkNet & 6.4\,s & 49.3 & 11.8 & 38.4 & -- & 40.8 & 60.7 & -- & -- & 
 \midrule
 Ours & 1.01\,s & \textbf{67.7} & \textbf{29.4} & \textbf{28.0} & \textbf{92.8} & \textbf{61.9} & \textbf{43.6} & \textbf{89.4} & 54.1 & \textbf{70.1} \\
 \bottomrule
-\end{tabular*}
+\end{tabular}}
 \end{table*}
 
 Table~\ref{tab:main} compares the methods. The ASD baselines output only visible faces: they reach reasonable HOTA on visible speakers (66.1 for TalkNet on EasyCom), but cannot report the wearer or off-screen speakers, so their DER is high (54.1 on EasyCom and 81.0 on EgoCom) and dominated by missed speech. On Ego4D, their logit-0 decision is poorly calibrated, and even with the validation threshold they detect few speaking faces. Online DiariZen covers all speech but gives anonymous labels and a single GCC-PHAT direction per window, so its HOTA is more than 20 points below ours on both binaural datasets. Mapping its clusters to faces with TalkNet improves the visible part (49.3 vs.\ 41.8 HOTA on EasyCom) but leaves the off-screen HOTA low (11.8). Our method is the best on every metric of the two binaural datasets, with an off-screen HOTA of 29.4 on EasyCom. On the monaural Ego4D, its DER is on par with online DiariZen, and its face-level mAP is the highest.
