@@ -24,7 +24,7 @@
 
 ## 4.3 主要结果
 
-**表 1：与基线比较。** 粗体为最好，下划线为次优。延迟为前瞻与每个窗口计算耗时之和；基于 TalkNet 或 Light-ASD 的方法按其官方推理最多使用 6 s 的片段，延迟取最坏情况。HOTA_off：视野外说话人的 HOTA。Ego4D 的 DER 使用自动检测的人脸。–：不适用。
+**表 1：与基线比较。** 粗体为最好，下划线为次优。HOTA_off：视野外说话人的 HOTA。–：不适用。
 
 | 方法 | 延迟↓ | EasyCom HOTA↑ | EasyCom HOTA_off↑ | EasyCom DER↓ | EasyCom mAP↑ | EgoCom HOTA↑ | EgoCom DER↓ | EgoCom mAP↑ | Ego4D DER↓ | Ego4D mAP↑ |
 |---|---|---|---|---|---|---|---|---|---|---|
