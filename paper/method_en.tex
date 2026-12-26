@@ -1,85 +1,69 @@
-% Method, English version of paper/method_zh_1226.md, 2026-12-26.
+% Method, English version of paper/method_zh_1226.md (v16), 2026-12-26.
 \section{Method}
 \label{sec:method}
 
-As shown in Fig.~\ref{fig:system}, our framework consists of two components. A causal audio-visual perception model decides, for each time window, who is speaking: a visible face, the wearer, or someone outside the field of view (Sec.~\ref{sec:perception}). A speaker memory keeps track of every person who has appeared in the recording, attributes speech without a visible face to a specific person, and updates each person's direction after the wearer turns their head (Sec.~\ref{sec:memory}). Both components use only past signals and a look-ahead of 0.64\,s, and outputs are never revised once emitted.
-
-\subsection{Task Definition}
+\subsection{Problem Definition}
 \label{sec:task}
 
-The input is the video stream and the binaural audio stream captured by smart glasses. We divide time into windows of 0.2\,s and, at each window $t$, output the set of active speakers $\mathcal{S}_t=\{(k,\theta_k)\}$, where $k$ is the speaker identity and $\theta_k$ is the speaker's azimuth relative to the wearer's head orientation. Identities are consistent over the whole recording; the wearer is a fixed identity $W$ without a direction. The online constraint requires the output at window $t$ to depend only on signals before $t+\tau$, with $\tau=0.64$\,s in this work. The evaluation considers both identity and direction (Sec.~\ref{sec:setup}).
+At each window $t$ of 0.2\,s, given the video frames and binaural audio up to time $t+\tau$, $\{(I_n,x_n)\mid n\le t+\tau\}$, the system outputs the set of current speakers $\mathcal{S}_t=\{(k,\theta_{k,t})\}$, where $k$ is the speaker identity and $\theta_{k,t}$ is the speaker's azimuth relative to the wearer's head orientation. The number of speakers is unknown in advance, and identities must remain consistent over the whole recording. The wearer is a fixed identity $W$ without an azimuth. Once output, $\mathcal{S}_t$ is never revised. We use a look-ahead of $\tau=0.64$\,s.
+
+\subsection{Overview}
+\label{sec:overview}
+
+Fig.~\ref{fig:system} illustrates our framework. The framework must answer two questions: whether the current speech comes from a visible face, the wearer, or outside the field of view; and, when the speaker is not visible, who and where the speaker is. The former depends only on local audio-visual signals, whereas the latter must bridge the whole period since the speaker left the field of view. The framework therefore consists of two components. A causal audio-visual perception model (Sec.~\ref{sec:perception}) predicts for each window whether each visible face, the wearer, and someone off-screen is speaking. A speaker memory (Sec.~\ref{sec:memory}) takes these predictions and, using face embeddings, voice embeddings, and the head orientation, maintains the identity of every speaker over the recording, determines who is speaking off-screen, and estimates the current direction of that speaker.
 
 \subsection{Causal Audio-Visual Perception Model}
 \label{sec:perception}
 
+Whether a visible face is speaking is usually decided from the synchrony between lip motion and sound~\cite{tao2021talknet,liao2023lightasd}. In egocentric conversations, however, much of the speech comes from the wearer or from people outside the field of view, for whom lip motion provides no cue. The perception model therefore adds binaural cues to the lip features, computes explicit binaural evidence for each face, and aggregates the history with a causal temporal model.
+
 \paragraph{Input features.}
-For each window $t$, we take a 1.28\,s segment centred on it and extract features with three frozen front-ends: the GCC-PHAT map~\cite{knapp1976gcc} between the two binaural channels, which records the correlation at each time lag over time; speech features from the Whisper-large-v3 encoder~\cite{radford2023whisper}, run causally on audio that ends at the end of the segment; and, for each visible face, lip features from DOLPHIN~\cite{li2026dolphin} together with the face box $b_i$. All three end at $t+0.64$\,s, which sets the latency of the system to 0.64\,s.
+We extract three complementary cues with fixed front-ends. Lip features from DOLPHIN~\cite{li2026dolphin} indicate who is moving their lips, speech features from Whisper~\cite{radford2023whisper} indicate whether anyone is speaking, and binaural features based on GCC-PHAT~\cite{knapp1976gcc} indicate where the sound comes from, independently of the field of view. All three use only signals up to $t+\tau$.
 
 \paragraph{Per-face binaural evidence.}
-From lip features alone, a model can hardly tell ``this face is speaking'' from ``this face moves its lips while the voice comes from someone else''. Binaural signals resolve this ambiguity: a speaker in a given direction produces a corresponding interaural time difference (ITD) between the two ears. For face $i$, we map the horizontal centre $u_i$ of its box to an azimuth through the camera calibration, and obtain the ITD expected from that direction with the Woodworth head model~\cite{woodworth1938}:
+Lip motion alone does not show that a face is producing the sound: a person on screen may only be nodding or listening while the actual speaker is off-screen. If the sound does come from this face, the interaural time difference (ITD) must agree with the direction of the face. This relation is determined by geometry and need not be learned from data. We therefore map the box centre of face $i$ to its azimuth $\phi_{t,i}$ through the camera calibration, and compute the ITD expected from that direction with the Woodworth spherical-head model~\cite{woodworth1938}:
 \begin{equation}
-  \phi_i=\alpha\arctan\frac{u_i-c_x}{f}+\beta,\qquad
-  \delta_i=\frac{r}{c}\,(\phi_i+\sin\phi_i),
+  \delta_{t,i}=\frac{r}{c}\big(\phi_{t,i}+\sin\phi_{t,i}\big),
   \label{eq:itd}
 \end{equation}
-where $f$ and $c_x$ are camera intrinsics, $\alpha$ and $\beta$ are calibration coefficients, $r$ is the head radius, and $c$ is the speed of sound. We average the GCC-PHAT map over time, normalize it, and read its values at lag $\delta_i$ and the two neighbouring lags, giving $\mathbf{g}_i\in\mathbb{R}^3$. A large $\mathbf{g}_i$ indicates that sound is indeed arriving from the direction of this face.
+where $r$ is the head radius and $c$ is the speed of sound. The GCC-PHAT response around $\delta_{t,i}$ serves as the binaural evidence of this face and, together with the lip features and the face box, forms the representation of the face. Strong evidence indicates that the sound indeed arrives from the direction of the face; moving lips with weak evidence suggest that the sound more likely comes from outside the field of view.
 
-\paragraph{Architecture.}
-Each window contains three types of tokens. The GCC-PHAT map is encoded into an audio token $a_t$ by the audio Transformer of Zhao et al.~\cite{zhao2023egocentric}, the speech features are linearly projected into a speech token $s_t$, and the token of face $i$ is
-\begin{equation}
-  f_{t,i}=W_d\,\mathbf{d}_{t,i}+W_b\,b_{t,i}+W_g\,\mathbf{g}_{t,i},
-\end{equation}
-where $\mathbf{d}_{t,i}$ denotes the lip features. These tokens first pass through one attention layer within the window, which exchanges information between the audio, the speech, and all faces. They then enter a two-layer causal temporal encoder, in which each token attends only to the tokens of the current window and the 30 preceding windows (6\,s), with a learned bias for each window distance. Face tokens additionally carry a track-index embedding, so that the model knows which past tokens belong to the same face track.
+\paragraph{Causal temporal model.}
+A single 0.2\,s window is often insufficient for a decision, for example when the speaker pauses, whereas a speaking turn usually lasts several seconds. After self-attention within the window relates the sound to every face, a causal Transformer therefore aggregates the past 6\,s, so that the current decision can draw on the preceding speaking states.
 
 \paragraph{Outputs and training.}
-For each window, the model predicts four probabilities: $p^{\text{face}}_{t,i}$ that face $i$ is speaking, from an MLP over the output token of the face concatenated with the audio and speech tokens; and $p^{\text{wear}}_t$ that the wearer is speaking, $p^{\text{off}}_t$ that someone off-screen is speaking, and $p^{\text{sp}}_t$ that anyone is speaking, from linear layers over the audio token concatenated with the mean of the face tokens. The four are not mutually exclusive and can be positive at the same time when several people talk. The loss is the sum of the four binary cross-entropy terms. We train on the three datasets jointly; since Ego4D has only monaural audio, its GCC-PHAT map and per-face evidence are set to zero. The model is selected by validation loss.
+For each window, the model outputs the probability $p^{\text{face}}_{t,i}$ that visible face $i$ is speaking, the probability $p^{\text{wear}}_t$ that the wearer is speaking, and the probability $p^{\text{off}}_t$ that someone off-screen is speaking. It also outputs the probability $p^{\text{sp}}_t$ that anyone is speaking, which the supplementary rules of the memory use (Appendix~\ref{app:memory}). The wearer has no face in the image, but the speech of the wearer has a near-zero ITD and a high loudness, and can be detected from the audio~\cite{jiang2022egocentric}. Since several people often speak at the same time, these outputs are not mutually exclusive, and each is trained with a binary cross-entropy loss. The architecture and training details are given in Appendix~\ref{app:perception}.
 
 \subsection{Speaker Memory}
 \label{sec:memory}
 
-The perception model only tells which kind of person is speaking; the speaker memory tells who the off-screen speaker is and where. The memory is a table with one row per person seen or heard so far, storing three items: a face vector $\mathbf{u}_k$, the mean ArcFace~\cite{deng2019arcface} embedding over the person's face tracks; a voice prototype $\mathbf{v}_k$, a weighted sum of voice embeddings collected while the person speaks alone; and the azimuth $\theta_k$ at which the person was last visible, together with the head orientation $\psi_k$ at that time. The wearer has a fixed row $W$ with a voice only, and each person who has been heard but never seen also has a voice-only row.
+The probability $p^{\text{off}}_t$ only indicates that someone off-screen is speaking, not who or where that person is; moreover, once the wearer turns their head, the directions observed earlier change as well. The speaker memory keeps the past observations of every speaker to supply these two pieces of information.
 
-The voice embedding $\mathbf{e}_t$ is extracted by a WavLM~\cite{chen2022wavlm} speaker-verification model from 2\,s of audio ending at $t+0.64$\,s, followed by a linear projection. The projection is trained on the training set with a prototypical loss to separate the different people of the same recording, which is exactly the question at test time: which person of this conversation does a segment of speech belong to. The head orientation $\psi_t$ is estimated from the video alone: we match ORB~\cite{rublee2011orb} features between consecutive frames, take the median horizontal angular displacement of the matches under a pure-rotation assumption, and accumulate it over frames, so no inertial sensor is needed.
+\paragraph{Memory state.}
+Each entry $k$ of the memory $\mathcal{M}$ corresponds to one speaker and is denoted $m_k=(\mathbf{u}_k,\mathbf{v}_k,\theta_k,\psi_k)$, which comprises an ArcFace face embedding~\cite{deng2019arcface}, a voice prototype, the azimuth at which the speaker was last visible, and the head orientation at that time. The wearer has a fixed entry $W$, and every speaker who has never appeared on screen also has an entry; both hold only a voice prototype. The voice embedding $\mathbf{e}_t$ is extracted by a WavLM speaker-verification model~\cite{chen2022wavlm}, and the head orientation $\psi_t$ is estimated by matching features between consecutive frames~\cite{rublee2011orb}. At each window, the memory performs four steps in order: association, attribution, update, and localization.
 
-At each window, the memory performs four steps in order (Algorithm~\ref{alg:memory}).
+\paragraph{Face association.}
+A new face track is matched to the existing entries by the cosine similarity of face embeddings. The most direct choice is to assign it to the most similar entry, but two tracks that appear on screen at the same time must belong to different people. We therefore constrain simultaneously visible tracks not to be assigned to the same entry, and create a new entry if the similarity is below a threshold $t_{\text{link}}$. The azimuth and head orientation of every visible entry are updated accordingly.
 
-\paragraph{Link.}
-A new face track is compared with the rows of the table by face vector and joins the row with the highest cosine similarity if it is at least $t_{\text{link}}$; two tracks that are on screen at the same time belong to different people and are never linked to the same row. Otherwise, a new row is created. Since the face vector of a track becomes more reliable as frames accumulate, the decision is revisited whenever the vector is updated, which affects only later outputs. Every visible person also refreshes $\theta_k$ and $\psi_k$.
-
-\paragraph{Attribute.}
-A visible face is speaking if $p^{\text{face}}>0.5$, and the wearer if $p^{\text{wear}}>0.5$. When $p^{\text{off}}>0.5$, we compare $\mathbf{e}_t$ with the rows of people who are not currently visible and take the most similar one,
+\paragraph{Speech attribution.}
+For visible people and the wearer, the perception model directly tells whether they are speaking; what the memory must answer is whom the off-screen speech belongs to when $p^{\text{off}}_t>0.5$. This speech has no face to match and can only be attributed by voice, and its speaker can only be someone who is not currently visible. We therefore select, among the non-visible entries other than the wearer, the one whose voice prototype is most similar to $\mathbf{e}_t$:
 \begin{equation}
-  k^*=\arg\max_{k\notin\mathcal{V}_t}\cos(\mathbf{e}_t,\mathbf{v}_k),
+  k^*=\arg\max_{k\in\mathcal{M}\setminus(\mathcal{V}_t\cup\{W\})}\cos(\mathbf{e}_t,\mathbf{v}_k),
   \label{eq:name}
 \end{equation}
-where $\mathcal{V}_t$ is the set of visible people. No similarity threshold is used; a new row is created only when there is no candidate. A fallback rule handles the remaining case: if $p^{\text{sp}}>0.5$ but none of the face, wearer, and off-screen probabilities exceeds 0.5, $\mathbf{e}_t$ is compared with everyone, including visible people and the wearer, and the most similar one is taken as the speaker.
+where $\mathcal{V}_t$ is the set of currently visible entries. An off-screen speaker has usually appeared in the memory before, so this step chooses among a few known speakers rather than identifying a speaker in an open set; a new entry is created only when the memory has no candidate.
 
-\paragraph{Update.}
-If exactly one person speaks in the window, $\mathbf{e}_t$ is added to that person's voice prototype, weighted by the corresponding probability; when several people speak, the audio is mixed and no update is made. A voice-only row is merged into another row if their voice similarity is at least $t_{\text{merge}}$ and the two were never seen or heard at the same time. Windows that have already been output keep their labels.
+\paragraph{Voice update.}
+The voice prototypes used for attribution come from earlier observations. While a person speaks on screen, the perception model can determine that this face is speaking, and the voice at that moment can be stored in the entry of the person; after the person leaves the field of view, these voices serve to recognize them. To avoid mixing in other voices, we update a prototype only in windows with exactly one speaker $k$, weighted by the corresponding speaking probability $p_{t,k}$, namely $p^{\text{face}}_{t,i}$ for a visible person, $p^{\text{wear}}_t$ for the wearer, and $p^{\text{off}}_t$ for an off-screen speaker:
+\begin{equation}
+  \mathbf{v}_k\leftarrow\mathbf{v}_k+p_{t,k}\,\mathbf{e}_t.
+  \label{eq:update}
+\end{equation}
 
-\paragraph{Locate.}
-The azimuth of a visible speaker comes directly from the face box, $\phi_i$ in Eq.~\eqref{eq:itd}. For an off-screen speaker $k$, the last azimuth is corrected by the head rotation since then:
+\paragraph{Localization.}
+The azimuth of a visible speaker is $\phi_{t,i}$, obtained from the face box. For a speaker who has left the field of view, the relative direction changes as the wearer turns their head; in seated activities such as conversations, head rotation is the main source of this change~\cite{yun2024swl}. We therefore compensate the last azimuth by the head rotation since the speaker was last visible:
 \begin{equation}
   \hat\theta_{k,t}=\theta_k-(\psi_t-\psi_k).
   \label{eq:turn}
 \end{equation}
-A person who has never been seen has no recorded azimuth; we then fall back to the peak of the GCC-PHAT map, converted to an azimuth through the inverse Woodworth model. Since an ITD cannot distinguish front from back and this person is not visible, an azimuth that falls inside the field of view is mirrored to the back.
-
-All speaking probabilities are thresholded at 0.5; $t_{\text{link}}=0.25$ and $t_{\text{merge}}=0.4$ are chosen on the EgoCom validation set. Apart from the voice projection, the memory has no trained parameters.
-
-\begin{algorithm}[t]
-\caption{Speaker memory at window $t$.}
-\label{alg:memory}
-\begin{algorithmic}[1]
-\Require $p^{\text{face}}_{t,i}, p^{\text{wear}}_t, p^{\text{off}}_t, p^{\text{sp}}_t$; face tracks (boxes, ArcFace vectors); voice $\mathbf{e}_t$; head orientation $\psi_t$
-\State \textbf{Link} each face track to a row; for each visible person $k$: $\theta_k\gets\phi(b_k)$, $\psi_k\gets\psi_t$
-\State $S\gets\{k\in\mathcal{V}_t: p^{\text{face}}_k>0.5\}\cup\{W: p^{\text{wear}}_t>0.5\}$
-\If{$p^{\text{off}}_t>0.5$} $S\gets S\cup\{\textsc{Name}(\mathbf{e}_t,\ \text{people not visible})\}$
-\ElsIf{$p^{\text{sp}}_t>0.5$ \textbf{and} $S=\emptyset$} $S\gets\{\textsc{Name}(\mathbf{e}_t,\ \text{everyone}\cup\{W\})\}$
-\EndIf
-\If{$|S|=1$} add $\mathbf{e}_t$ to the voice prototype of the speaker; if it is a voice-only row, try to merge it
-\EndIf
-\State \textbf{Output} $(k,\hat\theta_{k,t})$ for each $k\in S\setminus\{W\}$, and $W$ if $W\in S$
-\Statex \textsc{Name}$(\mathbf{e},C)$: the row in $C$ with a voice prototype most similar to $\mathbf{e}$; a new voice-only row if $C$ has none
-\end{algorithmic}
-\end{algorithm}
+The direction of a speaker who has never appeared on screen is estimated from the peak of the GCC-PHAT. The threshold $t_{\text{link}}$ is chosen on the validation set; the full procedure and the remaining details are given in Appendix~\ref{app:memory}.

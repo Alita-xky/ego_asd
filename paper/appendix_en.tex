@@ -1,0 +1,60 @@
+% Appendix, English version of paper/appendix_zh_1226.md, 2026-12-26.
+\section{Perception Model Details}
+\label{app:perception}
+
+\paragraph{Feature extraction.}
+Faces are detected in every frame by SCRFD~\cite{guo2021scrfd} and linked into tracks across frames by Hungarian matching on box IoU. Each window takes a segment of $2\tau=1.28$\,s centred on it. Lip features are extracted for every detected face by the lip encoder of DOLPHIN~\cite{li2026dolphin}, together with the normalized face box. Speech features come from the Whisper-large-v3 encoder~\cite{radford2023whisper}; to meet the online constraint, its input is the 6.64\,s of audio ending at $t+\tau$ instead of the original 30\,s segment, and the part of its output covering the current segment is split along time into 8 bins, each of which is reduced in dimension before concatenation. GCC-PHAT~\cite{knapp1976gcc} is computed between the left and right channels and records the correlation at every ITD for each time step of the segment. All encoders are frozen.
+
+\paragraph{Calibration and binaural evidence.}
+The azimuth of face $i$ is obtained from the horizontal coordinate $u_{t,i}$ of its box centre,
+\begin{equation}
+  \phi_{t,i}=\alpha\arctan\frac{u_{t,i}-c_x}{f}+\beta,
+\end{equation}
+where $f$ and $c_x$ are camera intrinsics and $\alpha$ and $\beta$ are calibration coefficients. The head radius in Eq.~\eqref{eq:itd} is $r=8.75$\,cm. The binaural evidence $\mathbf{g}_{t,i}$ consists of the values of the time-averaged and normalized GCC-PHAT curve at $\delta_{t,i}$ and at the two neighbouring ITDs; it is set to zero when $\delta_{t,i}$ falls outside the measurable range, and a validity flag is appended.
+
+\paragraph{Architecture.}
+Each window contains three types of tokens. The audio token is the class token of the audio Transformer of Zhao et al.~\cite{zhao2023egocentric}; the speech token is obtained from the 8 bins of speech features by an MLP; and the token of face $i$ is
+\begin{equation}
+  \mathbf{f}_{t,i}=h_d(\mathbf{d}_{t,i})+h_b(\mathbf{b}_{t,i})+h_g(\mathbf{g}_{t,i}),
+\end{equation}
+where $\mathbf{d}_{t,i}$ and $\mathbf{b}_{t,i}$ are the lip features and the face box, $h_d$ is a two-layer MLP, and $h_b$ and $h_g$ are linear layers. Within the window, one 4-head self-attention layer is applied. The temporal model is a two-layer, 4-head causal Transformer in which every token attends to the tokens of the current window and the preceding 30 windows, and a bias learned for each window distance is added to the attention scores. Every token carries a type embedding, and face tokens additionally carry a track embedding that marks the past tokens of the same face track. $p^{\text{face}}_{t,i}$ is computed by a two-layer MLP from the output token of the face concatenated with the output audio and speech tokens; the other three probabilities are computed by linear layers from the output audio token concatenated with the mean of the output face tokens.
+
+\paragraph{Training.}
+The three datasets are used jointly for training. Since Ego4D has only monaural audio, its GCC-PHAT input and binaural evidence are set to zero. The optimizer, batch size, and early-stopping rule are given in Sec.~\ref{sec:setup}.
+
+\section{Speaker Memory Details}
+\label{app:memory}
+
+\paragraph{Online face embedding and association.}
+The embedding of a face track at time $t$ is the mean ArcFace~\cite{deng2019arcface} vector of at most 8 frames with the highest detection scores up to $t$; when the track ends, it equals the embedding of the whole track. Since the embedding changes as observations accumulate, the association is re-decided after every update of the embedding, which affects only later outputs.
+
+\paragraph{Voice embedding.}
+The WavLM speaker-verification model~\cite{chen2022wavlm} extracts an embedding from the 2\,s of audio ending at $t+\tau$, followed by a linear projection. The projection is trained on the training set with a prototypical loss: each batch is drawn from single-speaker windows of one conversation, and each window is classified among the speakers of that conversation by cosine similarity, with the prototype of each speaker computed from the other windows in the batch.
+
+\paragraph{Head orientation.}
+ORB~\cite{rublee2011orb} features are matched between consecutive video frames at 5\,fps. Under a pure-rotation assumption, the median horizontal angular displacement of the matches is taken as the rotation between the two frames, and accumulating it over frames gives $\psi_t$.
+
+\paragraph{Supplementary attribution rules.}
+Eq.~\eqref{eq:name} uses no similarity threshold, because on the EgoCom validation set a threshold turns part of the attributions into new entries. If $p^{\text{sp}}_t>0.5$ while none of $p^{\text{face}}_{t,i}$, $p^{\text{wear}}_t$, and $p^{\text{off}}_t$ exceeds 0.5, Eq.~\eqref{eq:name} is applied with all entries, including $W$, as candidates, and the most similar one is taken as speaking; if it is a visible person, that face is considered speaking. A voice-only entry is merged with another entry if their voice similarity is at least $t_{\text{merge}}=0.4$ and the two have never appeared at the same time; windows already output keep their labels. Both $t_{\text{link}}=0.25$ and $t_{\text{merge}}$ are chosen on the EgoCom validation set.
+
+\paragraph{Direction of unseen speakers.}
+For a speaker who has never appeared on screen, the azimuth is obtained by inverting Eq.~\eqref{eq:itd} at the ITD of the GCC-PHAT peak. Since an ITD cannot distinguish front from back and this speaker is not visible, a solution that falls inside the field of view is mirrored to the back.
+
+\begin{algorithm}[h]
+\caption{Speaker memory at window $t$.}
+\label{alg:memory}
+\begin{algorithmic}[1]
+\Require $p^{\text{face}}_{t,i}, p^{\text{wear}}_t, p^{\text{off}}_t, p^{\text{sp}}_t$; face tracks; voice embedding $\mathbf{e}_t$; head orientation $\psi_t$
+\State Associate face tracks with entries; for every visible entry $k$ with face $i$: $\theta_k\gets\phi_{t,i}$, $\psi_k\gets\psi_t$
+\State $\mathcal{S}_t\gets\{k\in\mathcal{V}_t: p^{\text{face}}_{t,i}>0.5\}\cup\{W: p^{\text{wear}}_t>0.5\}$
+\If{$p^{\text{off}}_t>0.5$}
+  \State $\mathcal{S}_t\gets\mathcal{S}_t\cup\{k^*\}$ \Comment{Eq.~\eqref{eq:name}}
+\ElsIf{$p^{\text{sp}}_t>0.5$ \textbf{and} $\mathcal{S}_t=\emptyset$}
+  \State $\mathcal{S}_t\gets\{\arg\max_{k\in\mathcal{M}}\cos(\mathbf{e}_t,\mathbf{v}_k)\}$
+\EndIf
+\If{$|\mathcal{S}_t|=1$}
+  \State update the voice prototype by Eq.~\eqref{eq:update}; try to merge
+\EndIf
+\State \Return $(k,\hat\theta_{k,t})$ for $k\in\mathcal{S}_t\setminus\{W\}$, with $\phi_{t,i}$ if visible and Eq.~\eqref{eq:turn} otherwise; $W$ if $W\in\mathcal{S}_t$
+\end{algorithmic}
+\end{algorithm}
