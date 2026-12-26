@@ -1,6 +1,6 @@
 \begin{figure*}[t]
   \centering
   \includegraphics[width=\textwidth]{figs/system.pdf}
-  \caption{Overview of our online framework. Frozen features from the video and binaural audio feed a causal perception model. The model adds per-face ITD evidence to each face token, attends over the past 6\,s, and predicts for each window whether each visible face, the wearer, someone off-screen, or anyone is speaking. The speaker memory stores each person's face and voice embeddings, together with their last azimuth $\theta$ and the head yaw $\psi$ at that time. In the example (Fig.~\ref{fig:teaser}(d)), the off-screen speech is attributed to A by voice, and A's direction is updated by the head turn since then, $\theta-(\psi_t-\psi)$.}
+  \caption{Overview of our online framework. Frozen features from the video and binaural audio feed a causal perception model. The model adds per-face binaural evidence to each face token, attends over the past 6\,s, and predicts for each window whether each visible face, the wearer, someone off-screen, or anyone is speaking. The speaker memory stores each person's face and voice embeddings, together with their last azimuth $\theta$ and the head yaw $\psi$ at that time. In the example (Fig.~\ref{fig:teaser}(d)), the off-screen speech is attributed to A by voice, and A's direction is updated by the head turn since then, $\theta-(\psi_t-\psi)$.}
   \label{fig:system}
 \end{figure*}

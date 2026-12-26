@@ -1,7 +1,7 @@
 """Fig. 2 system overview (12-26, v2): inputs -> frozen features -> causal perception model (avsl.stream, C2L) -> speaker
 memory (avsl.memory: link / update / name / merge / locate + fallback) -> output (who + where).
 Checked against code 12-26: stream.py = per-window attention over [audio, speech, faces] + causal attention over the past
-NP = 30 windows (6 s), four outputs (face / wearer / off-screen / anyone speaks), --lage 1 = per-face ITD evidence (GCC
+NP = 30 windows (6 s), four outputs (face / wearer / off-screen / anyone speaks), --lage 1 = per-face binaural evidence (GCC
 energy at the lag each face's box implies); memory.py defaults merge = fallback = voice-only rows = 1; a row's direction
 = last azimuth theta and the wearer's yaw psi at that time.
 One consistent example = teaser moment (d), EC_S02_R1 frame 1634: B and C visible and silent, A speaks off-screen; the
@@ -20,14 +20,14 @@ from PIL import Image
 H = os.path.dirname(os.path.abspath(__file__))
 INK, MUTE, LINE, BUS, EDGE = '#262A30', '#7A818B', '#5F6670', '#B5BBC3', '#C9CED6'
 FEA, PER, MEM = '#F3F4F6', '#EDF3FA', '#F7F3EC'
-ACC = '#C2571A'                                    # accent: the per-face ITD evidence
+ACC = '#C2571A'                                    # accent: the per-face binaural evidence
 PC = {'A': '#E4743A', 'B': '#3A78D4', 'C': '#2A9D68'}; WEAR = '#8A5CC2'
 TOK = {'audio': '#8C9BB0', 'speech': '#5AA9A3', 'face': '#E9A66A'}
 plt.rcParams.update({'font.family': 'Helvetica', 'font.size': 6.5, 'text.color': INK, 'pdf.fonttype': 42, 'mathtext.fontset': 'custom',
                      'mathtext.rm': 'Helvetica', 'mathtext.it': 'Helvetica:italic'})
 FW, FH = 7.0, 2.42
 fig = plt.figure(figsize=(FW, FH)); ax = fig.add_axes([0, 0, 1, 1]); ax.set_xlim(0, FW); ax.set_ylim(0, FH); ax.axis('off')
-YF, YI, YS = 1.6, 1.06, 0.62                        # rows: faces, ITD map, speech
+YF, YI, YS = 1.6, 1.06, 0.62                        # rows: faces, binaural features, speech
 BOT, TOP = 0.32, 2.07                               # containers
 TY = TOP - 0.11                                     # titles, inside the containers
 
@@ -80,7 +80,7 @@ ax.text(0.48, 0.6, 'binaural audio', ha='center', va='top', fontsize=5.8, color=
 EX, EW, EH = 1.04, 0.78, 0.3
 rbox(EX - 0.06, BOT, EW + 0.12, TOP - BOT, FEA, r=0.07, z=0)
 title(EX, 'Features'); snow(EX + 0.5, TY, 0.05)
-for yc, t1, t2 in [(YF, 'lip features', 'DOLPHIN'), (YI, 'ITD map', 'GCC-PHAT'), (YS, 'speech features', 'causal Whisper')]:
+for yc, t1, t2 in [(YF, 'lip features', 'DOLPHIN'), (YI, 'binaural features', 'GCC-PHAT'), (YS, 'speech features', 'causal Whisper')]:
     rbox(EX, yc - EH / 2, EW, EH, 'white', ec=EDGE, lw=0.6)
     ax.text(EX + EW / 2, yc + 0.045, t1, ha='center', va='center', fontsize=6.3)
     ax.text(EX + EW / 2, yc - 0.075, t2, ha='center', va='center', fontsize=5.5, color=MUTE)
@@ -101,15 +101,16 @@ ax.text(tc, YF + 0.09, 'face tokens', ha='center', va='bottom', fontsize=5.5, co
 ax.text(tc, YI - 0.09, 'audio token', ha='center', va='top', fontsize=5.5, color=MUTE)
 ax.text(tc, YS - 0.09, 'speech token', ha='center', va='top', fontsize=5.5, color=MUTE)
 arr((EX + EW + 0.02, YF), (FX - 0.02, YF)); arr((EX + EW + 0.02, YI), (FX + (TS + TG) - 0.02, YI)); arr((EX + EW + 0.02, YS), (FX + (TS + TG) - 0.02, YS))
-# per-face ITD evidence: face box -> expected ITD, read off the ITD map, added to that face's token
-EVX, EVW, EVH = PX + 0.08, 0.52, 0.27; EVY = (YF + YI) / 2 - EVH / 2
+# per-face binaural evidence: face box -> expected ITD, read off GCC-PHAT, added to that face's token
+EVX, EVW, EVH = PX + 0.08, 0.52, 0.29; EVY = (YF + YI) / 2 - EVH / 2 - 0.035
 rbox(EVX, EVY, EVW, EVH, 'white', ec=ACC, lw=0.9, z=2)
-ax.text(EVX + EVW / 2, EVY + EVH / 2 + 0.045, 'per-face', ha='center', va='center', fontsize=5.7, color=ACC)
-ax.text(EVX + EVW / 2, EVY + EVH / 2 - 0.05, 'ITD evidence', ha='center', va='center', fontsize=5.7, color=ACC)
-ex_ = EVX + 0.1
-arr((ex_, YI + 0.01), (ex_, EVY - 0.01))                                                   # ITD map -> evidence
+for k_, t_ in enumerate(['per-face', 'binaural', 'evidence']):
+    ax.text(EVX + EVW / 2 + 0.03, EVY + EVH / 2 + 0.075 - k_ * 0.075, t_, ha='center', va='center', fontsize=5.7, color=ACC)
+ex_ = EVX + 0.07
+arr((ex_, YI + 0.01), (ex_, EVY - 0.01))                                                   # GCC-PHAT -> evidence
 arr((ex_, YF - 0.01), (ex_, EVY + EVH + 0.01), ls=(0, (2, 1.5)))                           # face box -> evidence
 ax.text(ex_ + 0.03, (YF + EVY + EVH) / 2 + 0.005, 'box', fontsize=5.2, color=MUTE, va='center')
+ax.text((EX + EW + FX) / 2 + 0.12, YF + 0.03, 'lip + box', ha='center', va='bottom', fontsize=5.2, color=MUTE)   # the face token gets lips + box too
 arr((EVX + EVW + 0.01, EVY + EVH / 2), (FX + (TS + TG) + TS / 2, YF - TS / 2 - 0.02), rad=0.25, col=ACC)
 # per-window attention
 AX_, AW = FX + 3 * (TS + TG) + 0.07, 0.22
