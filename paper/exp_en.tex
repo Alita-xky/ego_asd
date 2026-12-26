@@ -18,7 +18,15 @@ Data splits, annotations, and implementation details of all methods are given in
 
 \subsection{Evaluation Metrics}
 \label{sec:metrics}
-The output at each window is a set of (identity, azimuth) pairs. (1) \emph{Angular HOTA}: a prediction matches a ground-truth speaker of the same window if their azimuth error is at most 20$^\circ$, and identity association is scored as in HOTA~\cite{luiten2021hota}; on EasyCom we also report HOTA on off-screen speakers. (2) \emph{DER} on 0.2\,s windows, with the wearer counted as a speaker and predicted identities mapped one-to-one to ground-truth identities by the Hungarian algorithm; it measures who is speaking regardless of direction. (3) Ego4D has no direction labels; we report its official DER and face-level speaking-detection mAP.
+
+\paragraph{Tracking.}
+Our task requires a system to keep recognizing the same person in the correct direction. Following AVTracker~\cite{wang2026avtrack}, we therefore use TrackEval~\cite{luiten2021hota} to compute HOTA with its decomposition into DetA and AssA, as well as IDF1. These metrics originally decide whether a prediction matches a ground truth by mask overlap, but people outside the field of view have no face box, so we use the azimuth error instead: a prediction and a ground truth in the same window can be matched if their azimuth error is at most 20$^\circ$, the threshold commonly used in sound event localization~\cite{mesaros2019seld}. Since azimuth is defined only for people other than the wearer, the wearer is excluded from the tracking metrics; EgoCom further lacks off-screen direction labels, so its tracking metrics cover only people in view. EasyCom, in contrast, provides off-screen directions, and on it we additionally report HOTA on off-screen speakers.
+
+\paragraph{Diarization and detection.}
+As the tracking metrics do not cover the wearer, we also report the diarization error rate (DER). DER is computed on 0.2\,s windows and considers only who is speaking, not where, and therefore includes the wearer and off-screen people. In addition, we report the face-level active speaker detection mAP on all three datasets for a direct comparison with active speaker detection methods. Ego4D has no direction labels; DER and mAP are its only two metrics, both computed with the official protocol.
+
+\paragraph{Latency.}
+Real-time interaction requires a system to respond quickly, so we also compare the latency of all methods, defined as the sum of look-ahead and computation time. The look-ahead is the length of future input that must be awaited before a window can be decided, and the computation time is the time needed to process one window. The computation time of all methods is measured on the same Ascend 910B2, with details in Appendix~\ref{app:details}.
 
 \subsection{Main Results}
 
