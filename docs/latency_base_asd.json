@@ -1,0 +1,27 @@
+{
+ "mfcc": {
+  "median_ms": 18.03,
+  "p90_ms": 18.16,
+  "note": "CPU, 6 s audio"
+ },
+ "talknet": {
+  "median_ms": 142.61,
+  "p90_ms": 145.69,
+  "note": "4 faces batched, clips 1+2+4+6 s ending now"
+ },
+ "lightasd": {
+  "median_ms": 222.03,
+  "p90_ms": 229.67,
+  "note": "4 faces batched, clips 1+2+4+6 s ending now"
+ },
+ "_info": {
+  "talknet_loop": {
+   "median_ms": 374.13,
+   "p90_ms": 379.35
+  },
+  "lightasd_loop": {
+   "median_ms": 653.15,
+   "p90_ms": 700.69
+  }
+ }
+}

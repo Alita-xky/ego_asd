@@ -63,11 +63,18 @@ def part_asd(a, dev, sync, K, rec):
 
 
 def part_dz(a, dev, sync, rec):
+    sys.path.insert(0, f'{R}/code/audio_only')
     for p in (f'{A}/DiariZen', f'{A}/DiariZen/pyannote-audio', f'{A}/venv/lib/python3.11/site-packages'):
         sys.path.append(p)                                     # after the main env: its torch / numpy / scipy win
+    import pyannote                                            # namespace package: add DiariZen's pyannote.audio + pipeline
+    for p in (f'{A}/DiariZen/pyannote-audio/pyannote', f'{A}/venv/lib/python3.11/site-packages/pyannote'):
+        pyannote.__path__.append(p)
+    import torchaudio                                          # torchaudio 2.10 dropped these; pyannote 3.1 only names them
+    for n, v in (('AudioMetaData', type('AudioMetaData', (), {})), ('list_audio_backends', lambda: ['soundfile'])):
+        if not hasattr(torchaudio, n): setattr(torchaudio, n, v)
+    import diarizen_online as DO
     from scipy.ndimage import median_filter
     from diarizen.pipelines.inference import DiariZenPipeline
-    sys.path.insert(0, f'{R}/code/audio_only'); import diarizen_online as DO
     pipe = DiariZenPipeline.from_pretrained('BUT-FIT/diarizen-wavlm-large-s80-md-v2')
     seg = pipe._segmentation.model.eval().to(dev); emb = pipe._embedding
     print('TYPES', type(seg).__name__, type(emb).__name__, flush=True)

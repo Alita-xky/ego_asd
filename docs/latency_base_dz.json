@@ -1,0 +1,23 @@
+{
+ "dz_seg": {
+  "median_ms": 48.01,
+  "p90_ms": 50.39,
+  "note": "segmentation, past 8 s, incl. host copies"
+ },
+ "dz_emb": {
+  "median_ms": 12.47,
+  "p90_ms": 13.0,
+  "note": "4 local speakers (upper bound), 8 s masked"
+ },
+ "dz_filter": {
+  "median_ms": 0.23,
+  "p90_ms": 0.23,
+  "note": "CPU, one update"
+ },
+ "dz_cluster": {
+  "median_ms": 0.3,
+  "p90_ms": 0.3,
+  "note": "CPU, whole-file clustering / 1956 updates (0.npz)"
+ },
+ "_info": {}
+}
