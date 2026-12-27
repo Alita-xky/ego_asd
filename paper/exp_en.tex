@@ -72,34 +72,35 @@ In Figure~\ref{fig:qual}, the wearer turns their head back and forth by about 60
 
 \subsection{Ablation Study}
 
-\begin{table*}[t]
+\begin{table}[t]
 \centering
-\caption{Ablations of the online system, one change per row. Ego4D: official DER with annotated face boxes; Ego4D has no direction labels, so head-turn compensation does not affect it.}
+\caption{Ablation study. HOTA$_{\text{off}}$: HOTA on off-screen speakers. The offline rows are references without the online constraint.}
 \label{tab:abl}
 \small
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\columnwidth}{!}{%
 \begin{tabular}{lccccc}
 \toprule
- & \multicolumn{2}{c}{EasyCom} & \multicolumn{2}{c}{EgoCom} & Ego4D \\
-\cmidrule(lr){2-3}\cmidrule(lr){4-5}
-Setting & HOTA$\uparrow$ (off) & DER$\downarrow$ & HOTA$\uparrow$ & DER$\downarrow$ & DER$\downarrow$ \\
+ & \multicolumn{3}{c}{EasyCom} & \multicolumn{2}{c}{EgoCom} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-6}
+Setting & HOTA$\uparrow$ & HOTA$_{\text{off}}$$\uparrow$ & DER$\downarrow$ & HOTA$\uparrow$ & DER$\downarrow$ \\
 \midrule
-Full model & 67.7 (29.4) & 28.0 & 61.9 & 43.6 & 61.7 \\
+Ours & 67.7 & 29.4 & 28.0 & 61.9 & 43.6 \\
 \midrule
-\multicolumn{6}{l}{\emph{Perception}} \\
-\quad w/o per-face binaural evidence & 66.6 (29.5) & 28.8 & 60.7 & 45.0 & 64.3 \\
-\quad TalkNet scores for visible faces & 64.5 (28.1) & 29.9 & 57.9 & 47.0 & 63.1 \\
-\multicolumn{6}{l}{\emph{Memory}} \\
-\quad w/o head-turn compensation & 66.0 (13.1) & 28.0 & 61.5 & 43.6 & -- \\
-\quad w/o fallback rule & 67.5 (31.2) & 28.4 & 62.6 & 42.8 & 62.8 \\
-\quad w/o merging & 67.7 (29.4) & 28.0 & 61.9 & 44.2 & 61.8 \\
-\quad w/o voice-only rows & 67.8 (29.9) & 28.0 & 61.9 & 42.6 & 61.1 \\
+\multicolumn{6}{l}{\emph{Perception model}} \\
+\quad w/o per-face binaural evidence & 66.6 & 29.5 & 28.8 & 60.7 & 45.0 \\
+\quad TalkNet scores for faces & 64.5 & 28.1 & 29.9 & 57.9 & 47.0 \\
+\multicolumn{6}{l}{\emph{Speaker memory}} \\
+\quad w/o speaker memory & 66.4 & 2.7 & 29.9 & 63.4 & 47.5 \\
+\quad attribution by direction & 66.7 & 17.5 & 28.8 & 61.8 & 50.6 \\
+\quad w/o head-motion compensation & 66.0 & 13.1 & 28.0 & 61.5 & 43.6 \\
 \midrule
 \multicolumn{6}{l}{\emph{Reference: offline}} \\
-\quad offline face linking (whole tracks) & 68.0 (34.2) & 27.0 & 63.5 & 41.2 & 59.7 \\
-\quad fully offline system ($\pm$3\,s context) & 72.1 (40.1) & 24.0 & 62.1 & 41.4 & 60.0 \\
+\quad offline face linking & 68.0 & 34.2 & 27.0 & 63.5 & 41.2 \\
+\quad fully offline & 72.1 & 40.1 & 24.0 & 62.1 & 41.4 \\
 \bottomrule
-\end{tabular}
-\end{table*}
+\end{tabular}}
+\end{table}
 
 Table~\ref{tab:abl} reports the ablations. \textbf{Head-turn compensation is the key to off-screen localization}: without it, the off-screen HOTA on EasyCom drops from 29.4 to 13.1, while the visible part is unaffected. \textbf{Replacing the face scores of our perception model with TalkNet} lowers HOTA by 3--4 points and raises DER by 2--3 points. \textbf{Removing the per-face binaural evidence} lowers HOTA by 1.1 and 1.2 points and raises DER by 0.8 and 1.4 points on EasyCom and EgoCom. The gain lies in the visible part (visible HOTA 70.1 vs.\ 68.5 on EasyCom and 65.5 vs.\ 64.4 on EgoCom): the evidence tells whether the sound comes from a given visible face. \textbf{The fallback rule, merging, and voice-only rows have small effects}; on EgoCom, removing the fallback rule or voice-only rows is even slightly better. All three were fixed on the validation set, and we report their test results as they are. \textbf{The cost of the online constraint}: offline face linking gains 0.3--1.6 HOTA and 4.8 off-screen HOTA. The same framework can also run fully offline: with a context model that sees 3\,s into the future, features computed on whole 30\,s segments, and face linking over whole tracks, it reaches 72.1 HOTA (40.1 off-screen) and 24.0 DER on EasyCom. Most of this gain is off-screen (+10.7), where naming by voice profits from longer and cleaner evidence; on EgoCom the gain is small (+0.2 HOTA, $-$2.2 DER), and the Ego4D mAP is the same (70.1).
 
