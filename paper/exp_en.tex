@@ -68,7 +68,7 @@ Our method achieves the best results on all metrics of the two binaural datasets
 
 \subsection{Qualitative Results}
 
-In Figure~\ref{fig:qual}, the wearer turns their head back and forth by about 60$^\circ$ between A and B, so that the two move in and out of view. Our method reports each person under the same identity on both sides of the field of view, and the directions follow the head turns: A is off-screen to the right in (a) and comes into view in (b) after the turn, and is recognized as A with the correct direction in both; in (c), B speaks off-screen together with the wearer, and both are reported. The errors of the baselines follow from their design. TalkNet scores only visible faces, so a speaker who leaves the view is no longer reported. DiariZen + TalkNet can map speaker clusters to faces only through their co-occurrence with the faces that TalkNet labels as speaking; this mapping is error-prone, as the speech of A is assigned to C in (a) and (b), and a speaker without a matched face takes the GCC-PHAT direction, which places B behind the wearer in (c).
+In Figure~\ref{fig:qual}, the wearer turns their head back and forth by about 60$^\circ$, so that A and B move in and out of view. Our method reports each person under the same identity on both sides of the field of view, with directions that follow the head turns. TalkNet stops reporting a speaker once they leave the view, and DiariZen + TalkNet often assigns the speech to the wrong person or places off-screen speakers behind the wearer.
 
 \subsection{Ablation Study}
 
