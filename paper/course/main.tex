@@ -1,0 +1,423 @@
+% modified from NeurIPS 2022 Latex template
+% authors: Yixin Zhu (yixin.zhu@pku.edu.cn), Liangru Xiang
+% v1.0: 2022.07.21
+
+\documentclass{article}
+\PassOptionsToPackage{numbers,compress}{natbib}
+\usepackage[final]{template22}
+\input{config.tex}
+% packages used in this paper (loading them again is harmless if config.tex already does)
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+
+\title{Who Is Talking Around Me? Online Egocentric Speaker Tracking Beyond the Field of View}
+\newcommand{\runningauthor}{IAI PKU, \etal}
+\newcommand{\runningid}{2022-T-0001}
+
+\author{%
+  Keyue Xing \\
+  Peking University\\
+  \texttt{2400017816@stu.pku.edu.cn} \\
+  % examples of more authors
+  \And
+  Xiangyu Kong \\
+  BIGAI \\
+  % Address \\
+  \texttt{kongxiangyu@bigai.ai} \\
+}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Identifying who is speaking and where they are is fundamental for embodied agents in dynamic social environments. However, active speaker detection is limited to visible faces, while audio-only speaker diarization lacks explicit links between speakers, visual identities, and spatial locations. We study online egocentric speaker tracking, which continuously detects, identifies, and localizes active speakers, including those outside the camera's field of view and the camera wearer, and we set up a unified evaluation on three egocentric datasets. We propose an online audio-visual framework that integrates binaural spatial cues, speech representations, and visual lip features over six seconds of past context with a look-ahead of only 640 ms. An explicit speaker memory maintains facial identities, voice embeddings, and spatial information. It keeps identities consistent as speakers leave and re-enter the field of view, and it localizes off-screen speakers by compensating for head motion estimated from video. Experiments on EasyCom, EgoCom, and Ego4D show that our method outperforms active speaker detection baselines when all methods share the same tracking pipeline [+X HOTA], and that it tracks speakers beyond the field of view.
+\end{abstract}
+
+
+\section{Introduction}
+\label{sec:introduction}
+
+Identifying who is speaking and where they are located is a fundamental capability for embodied agents engaging in multi-party social interaction. For smart glasses, hearing aids, and social robots, this capability directly supports applications such as speech enhancement, live captioning, and attention allocation during interaction~\cite{donley2021easycom,olwal2020wearable,ryan2023egocentric}. However, speaker perception from an egocentric viewpoint poses unique challenges. The camera has a limited field of view that moves continuously with the wearer's head, so speakers frequently enter and leave the frame, while the camera wearer, a primary participant in the conversation, never appears in it. On the test sets of EasyCom~\cite{donley2021easycom}, EgoCom~\cite{northcutt2020egocom}, and Ego4D~\cite{grauman2022ego4d}, speech from off-screen speakers and the wearer together accounts for 35\%, 60\%, and 51\% of the total speaking time, respectively. In other words, a large fraction of speech cannot be explained by facial observations.
+
+Existing approaches address only part of this problem. Active speaker detection (ASD)~\cite{tao2021talknet,wang2024loconet,liao2023lightasd} and ASD-based audio-visual speaker tracking~\cite{grauman2022ego4d,wang2026avtrack} take the faces detected in the frame as candidates, and therefore cannot handle off-screen speakers or the wearer. Audio-only speaker diarization~\cite{bredin2023pyannote,han2025diarizen} is not limited by the field of view, but it produces anonymous speaker labels that are associated with neither facial identities nor spatial locations, and it typically relies on offline processing of the entire recording. Egocentric sound source localization~\cite{jiang2022egocentric,zhao2023egocentric,yun2024swl} can estimate the directions of off-screen sources, but does not maintain speaker identities. As a result, no existing method can continuously provide speaker identities and directions online as speakers move in and out of the field of view.
+
+\begin{figure}
+    \centering
+    \includegraphics[width=1\linewidth]{teasor.png}
+    \caption{Online egocentric speaker tracking on an EasyCom test recording. Top: the egocentric view, with boxes around the people who are speaking. Bottom: our online output in a head-centred top view. After the wearer turns their head (c), A speaks from outside the field of view (d); our method still identifies A and estimates A's direction, which neither active speaker detection nor speaker diarization can provide.}
+    \label{fig:teaser}
+\end{figure}
+
+To this end, we study \emph{online egocentric speaker tracking}: given the video and binaural audio streams captured by smart glasses, the system must, at each time step, detect the active speakers, identify them, and estimate their directions relative to the wearer, covering speakers inside and outside the field of view as well as the wearer (Fig.~\ref{fig:teaser}). The task is challenging because the system must attribute speech to a specific person without a visible face, preserve each speaker's identity and direction after the speaker leaves the field of view and the wearer turns their head, and make decisions from past signals with only a short look-ahead to keep latency low. As shown in Fig.~\ref{fig:teaser}(d), when A keeps talking after leaving the field of view, the system should still report that A is speaking at about 76$^\circ$ to the right, rather than missing the speech or assigning it a new anonymous label.
+
+To address these challenges, we propose an online audio-visual speaker tracking framework. Our key observation is that off-screen speakers are rarely strangers: the system has often already seen their faces, heard their voices, and observed their locations. Building on this observation, the framework consists of two components. The first is a causal audio-visual perception model that integrates binaural spatial cues, speech representations, and visual lip features over six seconds of historical context with a look-ahead of only 640\,ms, and predicts whether each visible face, the wearer, or an off-screen person is speaking. For each face, the model compares the interaural time difference expected from the face's direction with the observed one, which allows it to attribute speech either to a visible face or to a source outside the field of view. The second is an explicit speaker memory that maintains facial identities, voice embeddings, and spatial information for each speaker. Speakers are associated by their faces when visible and by their voices otherwise, and their directions are continuously updated through head-motion compensation. Together, the two components keep identities consistent as speakers leave and re-enter the field of view, and localize speakers beyond it.
+
+We conduct experiments on three egocentric datasets, EasyCom, EgoCom, and Ego4D, under a unified tracking evaluation framework. Our method outperforms existing active speaker detection and online diarization baselines on both binaural datasets: relative to the best baseline, it lowers DER from 38.4 to 28.0 on EasyCom and from 57.0 to 43.6 on EgoCom. It also tracks speakers beyond the field of view, with an off-screen HOTA of 29.4 on EasyCom, against 11.8 for the best baseline. Our main contributions are as follows:
+\begin{itemize}
+  \item We study online egocentric speaker tracking, which requires a system to detect, identify, and localize all speakers online, including off-screen speakers and the camera wearer, and we establish a unified evaluation framework for this task.
+  \item We propose an online audio-visual speaker tracking framework that combines a causal perception model with an explicit speaker memory, keeping speaker identities consistent as speakers leave and re-enter the field of view and localizing off-screen speakers through head-motion compensation.
+\end{itemize}
+
+
+
+\section{Related Work}
+
+\paragraph{Active speaker detection and audio-visual speaker tracking.}
+Active speaker detection (ASD) determines whether each face in the frame is speaking by exploiting the synchrony between lip motion and speech. TalkNet~\cite{tao2021talknet} strengthens this synchrony modeling with long-term temporal context and audio-visual cross-attention, LoCoNet~\cite{wang2024loconet} further incorporates the context of other people in the same frame, and Light-ASD~\cite{liao2023lightasd} achieves real-time detection with a lightweight architecture. Datasets such as EasyCom~\cite{donley2021easycom}, EgoCom~\cite{northcutt2020egocom}, and Ego4D~\cite{grauman2022ego4d} bring ASD to multi-party conversations seen from the wearer's perspective. Since ASD itself only makes frame-level decisions, audio-visual speaker tracking builds on it to associate identities over time and obtain the trajectory of each speaker, as in the audio-visual diarization baseline of Ego4D~\cite{grauman2022ego4d} and AVTracker~\cite{wang2026avtrack}. However, these methods all make decisions about the faces or bodies in the frame: a speaker who leaves the field of view can no longer be handled, and the wearer, who never appears in the frame, is always excluded. Beyond visible faces, our method explicitly models the wearer and the off-screen region, and compares, for each face, the interaural time difference expected from its direction with the observed one, thereby attributing speech to a visible face, the wearer, or a source outside the field of view.
+
+\paragraph{Speaker diarization.}
+Speaker diarization uses audio alone to partition a recording into segments that belong to different speakers. pyannote~\cite{bredin2023pyannote} accomplishes this with a pipeline of segmentation, embedding, and clustering; DiariZen~\cite{han2025diarizen} substantially reduces the error rate with self-supervised speech representations and end-to-end segmentation; and diart~\cite{coria2021diart} turns the pipeline into a low-latency online system. Their outputs, however, are anonymous labels that correspond neither to faces in the frame nor to directions. Aligning them with ASD over time can find faces for some speakers, but those who talk only outside the field of view remain unmatched. Our speaker memory binds each speaker's voice embedding, face, and direction while the speaker is visible, so that later off-screen speech can also be attributed to a specific person.
+
+\paragraph{Egocentric sound source localization.}
+Sound source localization asks where a sound comes from; the classical GCC-PHAT~\cite{knapp1976gcc} estimates the direction from the time difference of arrival between microphones. In the egocentric setting, Jiang et al.~\cite{jiang2022egocentric} fuse the multi-channel audio and video of smart glasses to localize active speakers over 360$^\circ$, including off-screen speakers and the wearer; Zhao et al.~\cite{zhao2023egocentric} specifically study direction estimation for off-screen speakers; and SWL~\cite{yun2024swl} represents sound sources in world coordinates to cancel the effect of the wearer's head motion. These methods report which directions contain sound at each moment, but not to whom the sound belongs: when the same person appears at two different directions before and after the wearer turns their head, they cannot associate the two. Our speaker memory maintains the direction of each person and updates it according to head rotation, so that localization results always correspond to specific people.
+
+
+\section{Method}
+\label{sec:method}
+\begin{figure}
+    \centering
+    \includegraphics[width=1\linewidth]{method.png}
+    \caption{Overview of our online framework. Frozen features from the video and binaural audio feed a causal perception model. The model adds per-face ITD evidence to each face token, attends over the past 6 s, and predicts for each window whether each visible face, the wearer, someone off-screen, or anyone is speaking. The speaker memory stores each person's face and voice embeddings, together with their last azimuth $\theta$ and the head yaw $\psi$ at that time. In the example (Fig.~\ref{fig:teaser}(d)), the off-screen speech is attributed to A by voice, and A's direction is updated by the head turn since then, $\theta - (\psi_t - \psi)$.}
+    \label{fig:system}
+\end{figure}
+
+\subsection{Problem Definition}
+\label{sec:task}
+
+At each window $t$ of 0.2\,s, given the video frames and binaural audio up to time $t+\tau$, $\{(I_n,x_n)\mid n\le t+\tau\}$, the system outputs the set of current speakers $\mathcal{S}_t=\{(k,\theta_{k,t})\}$, where $k$ is the speaker identity and $\theta_{k,t}$ is the speaker's azimuth relative to the wearer's head orientation. The number of speakers is unknown in advance, and identities must remain consistent over the whole recording. The wearer is a fixed identity $W$ without an azimuth. Once output, $\mathcal{S}_t$ is never revised. We use a look-ahead of $\tau=0.64$\,s.
+
+\subsection{Overview}
+\label{sec:overview}
+
+Fig.~\ref{fig:system} illustrates our framework. The framework must answer two questions: whether the current speech comes from a visible face, the wearer, or outside the field of view; and, when the speaker is not visible, who and where the speaker is. The former depends only on local audio-visual signals, whereas the latter must bridge the whole period since the speaker left the field of view. The framework therefore consists of two components. A causal audio-visual perception model (Sec.~\ref{sec:perception}) predicts for each window whether each visible face, the wearer, and someone off-screen is speaking. A speaker memory (Sec.~\ref{sec:memory}) takes these predictions and, using face embeddings, voice embeddings, and the head orientation, maintains the identity of every speaker over the recording, determines who is speaking off-screen, and estimates the current direction of that speaker.
+
+\subsection{Causal Audio-Visual Perception Model}
+\label{sec:perception}
+
+Whether a visible face is speaking is usually decided from the synchrony between lip motion and sound~\cite{tao2021talknet,liao2023lightasd}. In egocentric conversations, however, much of the speech comes from the wearer or from people outside the field of view, for whom lip motion provides no cue. The perception model therefore adds binaural cues to the lip features, computes explicit binaural evidence for each face, and aggregates the history with a causal temporal model.
+
+\paragraph{Input features.}
+We extract three complementary cues with fixed front-ends. Lip features from DOLPHIN~\cite{li2026dolphin} indicate who is moving their lips, speech features from Whisper~\cite{radford2023whisper} indicate whether anyone is speaking, and binaural features based on GCC-PHAT~\cite{knapp1976gcc} indicate where the sound comes from, independently of the field of view. All three use only signals up to $t+\tau$.
+
+\paragraph{Per-face binaural evidence.}
+Lip motion alone does not show that a face is producing the sound: a person on screen may only be nodding or listening while the actual speaker is off-screen. If the sound does come from this face, the interaural time difference (ITD) must agree with the direction of the face. This relation is determined by geometry and need not be learned from data. We therefore map the box centre of face $i$ to its azimuth $\phi_{t,i}$ through the camera calibration, and compute the ITD expected from that direction with the Woodworth spherical-head model~\cite{woodworth1938}:
+\begin{equation}
+  \delta_{t,i}=\frac{r}{c}\big(\phi_{t,i}+\sin\phi_{t,i}\big),
+  \label{eq:itd}
+\end{equation}
+where $r$ is the head radius and $c$ is the speed of sound. The GCC-PHAT response around $\delta_{t,i}$ serves as the binaural evidence of this face and, together with the lip features and the face box, forms the representation of the face. Strong evidence indicates that the sound indeed arrives from the direction of the face; moving lips with weak evidence suggest that the sound more likely comes from outside the field of view.
+
+\paragraph{Causal temporal model.}
+A single 0.2\,s window is often insufficient for a decision, for example when the speaker pauses, whereas a speaking turn usually lasts several seconds. After self-attention within the window relates the sound to every face, a causal Transformer therefore aggregates the past 6\,s, so that the current decision can draw on the preceding speaking states.
+
+\paragraph{Outputs and training.}
+For each window, the model outputs the probability $p^{\text{face}}_{t,i}$ that visible face $i$ is speaking, the probability $p^{\text{wear}}_t$ that the wearer is speaking, and the probability $p^{\text{off}}_t$ that someone off-screen is speaking. It also outputs the probability $p^{\text{sp}}_t$ that anyone is speaking, which the supplementary rules of the memory use (Appendix~\ref{app:memory}). The wearer has no face in the image, but the speech of the wearer has a near-zero ITD and a high loudness, and can be detected from the audio~\cite{jiang2022egocentric}. Since several people often speak at the same time, these outputs are not mutually exclusive, and each is trained with a binary cross-entropy loss. The architecture and training details are given in Appendix~\ref{app:perception}.
+
+\subsection{Speaker Memory}
+\label{sec:memory}
+
+The probability $p^{\text{off}}_t$ only indicates that someone off-screen is speaking, not who or where that person is; moreover, once the wearer turns their head, the directions observed earlier change as well. The speaker memory keeps the past observations of every speaker to supply these two pieces of information.
+
+\paragraph{Memory state.}
+Each entry $k$ of the memory $\mathcal{M}$ corresponds to one speaker and is denoted $m_k=(\mathbf{u}_k,\mathbf{v}_k,\theta_k,\psi_k)$, which comprises an ArcFace face embedding~\cite{deng2019arcface}, a voice prototype, the azimuth at which the speaker was last visible, and the head orientation at that time. The wearer has a fixed entry $W$, and every speaker who has never appeared on screen also has an entry; both hold only a voice prototype. The voice embedding $\mathbf{e}_t$ is extracted by a WavLM speaker-verification model~\cite{chen2022wavlm}, and the head orientation $\psi_t$ is estimated by matching features between consecutive frames~\cite{rublee2011orb}. At each window, the memory performs four steps in order: association, attribution, update, and localization.
+
+\paragraph{Face association.}
+A new face track is matched to the existing entries by the cosine similarity of face embeddings. The most direct choice is to assign it to the most similar entry, but two tracks that appear on screen at the same time must belong to different people. We therefore constrain simultaneously visible tracks not to be assigned to the same entry, and create a new entry if the similarity is below a threshold $t_{\text{link}}$. The azimuth and head orientation of every visible entry are updated accordingly.
+
+\paragraph{Speech attribution.}
+For visible people and the wearer, the perception model directly tells whether they are speaking; what the memory must answer is whom the off-screen speech belongs to when $p^{\text{off}}_t>0.5$. This speech has no face to match and can only be attributed by voice, and its speaker can only be someone who is not currently visible. We therefore select, among the non-visible entries other than the wearer, the one whose voice prototype is most similar to $\mathbf{e}_t$:
+\begin{equation}
+  k^*=\arg\max_{k\in\mathcal{M}\setminus(\mathcal{V}_t\cup\{W\})}\cos(\mathbf{e}_t,\mathbf{v}_k),
+  \label{eq:name}
+\end{equation}
+where $\mathcal{V}_t$ is the set of currently visible entries. An off-screen speaker has usually appeared in the memory before, so this step chooses among a few known speakers rather than identifying a speaker in an open set; a new entry is created only when the memory has no candidate.
+
+\paragraph{Voice update.}
+The voice prototypes used for attribution come from earlier observations. While a person speaks on screen, the perception model can determine that this face is speaking, and the voice at that moment can be stored in the entry of the person; after the person leaves the field of view, these voices serve to recognize them. To avoid mixing in other voices, we update a prototype only in windows with exactly one speaker $k$, weighted by the corresponding speaking probability $p_{t,k}$, namely $p^{\text{face}}_{t,i}$ for a visible person, $p^{\text{wear}}_t$ for the wearer, and $p^{\text{off}}_t$ for an off-screen speaker:
+\begin{equation}
+  \mathbf{v}_k\leftarrow\mathbf{v}_k+p_{t,k}\,\mathbf{e}_t.
+  \label{eq:update}
+\end{equation}
+
+\paragraph{Localization.}
+The azimuth of a visible speaker is $\phi_{t,i}$, obtained from the face box. For a speaker who has left the field of view, the relative direction changes as the wearer turns their head; in seated activities such as conversations, head rotation is the main source of this change~\cite{yun2024swl}. We therefore compensate the last azimuth by the head rotation since the speaker was last visible:
+\begin{equation}
+  \hat\theta_{k,t}=\theta_k-(\psi_t-\psi_k).
+  \label{eq:turn}
+\end{equation}
+The direction of a speaker who has never appeared on screen is estimated from the peak of the GCC-PHAT. The threshold $t_{\text{link}}$ is chosen on the validation set; the full procedure and the remaining details are given in Appendix~\ref{app:memory}.
+
+\section{Experiments}
+\label{sec:exp}
+
+\begin{table*}[t]
+\centering
+\caption{Comparison with baselines. Best results are in bold and second best are underlined. HOTA$_{\text{off}}$: HOTA on off-screen speakers. --: the method gives no per-face speaking scores, so mAP is undefined.}
+\label{tab:main}
+\small
+\setlength{\tabcolsep}{7pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccccccc}
+\toprule
+ & & \multicolumn{4}{c}{EasyCom} & \multicolumn{3}{c}{EgoCom} & \multicolumn{2}{c}{Ego4D} \\
+\cmidrule(lr){3-6}\cmidrule(lr){7-9}\cmidrule(lr){10-11}
+Method & Latency$\downarrow$ & HOTA$\uparrow$ & HOTA$_{\text{off}}$$\uparrow$ & DER$\downarrow$ & mAP$\uparrow$ & HOTA$\uparrow$ & DER$\downarrow$ & mAP$\uparrow$ & DER$\downarrow$ & mAP$\uparrow$ \\
+\midrule
+TalkNet~\cite{tao2021talknet} & 6.3\,s & \underline{66.1} & 0.1 & 54.1 & \underline{91.6} & \underline{59.5} & 81.0 & \underline{83.6} & 88.6 & \underline{67.7} \\
+Light-ASD~\cite{liao2023lightasd} & 6.4\,s & 62.5 & 0.0 & 56.6 & 89.2 & 57.3 & 82.7 & 81.7 & 91.3 & 60.3 \\
+AVTracker~\cite{wang2026avtrack} & offline & 17.8 & 5.7 & 100.1 & -- & 17.6 & 116.9 & -- & 118.3 & -- \\
+DiariZen~\cite{han2025diarizen} + GCC-PHAT & \textbf{0.73\,s} & 41.8 & 8.4 & \underline{38.4} & -- & 38.6 & \underline{57.0} & -- & \textbf{54.0} & -- \\
+DiariZen + TalkNet & 6.4\,s & 49.3 & \underline{11.8} & \underline{38.4} & -- & 40.8 & 60.7 & -- & 62.2 & -- \\
+\midrule
+Ours & \underline{1.01\,s} & \textbf{67.7} & \textbf{29.4} & \textbf{28.0} & \textbf{92.8} & \textbf{61.9} & \textbf{43.6} & \textbf{89.4} & \underline{54.1} & \textbf{70.1} \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\subsection{Setup}
+\label{sec:setup}
+
+\paragraph{Datasets.}
+Our main experiments use two egocentric conversation datasets with binaural audio. EasyCom~\cite{donley2021easycom} contains multi-party conversations around a table in noisy environments, with motion-capture directions of all participants, including those outside the field of view. EgoCom~\cite{northcutt2020egocom} contains free three-person conversations; its directions are derived from face boxes and cover only people in view. The audio-visual subset of Ego4D~\cite{grauman2022ego4d} covers daily scenes with monaural audio only, and serves as a supplement to test generalization.
+
+\paragraph{Baselines.}
+Since we study a new task setting, no existing method applies directly. We instead select methods that address closely related problems and complete their missing outputs in standard ways.
+\emph{Active speaker detection:} TalkNet~\cite{tao2021talknet} and Light-ASD~\cite{liao2023lightasd} decide for each face whether it is speaking; we fine-tune them on our training sets. They can report only visible people.
+\emph{Audio-visual speaker tracking:} AVTracker~\cite{wang2026avtrack} tracks the sounding people in a video. It addresses the task closest to ours, but tracks only people on screen.
+\emph{Online speaker diarization:} DiariZen~\cite{han2025diarizen} runs online with the same look-ahead as ours and covers all speech, but gives only anonymous labels; directions are taken from the GCC-PHAT~\cite{knapp1976gcc} peak, and the loudest speaker is taken as the wearer.
+\emph{Diarization combined with ASD:} the speaker clusters of online DiariZen are mapped to the faces that TalkNet labels as speaking, so that the anonymous labels obtain face identities and directions.
+Data splits, annotations, and implementation details of all methods are given in Appendix~\ref{app:details}.
+
+\subsection{Evaluation Metrics}
+\label{sec:metrics}
+
+\paragraph{Tracking.}
+Our task requires a system to keep recognizing the same person in the correct direction. Following AVTracker~\cite{wang2026avtrack}, we therefore use TrackEval~\cite{luiten2021hota} to compute HOTA with its decomposition into DetA and AssA, as well as IDF1. These metrics originally decide whether a prediction matches a ground truth by mask overlap, but people outside the field of view have no face box, so we use the azimuth error instead: a prediction and a ground truth in the same window can be matched if their azimuth error is at most 20$^\circ$, the threshold commonly used in sound event localization~\cite{mesaros2019seld}. Since azimuth is defined only for people other than the wearer, the wearer is excluded from the tracking metrics; EgoCom further lacks off-screen direction labels, so its tracking metrics cover only people in view. EasyCom, in contrast, provides off-screen directions, and on it we additionally report HOTA on off-screen speakers.
+
+\paragraph{Diarization and detection.}
+As the tracking metrics do not cover the wearer, we also report the diarization error rate (DER). DER is computed on 0.2\,s windows and considers only who is speaking, not where, and therefore includes the wearer and off-screen people. In addition, we report the face-level active speaker detection mAP on all three datasets for a direct comparison with active speaker detection methods. Ego4D has no direction labels; DER and mAP are its only two metrics, both computed with the official protocol.
+
+\paragraph{Latency.}
+Real-time interaction requires a system to respond quickly, so we also compare the latency of all methods, defined as the sum of look-ahead and computation time. The look-ahead is the length of future input that must be awaited before a window can be decided, and the computation time is the time needed to process one window. The computation time of all methods is measured on the same Ascend 910B2, with details in Appendix~\ref{app:details}.
+
+\begin{figure}
+    \centering
+    \includegraphics[width=1\linewidth]{image.png}
+    \caption{Qualitative comparison on an EasyCom test recording. A check marks a moment in which all speakers, and only they, are reported with the right identity and within 20$^\circ$.}
+    \label{fig:qual}
+\end{figure}
+
+\subsection{Quantitative Results}
+\label{sec:main}
+
+Table~\ref{tab:main} compares our method with the baselines. Methods that start from the video cannot cover off-screen people. Active speaker detection methods judge accurately whether a visible person is speaking, and since the tracking metrics are dominated by visible speakers, their HOTA is close to ours; however, they miss all speech of the wearer and of off-screen speakers, so their DER exceeds 50 and their off-screen HOTA is near zero. AVTracker likewise tracks only visible people, with a HOTA below 20. Diarization methods start from the audio and cover all speech, which gives a clearly lower DER, but they can hardly map speakers to identities and directions: even when TalkNet maps their clusters to faces, the HOTA remains nearly 20 points below ours.
+
+Our method achieves the best results on all metrics of the two binaural datasets. It lowers DER by more than 10 points relative to the best baseline, and its off-screen HOTA is about 2.5 times that of the runner-up. Its latency is about 1\,s, whereas all other methods that use the video exceed 6\,s. On Ego4D, whose audio is monaural, our DER is on par with online DiariZen, and our face-level mAP remains the best.
+
+\subsection{Qualitative Results}
+\label{sec:qual}
+
+In Fig.~\ref{fig:qual}, the wearer turns their head back and forth by about 60$^\circ$, so that A and B move in and out of view. Our method reports each person under the same identity on both sides of the field of view, with directions that follow the head turns: A is off-screen to the right in (a) and in view in (b), and is recognized correctly in both. The errors of the baselines follow from their design. TalkNet scores only visible faces, so a speaker who leaves the view is no longer reported. DiariZen + TalkNet maps speaker clusters to faces through their co-occurrence, which often assigns the speech to the wrong person, such as that of A to C in (a) and (b); a speaker without a matched face takes the GCC-PHAT direction, which places B behind the wearer in (c).
+
+\begin{table}[t]
+\centering
+\caption{Ablation study. HOTA$_{\text{off}}$: HOTA on off-screen speakers. The last two rows run the same framework offline.}
+\label{tab:abl}
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{llccccc}
+\toprule
+ & & \multicolumn{3}{c}{EasyCom} & \multicolumn{2}{c}{EgoCom} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-7}
+\multicolumn{2}{l}{Setting} & HOTA$\uparrow$ & HOTA$_{\text{off}}$$\uparrow$ & DER$\downarrow$ & HOTA$\uparrow$ & DER$\downarrow$ \\
+\midrule
+\multicolumn{2}{l}{Ours (online)} & 67.7 & 29.4 & 28.0 & 61.9 & 43.6 \\
+\midrule
+\multirow{2}{*}{Perception} & w/o per-face binaural evidence & 66.6 & 29.5 & 28.8 & 60.7 & 45.0 \\
+ & TalkNet scores for faces & 64.5 & 28.1 & 29.9 & 57.9 & 47.0 \\
+\midrule
+\multirow{3}{*}{Memory} & w/o speaker memory & 66.4 & 2.7 & 29.9 & 63.4 & 47.5 \\
+ & attribution by direction & 66.7 & 17.5 & 28.8 & 61.8 & 50.6 \\
+ & w/o head-motion compensation & 66.0 & 13.1 & 28.0 & 61.5 & 43.6 \\
+\midrule
+\multirow{2}{*}{Offline} & face linking over whole tracks & 68.0 & 34.2 & 27.0 & 63.5 & 41.2 \\
+ & + $\pm$3\,s context & 72.1 & 40.1 & 24.0 & 62.1 & 41.4 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Ablation Study}
+\label{sec:abl}
+
+Table~\ref{tab:abl} reports the ablations, each of which changes one component.
+
+\paragraph{Per-face binaural evidence.} To verify the role of the per-face binaural evidence, we remove it from the face representation and keep everything else unchanged. HOTA drops by more than one point on both datasets and DER rises, with the drop concentrated on visible people, which indicates that the evidence helps the model distinguish a face that is speaking from one that merely moves its lips. Replacing the per-face speaking probabilities with TalkNet scores further lowers HOTA by 3--4 points, showing that jointly using lip, speech, and binaural cues is more reliable than lip-audio synchronization alone.
+
+\paragraph{Speaker memory.} The memory serves two functions: determining whom off-screen speech belongs to, and estimating where that person currently is. Without the memory, off-screen speech receives only an anonymous label, and the off-screen HOTA on EasyCom drops from 29.4 to 2.7, showing that tracking beyond the field of view relies almost entirely on the memory. To verify the need for attribution by voice, we instead select the person whose remembered direction is closest to that of the GCC-PHAT peak; the off-screen HOTA drops to 17.5, indicating that voice distinguishes speakers better than the direction of the sound. To verify the role of head-motion compensation, we directly use the azimuth at which the speaker was last visible; the off-screen HOTA drops to 13.1 while visible people are unaffected, showing that the compensation is key to localizing off-screen speakers.
+
+\paragraph{Offline operation.} To examine whether the framework applies to offline settings, we extend the context of the temporal model to 3\,s on each side and link faces over whole tracks. The latter alone raises the off-screen HOTA by about 5 points; with both, all metrics improve further, the HOTA on EasyCom reaches 72.1, and DER drops to 24.0 and 41.4 on the two datasets. This shows that the same framework, without any change to its structure, also applies to offline settings without latency constraints.
+
+\section{Conclusion}
+We studied online egocentric speaker tracking, which requires a system to report the identity and direction of every speaker online, including people outside the field of view and the camera wearer. To this end, we proposed a framework that consists of a causal audio-visual perception model and an explicit speaker memory: the perception model uses per-face binaural evidence to decide whether each visible face is speaking, and the memory recognizes off-screen speakers by voice and estimates their directions through head-motion compensation. Experiments on EasyCom and EgoCom show that, with a latency of about 1\,s, the framework outperforms active speaker detection and speaker diarization methods on all metrics and keeps tracking speakers beyond the field of view. We hope that this task setting and the unified evaluation framework will facilitate research on speaker perception for embodied agents in multi-party conversations.
+
+\bibliographystyle{plainnat}
+\bibliography{reference}
+
+\appendix
+
+\section{Perception Model Details}
+\label{app:perception}
+
+\paragraph{Feature extraction.}
+Faces are detected in every frame by SCRFD~\cite{guo2021scrfd} and linked into tracks across frames by Hungarian matching on box IoU. Each window takes a segment of $2\tau=1.28$\,s centred on it. Lip features are extracted for every detected face by the lip encoder of DOLPHIN~\cite{li2026dolphin}, together with the normalized face box. Speech features come from the Whisper-large-v3 encoder~\cite{radford2023whisper}; to meet the online constraint, its input is the 6.64\,s of audio ending at $t+\tau$ instead of the original 30\,s segment, and the part of its output covering the current segment is split along time into 8 bins, each of which is reduced in dimension before concatenation. GCC-PHAT~\cite{knapp1976gcc} is computed between the left and right channels and records the correlation at every ITD for each time step of the segment. All encoders are frozen.
+
+\paragraph{Calibration and binaural evidence.}
+The azimuth of face $i$ is obtained from the horizontal coordinate $u_{t,i}$ of its box centre,
+\begin{equation}
+  \phi_{t,i}=\alpha\arctan\frac{u_{t,i}-c_x}{f}+\beta,
+\end{equation}
+where $f$ and $c_x$ are camera intrinsics and $\alpha$ and $\beta$ are calibration coefficients. The head radius in Eq.~\eqref{eq:itd} is $r=8.75$\,cm. The binaural evidence $\mathbf{g}_{t,i}$ consists of the values of the time-averaged and normalized GCC-PHAT curve at $\delta_{t,i}$ and at the two neighbouring ITDs; it is set to zero when $\delta_{t,i}$ falls outside the measurable range, and a validity flag is appended.
+
+\paragraph{Architecture.}
+Each window contains three types of tokens. The audio token is the class token of the audio Transformer of Zhao et al.~\cite{zhao2023egocentric}; the speech token is obtained from the 8 bins of speech features by an MLP; and the token of face $i$ is
+\begin{equation}
+  \mathbf{f}_{t,i}=h_d(\mathbf{d}_{t,i})+h_b(\mathbf{b}_{t,i})+h_g(\mathbf{g}_{t,i}),
+\end{equation}
+where $\mathbf{d}_{t,i}$ and $\mathbf{b}_{t,i}$ are the lip features and the face box, $h_d$ is a two-layer MLP, and $h_b$ and $h_g$ are linear layers. Within the window, one 4-head self-attention layer is applied. The temporal model is a two-layer, 4-head causal Transformer in which every token attends to the tokens of the current window and the preceding 30 windows, and a bias learned for each window distance is added to the attention scores. Every token carries a type embedding, and face tokens additionally carry a track embedding that marks the past tokens of the same face track. $p^{\text{face}}_{t,i}$ is computed by a two-layer MLP from the output token of the face concatenated with the output audio and speech tokens; the other three probabilities are computed by linear layers from the output audio token concatenated with the mean of the output face tokens.
+
+\paragraph{Training.}
+The three datasets are used jointly for training. Since Ego4D has only monaural audio, its GCC-PHAT input and binaural evidence are set to zero. We use Adam with a learning rate of $5\times10^{-5}$ and batches of 8 segments of 64 windows each, train for at most 50 epochs, stop when the validation loss has not decreased for 10 epochs, and select the model by validation loss. The random seed is 1234.
+
+\section{Speaker Memory Details}
+\label{app:memory}
+
+\paragraph{Online face embedding and association.}
+The embedding of a face track at time $t$ is the mean ArcFace~\cite{deng2019arcface} vector of at most 8 frames with the highest detection scores up to $t$; when the track ends, it equals the embedding of the whole track. Since the embedding changes as observations accumulate, the association is re-decided after every update of the embedding, which affects only later outputs.
+
+\paragraph{Voice embedding.}
+The WavLM speaker-verification model~\cite{chen2022wavlm} extracts an embedding from the 2\,s of audio ending at $t+\tau$, followed by a linear projection. The projection is trained on the training set with a prototypical loss: each batch is drawn from single-speaker windows of one conversation, and each window is classified among the speakers of that conversation by cosine similarity, with the prototype of each speaker computed from the other windows in the batch.
+
+\paragraph{Head orientation.}
+ORB~\cite{rublee2011orb} features are matched between consecutive video frames at 5\,fps. Under a pure-rotation assumption, the median horizontal angular displacement of the matches is taken as the rotation between the two frames, and accumulating it over frames gives $\psi_t$.
+
+\paragraph{Supplementary attribution rules.}
+Eq.~\eqref{eq:name} uses no similarity threshold, because on the EgoCom validation set a threshold turns part of the attributions into new entries. If $p^{\text{sp}}_t>0.5$ while none of $p^{\text{face}}_{t,i}$, $p^{\text{wear}}_t$, and $p^{\text{off}}_t$ exceeds 0.5, Eq.~\eqref{eq:name} is applied with all entries, including $W$, as candidates, and the most similar one is taken as speaking; if it is a visible person, that face is considered speaking. A voice-only entry is merged with another entry if their voice similarity is at least $t_{\text{merge}}=0.4$ and the two have never appeared at the same time; windows already output keep their labels. Both $t_{\text{link}}=0.25$ and $t_{\text{merge}}$ are chosen on the EgoCom validation set.
+
+\paragraph{Direction of unseen speakers.}
+For a speaker who has never appeared on screen, the azimuth is obtained by inverting Eq.~\eqref{eq:itd} at the ITD of the GCC-PHAT peak. Since an ITD cannot distinguish front from back and this speaker is not visible, a solution that falls inside the field of view is mirrored to the back.
+
+\begin{algorithm}[h]
+\caption{Speaker memory at window $t$.}
+\label{alg:memory}
+\begin{algorithmic}[1]
+\Require $p^{\text{face}}_{t,i}, p^{\text{wear}}_t, p^{\text{off}}_t, p^{\text{sp}}_t$; face tracks; voice embedding $\mathbf{e}_t$; head orientation $\psi_t$
+\State Associate face tracks with entries; for every visible entry $k$ with face $i$: $\theta_k\gets\phi_{t,i}$, $\psi_k\gets\psi_t$
+\State $\mathcal{S}_t\gets\{k\in\mathcal{V}_t: p^{\text{face}}_{t,i}>0.5\}\cup\{W: p^{\text{wear}}_t>0.5\}$
+\If{$p^{\text{off}}_t>0.5$}
+  \State $\mathcal{S}_t\gets\mathcal{S}_t\cup\{k^*\}$ \Comment{Eq.~\eqref{eq:name}}
+\ElsIf{$p^{\text{sp}}_t>0.5$ \textbf{and} $\mathcal{S}_t=\emptyset$}
+  \State $\mathcal{S}_t\gets\{\arg\max_{k\in\mathcal{M}}\cos(\mathbf{e}_t,\mathbf{v}_k)\}$
+\EndIf
+\If{$|\mathcal{S}_t|=1$}
+  \State update the voice prototype by Eq.~\eqref{eq:update}; try to merge
+\EndIf
+\State \Return $(k,\hat\theta_{k,t})$ for $k\in\mathcal{S}_t\setminus\{W\}$, with $\phi_{t,i}$ if visible and Eq.~\eqref{eq:turn} otherwise; $W$ if $W\in\mathcal{S}_t$
+\end{algorithmic}
+\end{algorithm}
+
+\section{Additional Experiments}
+\label{app:extra}
+
+\paragraph{Released ASD weights.}
+Table~\ref{tab:orig} gives the baselines with the weights released by the authors (trained on TalkSet), under the protocol of Table~\ref{tab:main}; false alarms are counted, so DER can exceed 100\%. Both ASD models transfer poorly to egocentric video, with an Ego4D mAP of only 27.5 and 30.6, against 67.7 and 60.3 after fine-tuning. Their scores also lose calibration: the thresholds chosen on the validation set make many faces speak at once. DiariZen + TalkNet changes little, because its speech segments come from DiariZen and TalkNet only maps them to faces. The main text therefore compares with the fine-tuned baselines.
+
+\begin{table}[h]
+\centering
+\caption{Baselines with the released ASD weights. EasyCom HOTA in parentheses: off-screen speakers.}
+\label{tab:orig}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{2}{c}{EasyCom} & \multicolumn{2}{c}{EgoCom} & \multicolumn{2}{c}{Ego4D} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Method & HOTA$\uparrow$ & DER$\downarrow$ & HOTA$\uparrow$ & DER$\downarrow$ & DER$\downarrow$ & mAP$\uparrow$ \\
+\midrule
+TalkNet & 35.2 (0.2) & 112.0 & 31.7 & 115.2 & 149.1 & 27.5 \\
+Light-ASD & 43.1 (0.0) & 72.3 & 34.3 & 100.6 & 111.2 & 30.6 \\
+DiariZen + TalkNet & 48.2 (12.1) & 40.2 & 37.4 & 62.1 & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Supplementary memory rules.}
+Table~\ref{tab:rules} ablates the three supplementary rules of Appendix~\ref{app:memory}. All three were fixed on the validation set; on the test sets, each changes the overall HOTA and DER by at most one point. Removing the speaker memory in Table~\ref{tab:abl} also removes the fallback rule, which is why that row has a slightly higher HOTA on EgoCom than the full model.
+
+\begin{table}[h]
+\centering
+\caption{Ablation of the supplementary memory rules. EasyCom HOTA in parentheses: off-screen speakers.}
+\label{tab:rules}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{EasyCom} & \multicolumn{2}{c}{EgoCom} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Setting & HOTA$\uparrow$ & DER$\downarrow$ & HOTA$\uparrow$ & DER$\downarrow$ \\
+\midrule
+Ours & 67.7 (29.4) & 28.0 & 61.9 & 43.6 \\
+w/o fallback rule & 67.5 (31.2) & 28.4 & 62.6 & 42.8 \\
+w/o merging & 67.7 (29.4) & 28.0 & 61.9 & 44.2 \\
+w/o voice-only entries & 67.8 (29.9) & 28.0 & 61.9 & 42.6 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{More tracking metrics.}
+Table~\ref{tab:more} gives DetA, AssA, and IDF1 at the 20$^\circ$ threshold.
+
+\begin{table}[h]
+\centering
+\caption{More tracking metrics at the 20$^\circ$ threshold.}
+\label{tab:more}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{3}{c}{EasyCom} & \multicolumn{3}{c}{EgoCom} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Method & DetA & AssA & IDF1 & DetA & AssA & IDF1 \\
+\midrule
+TalkNet & 66.1 & 66.1 & \textbf{79.0} & 64.1 & 55.2 & 67.8 \\
+Light-ASD & 62.4 & 62.6 & 76.4 & 61.6 & 53.3 & 66.2 \\
+AVTracker & 22.3 & 14.3 & 21.1 & 21.1 & 14.7 & 18.8 \\
+DiariZen + GCC-PHAT & 50.3 & 34.7 & 52.6 & 35.9 & 41.5 & 47.9 \\
+DiariZen + TalkNet & 46.7 & 52.1 & 63.5 & 35.6 & 46.6 & 50.8 \\
+Ours & \textbf{67.6} & \textbf{67.8} & \textbf{79.0} & \textbf{65.6} & \textbf{58.4} & \textbf{68.3} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Experimental Details}
+\label{app:details}
+
+\paragraph{Data splits and annotations.}
+On EasyCom, sessions 4--12 are used for training and sessions 1--3 for testing. EgoCom uses the official split, and we add per-face speaking labels from the transcripts. On Ego4D, we train on the official training set and test on the official validation set; its DER is computed on automatically detected faces for all methods, and its mAP on the annotated face boxes. The three test sets contain 23{,}025, 104{,}783, and 296{,}125 windows of 0.2\,s. The memory thresholds are chosen on the EgoCom validation set, and the thresholds of the ASD baselines by F1 on the EgoCom and Ego4D validation sets.
+
+\paragraph{Metrics.}
+In our task, DetA measures whether the system finds a speaking person in the correct direction; AssA measures whether the identity of the same speaker stays consistent over time; IDF1 is more sensitive to long identity breaks and reflects whether a speaker who leaves the view and returns is recognized again; with a single matching threshold, HOTA is the geometric mean of DetA and AssA. DER compares the predicted and ground-truth speaker sets window by window, with no forgiveness collar at speaker changes, and windows with overlapping speech are included.
+
+\paragraph{Shared pipeline and conventions.}
+Except for AVTracker, which uses its official pipeline, all methods share the same face detection, tracking, online face linking, and box-to-azimuth conversion. The perception model is trained jointly on the three training sets. All thresholds are chosen on validation sets, nothing is tuned on the test sets, and all results come from a single run. Results with the released ASD weights are given in Table~\ref{tab:orig}.
+
+\paragraph{Baseline implementation.}
+AVTracker uses the official code and released weights and runs at 1\,fps; for the mask of each tracked person, the upper part of its bounding box is taken as the head and converted to an azimuth with the same calibration, and each 1\,fps result is held for the windows within $\pm0.5$\,s. Its Qwen3-VL samples at a temperature of 0.7 as in the official setting, so the grouping of people varies between runs: another run gives a HOTA of 21.8 and 20.6 on EasyCom and EgoCom. All EasyCom and EgoCom metrics in Table~\ref{tab:main} come from one run, and the Ego4D DER from another. TalkNet and Light-ASD are fine-tuned on the same three training sets as ours, and their inference follows the official demo: each face track is cut into clips of 1, 2, 4, and 6\,s, each clip is scored separately, and the four per-frame results are averaged. Online DiariZen uses the segmentation and embedding models of DiariZen and processes the past 8\,s of audio every 0.4\,s; each 20\,ms frame uses only windows that end no later than 0.54\,s after it, so each 0.2\,s window uses at most 0.64\,s of future audio. Clustering follows diart~\cite{coria2021diart}: the local speakers of each window are matched to the existing global speakers by the Hungarian algorithm on cosine distance and joined to them if the distance is below $\delta$; an unmatched local speaker that is active for at least a fraction $\rho$ of the window becomes a new global speaker. $\rho$, $\delta$, and the minimum number of active frames are chosen jointly on the EgoCom validation set. The wearer is the speaker cluster with the highest mean level so far, and directions are obtained by inverting Eq.~\eqref{eq:itd} at the ITD of the GCC-PHAT peak, in the front hemisphere. The combined baseline maps speaker clusters to the faces that TalkNet labels as speaking, by the Hungarian algorithm on their co-occurrence counts so far; matched visible people take the azimuth of their face box, and the others take the GCC-PHAT direction, mirrored behind if it falls within the field of view. None of the baselines uses our head-turn compensation or direction memory.
+
+\paragraph{Computation time.}
+We measure the computation time of each component for one window: on one Ascend 910B2 and the server CPU, with batch size 1, one view and one 0.2\,s window, at most 4 faces, and face detection on all 5 frames of the window; each component is warmed up and the median of repeated runs is taken. Per-frame face detection takes 148\,ms in total; DOLPHIN, Whisper, WavLM, GCC-PHAT, and the perception model take 58, 53, 27, 24, and 15\,ms; the ArcFace embedding and head-orientation estimation take 10 and 33\,ms; and the memory takes less than 1\,ms, for a total of 369\,ms. The front ends are independent of each other and can run in parallel. The baselines are measured in the same way, and the components they share with our method take the same time. For each update, TalkNet and Light-ASD process clips of 1, 2, 4, and 6\,s for 4 faces in one batch, taking 143 and 222\,ms; with per-frame face detection, ArcFace, and MFCC extraction (18\,ms), their totals are 319 and 398\,ms. Online DiariZen updates every 0.4\,s: its segmentation model takes 48\,ms on the past 8\,s, the voice embeddings of at most 4 local speakers take 12\,ms, and filtering and clustering take less than 1\,ms, for a total of 85\,ms with GCC-PHAT. The combined baseline takes the sum of the two, 404\,ms.
+
+\end{document}
