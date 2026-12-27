@@ -15,8 +15,8 @@
 \usepackage{algpseudocode}
 
 \title{Who Is Talking Around Me? Online Egocentric Speaker Tracking Beyond the Field of View}
-\newcommand{\runningauthor}{IAI PKU, \etal}
-\newcommand{\runningid}{2022-T-0001}
+\newcommand{\runningauthor}{Xing and Kong}
+\newcommand{\runningid}{2026-T-0001}
 
 \author{%
   Keyue Xing \\
@@ -34,7 +34,7 @@
 \maketitle
 
 \begin{abstract}
-Identifying who is speaking and where they are is fundamental for embodied agents in dynamic social environments. However, active speaker detection is limited to visible faces, while audio-only speaker diarization lacks explicit links between speakers, visual identities, and spatial locations. We study online egocentric speaker tracking, which continuously detects, identifies, and localizes active speakers, including those outside the camera's field of view and the camera wearer, and we set up a unified evaluation on three egocentric datasets. We propose an online audio-visual framework that integrates binaural spatial cues, speech representations, and visual lip features over six seconds of past context with a look-ahead of only 640 ms. An explicit speaker memory maintains facial identities, voice embeddings, and spatial information. It keeps identities consistent as speakers leave and re-enter the field of view, and it localizes off-screen speakers by compensating for head motion estimated from video. Experiments on EasyCom, EgoCom, and Ego4D show that our method outperforms active speaker detection baselines when all methods share the same tracking pipeline [+X HOTA], and that it tracks speakers beyond the field of view.
+Identifying who is speaking and where they are is fundamental for embodied agents in dynamic social environments. However, active speaker detection is limited to visible faces, while audio-only speaker diarization lacks explicit links between speakers, visual identities, and spatial locations. We study online egocentric speaker tracking, which continuously detects, identifies, and localizes active speakers, including those outside the camera's field of view and the camera wearer, and we set up a unified evaluation on three egocentric datasets. We propose an online audio-visual framework that integrates binaural spatial cues, speech representations, and visual lip features over six seconds of past context with a look-ahead of only 640 ms. An explicit speaker memory maintains facial identities, voice embeddings, and spatial information. It keeps identities consistent as speakers leave and re-enter the field of view, and it localizes off-screen speakers by compensating for head motion estimated from video. Experiments on EasyCom, EgoCom, and Ego4D show that our method outperforms active speaker detection baselines when all methods share the same tracking pipeline, improving HOTA by 1.6 and 2.4 points on EasyCom and EgoCom, and that it tracks speakers beyond the field of view.
 \end{abstract}
 
 
