@@ -28,6 +28,13 @@ As the tracking metrics do not cover the wearer, we also report the diarization 
 \paragraph{Latency.}
 Real-time interaction requires a system to respond quickly, so we also compare the latency of all methods, defined as the sum of look-ahead and computation time. The look-ahead is the length of future input that must be awaited before a window can be decided, and the computation time is the time needed to process one window. The computation time of all methods is measured on the same Ascend 910B2, with details in Appendix~\ref{app:details}.
 
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figs/qual.pdf}
+  \caption{Results on a 20\,s segment of an EasyCom test recording. Top: four moments; colored tags mark the person who is speaking, and arrows the direction of an off-screen speaker. Bottom: the azimuth of each reported speaker over time, relative to the wearer's head (left is positive). The shaded band is the camera view; filled and open markers denote people in and out of view; colors denote identities, and gray an identity matched to nobody in the segment.}
+  \label{fig:qual}
+\end{figure*}
+
 \subsection{Main Results}
 \label{sec:main}
 
@@ -62,6 +69,9 @@ Diarization methods start from the audio and cover all speech, so their DER is c
 In contrast, our method achieves the best results on all metrics of the two binaural datasets. Compared with the best baseline, it reduces DER from 38.4 to 28.0 on EasyCom and from 57.0 to 43.6 on EgoCom, and its off-screen HOTA on EasyCom reaches 29.4, about 2.5 times that of the runner-up. Its face-level mAP is also the highest on all three datasets, and its DetA, AssA, and IDF1 are no lower than those of any baseline (Appendix~\ref{app:extra}). On the monaural Ego4D, its DER is on par with online DiariZen. These results show that combining per-face audio-visual decisions with a speaker memory that extends beyond the field of view is what allows a system to tell who is speaking, who that person is, and where.
 
 These results come at a low latency. Active speaker detection methods follow their official inference and score faces on clips of 1--6\,s, which requires waiting for up to 6\,s of future video; the combined baseline inherits this through TalkNet, so their latencies all exceed 6.3\,s, and AVTracker needs the whole video. Our method has a look-ahead of 0.64\,s and a computation time of 0.37\,s per window, for a total latency of about 1.0\,s, the lowest among all methods that use video. The audio-only online DiariZen requires the least computation, but cannot assign speech to faces.
+
+\paragraph{Qualitative results.} Figure~\ref{fig:qual} shows a 20\,s segment of an EasyCom test recording. B sits to the left of the wearer and leaves the view when the wearer turns right (b). When B then speaks out of view (c), our method recognizes B by voice and places B about 75$^\circ$ to the left by compensating the last seen direction for the head turn, in agreement with the ground truth; the same holds for A in (a). TalkNet reports only people on screen and misses all off-screen speech of both. DiariZen + TalkNet takes the GCC-PHAT direction for off-screen speech and repeatedly places B on the right or behind the wearer; it also assigns the speech of A to the face of C. Our method also produces false alarms, for example at 2--3\,s and 12--13\,s, where it reports off-screen speech of people who are silent.
+
 
 \subsection{Ablation Study}
 
