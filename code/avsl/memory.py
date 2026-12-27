@@ -18,6 +18,8 @@ Per 0.2 s window, in time order:
             windows already output keep their labels (online: no rewriting of the past)
   E where   visible: head-box centre -> azimuth (calibration); off-screen: last azimuth - head turn since (video yaw);
             a row without a last azimuth: the ear pair's GCC-PHAT peak (s1 'gref'), mirrored behind if inside the FOV
+Ablation flags (12-27): --name_by direction (op C by the closest remembered direction instead of voice), --name_by none
+--fallback 0 (no memory: one anonymous off-screen label, GCC-PHAT direction).
 Thresholds: t = 0.5 (speaking, all four outputs), t_merge (op D, chosen on EgoCom val); naming has none (the most similar
 candidate; a new voice-only row only when there is no candidate: EgoCom val 12-17, any naming threshold hurts);
 face linking has its own (ident_link --t_link 0.25). Experiment flags, not part of the method: --off_dir audio|fuse, --voice_rows 0, --fallback 0,
@@ -123,6 +125,11 @@ class Table:
         return q
 
 
+def lat(az):
+    """fold an azimuth onto the ear axis ([-90, 90]): two ears cannot tell front from back"""
+    return float(np.sign(az) * (180 - abs(az))) if abs(az) > 90 else float(az)
+
+
 def run_view(d, rows, a, cal=None, yaw=None):
     """-> P (predicted label set per window), G (gt), offpred (named off-screen person or None), tracks [[k, dets], ..]"""
     T = Table(d['spk'].shape[1], a.t_voice, a.t_merge, getattr(a, 'need_voice', 1)); t = a.t; turn = getattr(a, 'turn', 0)
@@ -157,8 +164,20 @@ def run_view(d, rows, a, cal=None, yaw=None):
         if pw > t: pred.add('W'); spk.append(('W', pw))
         op = None
         claim = getattr(a, 'claim', 'off')
-        if poff > t and claim in ('off', 'invisible'):                          # op C (12-17 version): among people not visible now
-            best = T.match(em, [q for q in T.rows if q not in vis])
+        name_by = getattr(a, 'name_by', 'voice')
+        if poff > t and name_by == 'none':                                      # 12-27 ablation: no memory, one anonymous off-screen label
+            op = -999; pred.add(op); sr[op] = -1
+        elif poff > t and claim in ('off', 'invisible'):                        # op C (12-17 version): among people not visible now
+            if name_by == 'direction':                                          # 12-27 ablation: the closest remembered direction, no voice
+                best, bd = None, 1e9
+                if d['gref'] is not None and np.isfinite(d['gref'][i]) and yn is not None:
+                    la = lat(float(itd2deg(np.array([float(d['gref'][i])]))[0]))
+                    for q in T.rows:
+                        r = T.rows[q]
+                        if q in vis or r['az'] is None or r['yaw'] is None: continue
+                        dd = abs(la - lat(float(wrap(r['az'] - wrap(yn - r['yaw'])))))
+                        if dd < bd: best, bd = q, dd
+            else: best = T.match(em, [q for q in T.rows if q not in vis])
             if best is None and a.voice_rows: T.new_voice(); best = -1000 - T.nv
             op = best if best is not None else 'U'; pred.add(op); sr[op] = -1; spk.append((op, poff))
         elif poff > t or (a.fallback and psp > t and not pred):                  # 12-18 one rule: speech no face / wearer claimed
@@ -174,7 +193,7 @@ def run_view(d, rows, a, cal=None, yaw=None):
             else: op = best; pred.add(best); sr[best] = -1; spk.append((best, w8))
         if (len(spk) == 1 or not a.solo):                                       # op B (voice)
             for q, wgt in spk:
-                if q == 'U': continue
+                if q == 'U' or q == -999: continue
                 T.add_voice(q, e, wgt, k)
                 if a.merge and q != 'W' and not T.rows[q]['face']:
                     m = T.merge(q)
@@ -184,7 +203,7 @@ def run_view(d, rows, a, cal=None, yaw=None):
             for q, s in sr.items():
                 if q == 'U': continue
                 if s >= 0: dets.append([str(q), round(float(box_az(cal, d['box'][i, s])), 2), 'face']); continue
-                r = T.rows.get(q); az_m = az_a = None
+                r = T.rows.get(q) if q != -999 else None; az_m = az_a = None
                 if r is not None and r['az'] is not None and r['yaw'] is not None and yn is not None: az_m = float(wrap(r['az'] - wrap(yn - r['yaw'])))
                 if d['gref'] is not None and np.isfinite(d['gref'][i]): az_a = audio_az(cal, float(d['gref'][i]))
                 if a.off_dir == 'audio': az = az_a
@@ -223,6 +242,7 @@ def main():
     a.add_argument('--t_merge', type=float, default=0.4, help='op D: min cosine to merge a voice-only row into another row')
     a.add_argument('--voice_rows', type=int, default=1); a.add_argument('--fallback', type=int, default=1); a.add_argument('--merge', type=int, default=1); a.add_argument('--solo', type=int, default=1)
     a.add_argument('--off_dir', default='memory', choices=['memory', 'audio', 'fuse'])
+    a.add_argument('--name_by', default='voice', choices=['voice', 'direction', 'none'], help='12-27 ablation of op C: direction = the not-visible person whose remembered direction (head turn compensated) is closest to the GCC-PHAT peak on the ear axis; none = no memory: every off-screen window gets one anonymous label with the GCC-PHAT direction (use with --fallback 0)')
     a.add_argument('--turn', type=int, default=0, help='12-18 diag: 0 name every window by its own voice; 1 by the mean voice of the run so far (online); 2 whole run renamed at its end (offline)')
     a.add_argument('--need_voice', type=int, default=1, help='12-18: a row that was never heard is not a naming candidate (0 = old behaviour: could be picked with cosine -1)')
     a.add_argument('--claim', default='off', choices=['off', 'all', 'invisible'], help='12-18: invisible = the fallback names only people not visible (never a visible face or the wearer); off = op C names off-screen speech among people not visible (12-17 spec); all = one rule: unclaimed speech is given by voice to anyone who has not claimed the window, visible faces included')

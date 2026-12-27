@@ -46,7 +46,7 @@ Method & Latency$\downarrow$ & HOTA$\uparrow$ & HOTA$_{\text{off}}$$\uparrow$ & 
 \midrule
 TalkNet~\cite{tao2021talknet} & 6.3\,s & \underline{66.1} & 0.1 & 54.1 & \underline{91.6} & \underline{59.5} & 81.0 & \underline{83.6} & 88.6 & \underline{67.7} \\
 Light-ASD~\cite{liao2023lightasd} & 6.4\,s & 62.5 & 0.0 & 56.6 & 89.2 & 57.3 & 82.7 & 81.7 & 91.3 & 60.3 \\
-AVTracker~\cite{wang2026avtrack} & offline & 21.8 & 6.6 & -- & -- & 20.6 & -- & -- & 118.3 & -- \\
+AVTracker~\cite{wang2026avtrack} & offline & 17.8 & 5.7 & 100.1 & -- & 17.6 & 116.9 & -- & 118.3 & -- \\
 DiariZen~\cite{han2025diarizen} + GCC-PHAT & \textbf{0.73\,s} & 41.8 & 8.4 & \underline{38.4} & -- & 38.6 & \underline{57.0} & -- & \textbf{54.0} & -- \\
 DiariZen + TalkNet & 6.4\,s & 49.3 & \underline{11.8} & \underline{38.4} & -- & 40.8 & 60.7 & -- & 62.2 & -- \\
 \midrule
@@ -55,7 +55,7 @@ Ours & \underline{1.01\,s} & \textbf{67.7} & \textbf{29.4} & \textbf{28.0} & \te
 \end{tabular}}
 \end{table*}
 
-Table~\ref{tab:main} summarizes the results. Active speaker detection methods perform well on visible people: the fine-tuned TalkNet reaches an mAP of 91.6 on EasyCom. Since the tracking metrics exclude the wearer and are dominated by visible speakers, and these methods share face detection, linking, and azimuth conversion with ours, their HOTA is also close to ours. However, they can report only people on screen and miss all speech of the wearer and of off-screen speakers, so their DER reaches 54.1 on EasyCom and 81.0 on EgoCom, and their off-screen HOTA is almost zero. AVTracker likewise tracks only people on screen and processes the whole video at 1\,fps, reaching a HOTA of only 21.8 and 20.6 on the two datasets. These results show that the video alone cannot tell who is speaking in egocentric conversations.
+Table~\ref{tab:main} summarizes the results. Active speaker detection methods perform well on visible people: the fine-tuned TalkNet reaches an mAP of 91.6 on EasyCom. Since the tracking metrics exclude the wearer and are dominated by visible speakers, and these methods share face detection, linking, and azimuth conversion with ours, their HOTA is also close to ours. However, they can report only people on screen and miss all speech of the wearer and of off-screen speakers, so their DER reaches 54.1 on EasyCom and 81.0 on EgoCom, and their off-screen HOTA is almost zero. AVTracker likewise tracks only people on screen and processes the whole video at 1\,fps, reaching a HOTA of only 17.8 and 17.6 on the two datasets, and its DER exceeds 100 because it misses the wearer and produces many false alarms. These results show that the video alone cannot tell who is speaking in egocentric conversations.
 
 Diarization methods start from the audio and cover all speech, so their DER is clearly lower than that of active speaker detection. However, online DiariZen gives only anonymous labels and a single GCC-PHAT direction per window, and its HOTA is more than 20 points below ours on both binaural datasets. Mapping its clusters to faces with TalkNet gives visible people identities and directions and raises the HOTA on EasyCom to 49.3, but off-screen people still take the GCC-PHAT direction, and the off-screen HOTA remains at 11.8.
 
