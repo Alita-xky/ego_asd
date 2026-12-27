@@ -70,13 +70,14 @@ def main():
     g = argparse.ArgumentParser(); g.add_argument('--mode', required=True, choices=['dz', 'dzasd'])
     g.add_argument('--tag', default='diarizen_on2'); g.add_argument('--s1', required=True); g.add_argument('--name', required=True)
     g.add_argument('--out', default=f'{R}/ident/std'); g.add_argument('--link_suffix', default='_on')
+    g.add_argument('--srcs', default='easycom9,egocom'); g.add_argument('--save_pred', type=int, default=0, help='12-27: <name>_<src>_pred.json = per view [[k, labels]] (W = wearer)')
     a = g.parse_args(); os.makedirs(a.out, exist_ok=True)
-    for src in ['easycom9', 'egocom']:
+    for src in a.srcs.split(','):
         cal = json.load(open(CFG[src][0])); idx = f'{a.s1}/idx'
         d = load(src, 'test', a.s1, idx, '', '', '', 'arc', a.link_suffix); d = extra_inputs(d, src, 'test', a.s1, '')
         V = base_of(src, 'test').views; names = [os.path.basename(os.path.dirname(v.dir)) for v in V]
         if len(names) != len(set(names)): names = [os.path.basename(os.path.dirname(v.dir)) + '/' + os.path.basename(v.dir) for v in V]
-        tot, tracks, nw = {}, {}, 0
+        tot, tracks, nw, preds = {}, {}, 0, {}
         for v in np.unique(d['vi']):
             v = int(v); rows = np.where(d['vi'] == v)[0]; rows = rows[np.argsort(d['k'][rows])]
             turns = rttm(f'{A}/out/{a.tag}/{src}/{v}.rttm'); act = []
@@ -108,11 +109,12 @@ def main():
                 P.append(pred); Gt.append({int(q) for q in d['talk'][i] if q >= 0}); Lt.append([k, dets])
             s = score_view(P, Gt, [None] * len(rows), d, rows)
             for k2, x in s.items(): tot[k2] = tot.get(k2, 0) + x
-            tracks[names[v]] = Lt
+            tracks[names[v]] = Lt; preds[v] = [[int(d['k'][i]), sorted(str(x) for x in p)] for i, p in zip(rows, P)]
         gt = max(tot['gt'], 1)
         m = dict(src=src, mode=a.mode, tag=a.tag, s1=a.s1, DER=round((tot['miss'] + tot['fa'] + tot['conf']) / gt, 4), miss=round(tot['miss'] / gt, 4),
                  fa=round(tot['fa'] / gt, 4), conf=round(tot['conf'] / gt, 4), off_recall=round(tot['off_hit'] / max(tot['off_gt'], 1), 4), wearer_views=nw)
         json.dump(m, open(f'{a.out}/{a.name}_{src}.json', 'w'), indent=1); json.dump(tracks, open(f'{a.out}/{a.name}_{src}_tracks.json', 'w'))
+        if a.save_pred: json.dump(preds, open(f'{a.out}/{a.name}_{src}_pred.json', 'w'))
         print('STD', src, json.dumps(m), flush=True)
 
 

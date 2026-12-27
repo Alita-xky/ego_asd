@@ -31,7 +31,7 @@ Real-time interaction requires a system to respond quickly, so we also compare t
 \begin{figure*}[t]
   \centering
   \includegraphics[width=\textwidth]{figs/qual.pdf}
-  \caption{Qualitative comparison on an EasyCom test recording. Rows: ground truth and three methods; columns: five moments. Boxes mark the faces reported as speaking. The strip under each frame covers 360$^\circ$ around the wearer, with the wearer's left on the left and the camera view shaded; triangles mark the directions of the reported speakers. Colors denote identities; gray denotes an identity that corresponds to none of A, B, and C.}
+  \caption{Qualitative comparison on an EasyCom test recording. Rows: ground truth and three methods; columns: five moments. Boxes mark the faces reported as speaking; tags at the frame edges mark speakers out of view, on their side and with their azimuth; ``Wearer'' marks speech of the wearer. Colors denote identities, and gray an identity that corresponds to none of A, B, and C. A green check marks a moment in which every speaker is reported with the right identity and within 20$^\circ$ and nobody else is reported; a red cross marks any other case.}
   \label{fig:qual}
 \end{figure*}
 
@@ -70,7 +70,7 @@ In contrast, our method achieves the best results on all metrics of the two bina
 
 These results come at a low latency. Active speaker detection methods follow their official inference and score faces on clips of 1--6\,s, which requires waiting for up to 6\,s of future video; the combined baseline inherits this through TalkNet, so their latencies all exceed 6.3\,s, and AVTracker needs the whole video. Our method has a look-ahead of 0.64\,s and a computation time of 0.37\,s per window, for a total latency of about 1.0\,s, the lowest among all methods that use video. The audio-only online DiariZen requires the least computation, but cannot assign speech to faces.
 
-\paragraph{Qualitative results.} Figure~\ref{fig:qual} compares the methods on an EasyCom test recording, in which A sits to the right of the wearer and B to the left. In (a) and (c), A and B speak out of view. Our method recognizes them by voice and places A about 80$^\circ$ to the right and B about 75$^\circ$ to the left, whereas TalkNet reports nobody, and DiariZen + TalkNet either assigns the speech to the visible C or takes the GCC-PHAT direction and places B behind the wearer. When the speaker is in view, as in (b), (d), and (e), TalkNet and our method find the right face, while DiariZen + TalkNet still assigns the speech of A to C in (b), and to another identity behind the wearer in (e).
+\paragraph{Qualitative results.} Figure~\ref{fig:qual} compares the methods on an EasyCom test recording, in which A sits to the right of the wearer and B to the left. In (a) and (c), A and B speak out of view, and in (c) the wearer speaks as well. Our method recognizes A and B by voice, places A about 80$^\circ$ to the right and B about 75$^\circ$ to the left, and reports the wearer. TalkNet reports nobody in either moment, and DiariZen + TalkNet either assigns the speech to the visible C or takes the GCC-PHAT direction and places B behind the wearer. When the speaker is in view, as in (b), (d), and (e), TalkNet and our method find the right face, while DiariZen + TalkNet still assigns the speech of A to C in (b) and to another identity behind the wearer in (e).
 
 \subsection{Ablation Study}
 
