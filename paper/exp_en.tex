@@ -68,7 +68,7 @@ Our method achieves the best results on all metrics of the two binaural datasets
 
 \subsection{Qualitative Results}
 
-Figure~\ref{fig:qual} compares the methods on a stretch of an EasyCom test recording, in which A sits to the right of the wearer and B to the left. When the speaker is visible, as in (b), (d), and (e), TalkNet and our method find the right face, while DiariZen + TalkNet assigns the speech to a wrong identity in two of the three moments. The methods differ mainly off-screen. In (a) and (c), A and B speak off-screen: our method recognizes both by voice and gives their directions correctly, and in (c) it also reports the wearer, who speaks at the same time. TalkNet reports nobody, and DiariZen + TalkNet assigns the speech to the visible C or places B behind the wearer.
+Figure~\ref{fig:qual} shows a qualitative comparison on an EasyCom test recording. Our method reports the speakers correctly at all five moments, including A and B when they speak off-screen, and the wearer. TalkNet judges only visible faces and reports nobody once A and B leave the view. DiariZen + TalkNet hears all speech, but its mapping from speaker clusters to faces is unreliable: it often assigns the speech to the wrong person, or places off-screen speakers behind the wearer along the GCC-PHAT direction.
 
 \subsection{Ablation Study}
 
