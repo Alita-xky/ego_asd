@@ -272,27 +272,26 @@ We studied online egocentric speaker tracking, which requires a system to report
 \section{Perception Model Details}
 \label{app:perception}
 
-The perception model describes each window by three cues, fuses them within the window, and aggregates them over the past 6\,s.
+Fig.~\ref{fig:perception} details the perception model. Each window is described by a segment of $2\tau=1.28$\,s centred on it, so that no input reaches beyond the look-ahead.
 
-\paragraph{Input features.}
-Each window is described by a segment of $2\tau=1.28$\,s centred on it, which ends exactly at the look-ahead limit. For the visual cue, faces are detected in every frame by SCRFD~\cite{guo2021scrfd} and linked into tracks by Hungarian matching on box IoU; DOLPHIN~\cite{li2026dolphin} encodes the lip motion of every face in the segment, and the normalized box records where the face is. For the speech cue, Whisper-large-v3~\cite{radford2023whisper} normally encodes 30\,s segments, far beyond the look-ahead, so its encoder receives only the past 6\,s and the look-ahead, that is, the 6.64\,s of audio ending at $t+\tau$; the part of the output that covers the segment is split into 8 temporal bins, each reduced in dimension, and concatenated. For the binaural cue, GCC-PHAT~\cite{knapp1976gcc} between the left and right channels gives the correlation at every ITD for each time step of the segment. All front-ends are frozen.
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=1\linewidth]{perception.png}
+    \caption{Architecture of the perception model. (a)~Each window yields an audio token, a speech token, and one token per visible face. (b)~The binaural evidence of a face reads the GCC-PHAT curve at the ITD that the direction of the face implies. (c)~Every token of window $t$ attends to the tokens of windows $t-30$ to $t$.}
+    \label{fig:perception}
+\end{figure}
+
+\paragraph{Fusion within a window.}
+The three cues are encoded separately and then fused by attention within the window (Fig.~\ref{fig:perception}(a)). For each face track from SCRFD~\cite{guo2021scrfd}, DOLPHIN~\cite{li2026dolphin} encodes the mouth crops together with the audio of the segment and provides both its lip features and its audio-visual fusion output. Whisper-large-v3~\cite{radford2023whisper} normally encodes 30\,s of audio; to respect the look-ahead, its encoder receives only the past 6\,s and the look-ahead. The binaural cue is the GCC-PHAT map between the two ear channels, which the audio Transformer of Zhao et al.~\cite{zhao2023egocentric} summarizes into its class token. DOLPHIN and Whisper are frozen, and all other modules are trained.
 
 \paragraph{Per-face binaural evidence.}
-The expected ITD in Eq.~\eqref{eq:itd} requires the azimuth of each face. We obtain it from the horizontal coordinate $u_{t,i}$ of the box centre by a pinhole projection with a linear correction,
-\begin{equation}
-  \phi_{t,i}=\alpha\arctan\frac{u_{t,i}-c_x}{f}+\beta,
-\end{equation}
-whose parameters are fitted on the EasyCom training sessions to the motion-capture azimuths, with a median residual of 1.3$^\circ$; the head radius is $r=8.75$\,cm. The evidence then reads the observed GCC-PHAT at the expected ITD. A single correlation value is sensitive to noise and to small errors in $\phi_{t,i}$, so we average the GCC-PHAT curve over the segment, normalize it, and take its values at $\delta_{t,i}$ and at the two neighbouring ITDs as $\mathbf{g}_{t,i}$. When $\delta_{t,i}$ falls outside the measurable range, $\mathbf{g}_{t,i}$ is set to zero and marked by a validity flag.
+The box centre $u_{t,i}$ of a face is first mapped to an azimuth by a pinhole projection with a linear correction, $\phi_{t,i}=\alpha\arctan\big((u_{t,i}-c_x)/f\big)+\beta$, whose parameters are fitted on the EasyCom training sessions to the motion-capture azimuths with a median residual of 1.3$^\circ$; Eq.~\eqref{eq:itd} with $r=8.75$\,cm then gives the expected ITD $\delta_{t,i}$ (Fig.~\ref{fig:perception}(b)). The evidence $\mathbf{g}_{t,i}$ reads the GCC-PHAT map, averaged over the segment and normalized, at $\delta_{t,i}$ and at its two neighbouring ITDs, which tolerates small errors in the azimuth. When $\delta_{t,i}$ lies outside the measurable range, $\mathbf{g}_{t,i}$ is set to zero and marked by a validity flag.
 
-\paragraph{Architecture.}
-Fusion within a window operates on tokens: an audio token, which is the class token of the audio Transformer of Zhao et al.~\cite{zhao2023egocentric}; a speech token, obtained from the 8 bins of speech features by an MLP; and one token for each visible face, which sums the embeddings of its lip features $\mathbf{d}_{t,i}$, its box $\mathbf{b}_{t,i}$, and its binaural evidence,
-\begin{equation}
-  \mathbf{f}_{t,i}=h_d(\mathbf{d}_{t,i})+h_b(\mathbf{b}_{t,i})+h_g(\mathbf{g}_{t,i}),
-\end{equation}
-where $h_d$ is a two-layer MLP and $h_b$ and $h_g$ are linear layers. A 4-head self-attention layer then relates every face to the sound of the window. Aggregation over time uses a two-layer, 4-head causal Transformer, in which every token attends to the current window and the preceding 30 windows, that is, the past 6\,s, with a learned bias for each window distance. Type embeddings distinguish the three kinds of tokens, and a track embedding links each face token to the earlier tokens of the same track, so that the model can follow the speaking history of each face. Finally, whether a face is speaking depends on both the face and the sound, so $p^{\text{face}}_{t,i}$ is predicted by a two-layer MLP from the output face token concatenated with the output audio and speech tokens. The window-level probabilities $p^{\text{wear}}_t$, $p^{\text{off}}_t$, and $p^{\text{sp}}_t$ are predicted by linear layers from the output audio token concatenated with the mean of the output face tokens.
+\paragraph{Causal attention over time.}
+The tokens of consecutive windows are processed jointly, and an attention mask restricts every token to the tokens of its own window and of the 30 windows before it (Fig.~\ref{fig:perception}(c)). A learned bias for each window distance lets the model weigh recent windows differently from earlier ones, and a track embedding marks the tokens of the same face across windows, so that the model can follow the speaking history of each face. Whether a face is speaking depends on both the face and the sound, so $p^{\text{face}}_{t,i}$ is predicted from the face token together with the audio and speech tokens; the three window-level probabilities are predicted from the audio token and the mean face token.
 
 \paragraph{Training.}
-The model is trained jointly on the three training sets, with the binaural inputs set to zero for the monaural Ego4D. We use Adam with a learning rate of $5\times10^{-5}$ and batches of 8 sequences of 64 windows. Training stops when the validation loss has not decreased for 10 epochs, or after 50 epochs, and the model with the lowest validation loss is kept.
+The model is trained jointly on the three training sets, with the binaural inputs set to zero for the monaural Ego4D. Each training sample is a sequence of 64 consecutive windows, every one of which is supervised. We use Adam with a learning rate of $5\times10^{-5}$, a weight decay of $10^{-5}$, and batches of 8 sequences. Training stops when the validation loss has not decreased for 10 epochs, or after 50 epochs, and the model with the lowest validation loss is kept.
 
 \section{Speaker Memory Details}
 \label{app:memory}
