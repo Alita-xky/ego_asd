@@ -280,10 +280,10 @@ Eq.~\eqref{eq:itd} requires the azimuth of each face, which we obtain from the h
 \begin{equation}
   \phi_{t,i}=\alpha\arctan\frac{u_{t,i}-c_x}{f}+\beta,
 \end{equation}
-where $f$ and $c_x$ are camera intrinsics, $\alpha$ and $\beta$ are calibration coefficients, and the head radius is $r=8.75$\,cm. A single correlation value is sensitive to noise and to small errors in $\phi_{t,i}$, so the evidence $\mathbf{g}_{t,i}$ takes the time-averaged, normalized GCC-PHAT curve at $\delta_{t,i}$ and at its two neighbouring ITDs. When $\delta_{t,i}$ falls outside the measurable range, $\mathbf{g}_{t,i}$ is set to zero, and an appended validity flag tells the model which case applies.
+where $f$, $c_x$, $\alpha$, and $\beta$ are fitted on EasyCom to the motion-capture azimuths of the training sessions, with a median residual of 1.3$^\circ$. EgoCom provides no such labels, so we assume a pinhole camera with a horizontal field of view of 90$^\circ$. The head radius in Eq.~\eqref{eq:itd} is $r=8.75$\,cm. A single correlation value is sensitive to noise and to small errors in $\phi_{t,i}$, so the evidence $\mathbf{g}_{t,i}$ takes the time-averaged, normalized GCC-PHAT curve at $\delta_{t,i}$ and at its two neighbouring ITDs. When $\delta_{t,i}$ falls outside the measurable range, $\mathbf{g}_{t,i}$ is set to zero, and an appended validity flag tells the model which case applies.
 
 \paragraph{Architecture.}
-Each window is represented by one token per cue. The audio token is the class token of the audio Transformer of Zhao et al.~\cite{zhao2023egocentric}, the speech token is obtained from the 8 bins of speech features by an MLP, and the token of face $i$ combines its lip features $\mathbf{d}_{t,i}$, its box $\mathbf{b}_{t,i}$, and its binaural evidence:
+Each window is represented by an audio token, a speech token, and one token for each visible face. The audio token is the class token of the audio Transformer of Zhao et al.~\cite{zhao2023egocentric}, the speech token is obtained from the 8 bins of speech features by an MLP, and the token of face $i$ combines its lip features $\mathbf{d}_{t,i}$, its box $\mathbf{b}_{t,i}$, and its binaural evidence:
 \begin{equation}
   \mathbf{f}_{t,i}=h_d(\mathbf{d}_{t,i})+h_b(\mathbf{b}_{t,i})+h_g(\mathbf{g}_{t,i}),
 \end{equation}
